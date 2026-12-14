@@ -1,0 +1,11 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": {
+        "type": "text",
+        "text": "Improve & polish ReUI UI.\n1. Detect the project's base UI library from `components.json` -> `style`: the part before the first `-` is the base (`base-nova` -> Base UI, `radix-nova` -> Radix UI). Write and adapt APIs for THAT base (Base UI `render` vs Radix `asChild`, Select `items`, etc.). The installed files and `c-*` examples are already base-correct - read them and reuse their wiring instead of guessing props.\n2. Refine (don't redesign): sharpen the hierarchy to one clear focal point, fix spacing rhythm and density, replace raw palette used for states with semantic tokens, and remove motion that overrides installed components (on Ultimate, a Motion Icon on the primary action is the one hover cue). If it reads generic, that's an adaptation problem - reuse the shipped design harder, don't restyle it into something new.\n3. Extend: cover empty / loading (skeleton) / error states, make it mobile-first responsive, and pull richer patterns from `get_examples` (or `search` a block whose design already fits) instead of hand-rolling.\n4. Write the 7-line UI plan from the ReUI skill (get_agent_skill topic compose) before any code, then follow it. Cover empty, loading (Skeleton in the real layout) and error states. Make it exceptional, not generic: pick an emotional register (calm/operational/premium/editorial/dense), give one clear focal point per card or panel, use deliberate spacing rhythm and density, be mobile-first responsive (`min-w-0` + `truncate`, reflow not just shrink), leave installed component motion alone and keep your own to transform and opacity with a reduced-motion fallback, and use believable typed data with every control activated. Avoid AI tells (equal-weight card walls, empty gradients, ornamental icons, stats with no job).\n5. Before calling it done, run `get_audit_checklist` and pass every gate: security (no `dangerouslySetInnerHTML`, `rel=noopener` on external links), accessibility (labelled icon-only controls, keyboard + visible focus, `role=status` for async messages), and scroll mechanics (`min-h-0` parent chain). Then typecheck + lint."
+      }
+    }
+  ]
+}

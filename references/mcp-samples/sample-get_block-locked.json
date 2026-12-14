@@ -1,0 +1,60 @@
+{
+  "json": {
+    "name": "card-1",
+    "type": "block",
+    "title": "Brand logo grid card with centered icon tile and linked name per company",
+    "label": "Brand Logo Grid",
+    "description": "Responsive grid of compact brand cards, each centering a company logo in a bordered tile over a linked name. ReUI Frame plus shadcn Item, ItemMedia. For integrations, partners, tech stack, or logo wall.",
+    "group": "application",
+    "category": "card",
+    "free": false,
+    "requiredPlan": "pro",
+    "surface": "frame",
+    "install": "npx shadcn@latest add @reui/card-1",
+    "docsUrl": "https://reui.io/blocks/application/card/card-1?ref=mcp",
+    "previewUrl": "https://reui.io/preview/base/card-1?ref=mcp",
+    "thumbnail": "https://reui.io/thumbnails/blocks/card-1-light.webp",
+    "componentsUsed": [
+      "frame",
+      "icon-tile"
+    ],
+    "registryDependencies": [
+      "@reui/frame",
+      "@reui/icon-tile"
+    ],
+    "bestFor": "A logo only wall that runs 5 across, each brand centered in an inverse panel above its linked name",
+    "agentNotes": [
+      "Replace `CARDS` in data.tsx; `RESEND_LOGO`, `OPENAI_LOGO` and `ANTHROPIC_LOGO` swap a light and a dark mark, while `Stripe` and `Supabase` use one"
+    ],
+    "whenNotToUse": [
+      {
+        "when": "Partner logos sorted into named groups, each with a heading and a short blurb",
+        "instead": "card-13",
+        "type": "block"
+      },
+      {
+        "when": "Integration listings with a plan tier badge and a short pitch for each brand",
+        "instead": "card-5",
+        "type": "block"
+      }
+    ],
+    "categoryGuidance": {
+      "agentNotes": [
+        "Every block centers itself in a padded `min-h-svh` wrapper in page.tsx or its root component; remove it when the card goes inside your own page"
+      ]
+    },
+    "thumbnailDark": "https://reui.io/thumbnails/blocks/card-1-dark.webp",
+    "componentDigests": {
+      "frame": "`Frame` > `FramePanel` (+ optional `FrameHeader` / `FrameTitle` / `FrameDescription` / `FrameFooter`). A card shell for tool-like surfaces; `stacked` shares borders, `dense` removes padding, radius via `--frame-radius`.",
+      "icon-tile": "One child icon; a square surface that keeps glyphs a consistent size across list rows, toolbars and headers. `variant` outline|elevated|soft|solid|frame, `size` xs..xl, `radius` default|full; the `soft`/`solid` tones derive every fill from `currentColor`, so a single text color class (`text-success`) retints the whole tile - never restyle it with ad-hoc `bg-*` on the glyph."
+    },
+    "unlock": {
+      "plan": "pro",
+      "what": "premium blocks in search, compose_page and install",
+      "url": "https://reui.io/pricing?utm_content=item-gate&ref=mcp"
+    },
+    "next": "Show the user this item as a markdown image from `thumbnail`, linked to `previewUrl`, before installing it."
+  },
+  "isError": false,
+  "text": "{\"name\":\"card-1\",\"type\":\"block\",\"title\":\"Brand logo grid card with centered icon tile and linked name per company\",\"label\":\"Brand Logo Grid\",\"description\":\"Responsive grid of compact brand cards, each centering a company logo in a bordered tile over a linked name. ReUI Frame plus shadcn Item, ItemMedia. For integrations, partners, tech stack, or logo wall.\",\"group\":\"application\",\"category\":\"card\",\"free\":false,\"requiredPlan\":\"pro\",\"surface\":\"frame\",\"install\":\"npx shadcn@latest add @reui/card-1\",\"docsUrl\":\"https://reui.io/blocks/application/card/card-1?ref=mcp\",\"previewUrl\":\"https://reui.io/preview/base/card-1?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/blocks/card-1-light.webp\",\"componentsUsed\":[\"frame\",\"icon-tile\"],\"registryDependencies\":[\"@reui/frame\",\"@reui/icon-tile\"],\"bestFor\":\"A logo only wall that runs 5 across, each brand centered in an inverse panel above its linked name\",\"agentNotes\":[\"Replace `CARDS` in data.tsx; `RESEND_LOGO`, `OPENAI_LOGO` and `ANTHROPIC_LOGO` swap a light and a dark mark, while `Stripe` and `Supabase` use one\"],\"whenNotToUse\":[{\"when\":\"Partner logos sorted into named groups, each with a heading and a short blurb\",\"instead\":\"card-13\",\"type\":\"block\"},{\"when\":\"Integration listings with a plan tier badge and a short pitch for each brand\",\"instead\":\"card-5\",\"type\":\"block\"}],\"categoryGuidance\":{\"agentNotes\":[\"Every block centers itself in a padded `min-h-svh` wrapper in page.tsx or its root component; remove it when the card goes inside your own page\"]},\"thumbnailDark\":\"https://reui.io/thumbnails/blocks/card-1-dark.webp\",\"componentDigests\":{\"frame\":\"`Frame` > `FramePanel` (+ optional `FrameHeader` / `FrameTitle` / `FrameDescription` / `FrameFooter`). A card shell for tool-like surfaces; `stacked` shares borders, `dense` removes padding, radius via `--frame-radius`.\",\"icon-tile\":\"One child icon; a square surface that keeps glyphs a consistent size across list rows, toolbars and headers. `variant` outline|elevated|soft|solid|frame, `size` xs..xl, `radius` default|full; the `soft`/`solid` tones derive every fill from `currentColor`, so a single text color class (`text-success`) retints the whole tile - never restyle it with ad-hoc `bg-*` on the glyph.\"},\"unlock\":{\"plan\":\"pro\",\"what\":\"premium blocks in search, compose_page and install\",\"url\":\"https://reui.io/pricing?utm_content=item-gate&ref=mcp\"},\"next\":\"Show the user this item as a markdown image from `thumbnail`, linked to `previewUrl`, before installing it.\"}"
+}

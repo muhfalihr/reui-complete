@@ -1,0 +1,56 @@
+{
+  "json": {
+    "ok": false,
+    "components": [
+      {
+        "name": "data-grid",
+        "exists": true,
+        "props": [
+          {
+            "prop": "table",
+            "documented": true
+          },
+          {
+            "prop": "recordCount",
+            "documented": true
+          },
+          {
+            "prop": "data",
+            "documented": false,
+            "reason": "`data` is a useTable option, not a DataGrid prop: build the instance with useTable({ features: dataGridFeatures, data, columns }) and pass `table` plus `recordCount`."
+          },
+          {
+            "prop": "columns",
+            "documented": false,
+            "reason": "`columns` is a useTable option, not a DataGrid prop: build the instance with useTable({ features: dataGridFeatures, data, columns }) and pass `table` plus `recordCount`."
+          }
+        ]
+      },
+      {
+        "name": "kanban",
+        "exists": true,
+        "props": [
+          {
+            "prop": "value",
+            "documented": true
+          },
+          {
+            "prop": "onValueChange",
+            "documented": true
+          },
+          {
+            "prop": "getItemValue",
+            "documented": true
+          },
+          {
+            "prop": "columns",
+            "documented": false
+          }
+        ]
+      }
+    ],
+    "note": "Checked against the indexed API docs. notDocumented = the name appears nowhere in the component's documented API, so stop and read it. documented = the name appears in those docs, which is evidence and not proof it is a prop of this component; a `reason` is the docs saying outright that it is not one. Read the api from get_component before writing anything you have not seen in it."
+  },
+  "isError": false,
+  "text": "{\"ok\":false,\"components\":[{\"name\":\"data-grid\",\"exists\":true,\"props\":[{\"prop\":\"table\",\"documented\":true},{\"prop\":\"recordCount\",\"documented\":true},{\"prop\":\"data\",\"documented\":false,\"reason\":\"`data` is a useTable option, not a DataGrid prop: build the instance with useTable({ features: dataGridFeatures, data, columns }) and pass `table` plus `recordCount`.\"},{\"prop\":\"columns\",\"documented\":false,\"reason\":\"`columns` is a useTable option, not a DataGrid prop: build the instance with useTable({ features: dataGridFeatures, data, columns }) and pass `table` plus `recordCount`.\"}]},{\"name\":\"kanban\",\"exists\":true,\"props\":[{\"prop\":\"value\",\"documented\":true},{\"prop\":\"onValueChange\",\"documented\":true},{\"prop\":\"getItemValue\",\"documented\":true},{\"prop\":\"columns\",\"documented\":false}]}],\"note\":\"Checked against the indexed API docs. notDocumented = the name appears nowhere in the component's documented API, so stop and read it. documented = the name appears in those docs, which is evidence and not proof it is a prop of this component; a `reason` is the docs saying outright that it is not one. Read the api from get_component before writing anything you have not seen in it.\"}"
+}

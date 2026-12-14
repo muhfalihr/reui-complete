@@ -1,0 +1,485 @@
+{
+  "json": {
+    "type": "block",
+    "count": 79,
+    "categories": [
+      {
+        "category": "card",
+        "count": 43,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/application/card-light.png"
+      },
+      {
+        "category": "app-shell",
+        "count": 36,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/application/app-shell-light.png"
+      },
+      {
+        "category": "advanced",
+        "count": 30,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/data-grid/advanced-light.png"
+      },
+      {
+        "category": "sheet",
+        "count": 24,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/application/sheet-light.png"
+      },
+      {
+        "category": "auth",
+        "count": 20,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/application/auth-light.png"
+      },
+      {
+        "category": "stats",
+        "count": 17,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/application/stats-light.png"
+      },
+      {
+        "category": "cta",
+        "count": 17,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/marketing/cta-light.png"
+      },
+      {
+        "category": "settings",
+        "count": 16,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/application/settings-light.png"
+      },
+      {
+        "category": "hero",
+        "count": 16,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/marketing/hero-light.png"
+      },
+      {
+        "category": "dialog",
+        "count": 15,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/application/dialog-light.png"
+      },
+      {
+        "category": "empty-state",
+        "count": 14,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/application/empty-state-light.png"
+      },
+      {
+        "category": "ai-chat",
+        "count": 13,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/ai-agents/ai-chat-light.png"
+      },
+      {
+        "category": "navbar",
+        "count": 13,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/application/navbar-light.png"
+      },
+      {
+        "category": "form",
+        "count": 12,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/application/form-light.png"
+      },
+      {
+        "category": "bar-chart",
+        "count": 12,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/chart/bar-chart-light.png"
+      },
+      {
+        "category": "list",
+        "count": 11,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/application/list-light.png"
+      },
+      {
+        "category": "sparkline",
+        "count": 11,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/chart/sparkline-light.png"
+      },
+      {
+        "category": "inventory",
+        "count": 11,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/solutions/inventory-light.png"
+      },
+      {
+        "category": "kanban-board",
+        "count": 10,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/application/kanban-board-light.png"
+      },
+      {
+        "category": "profile",
+        "count": 10,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/application/profile-light.png"
+      },
+      {
+        "category": "schedule",
+        "count": 10,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/application/schedule-light.png"
+      },
+      {
+        "category": "product-card",
+        "count": 10,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/ecommerce/product-card-light.png"
+      },
+      {
+        "category": "agents",
+        "count": 10,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/solutions/agents-light.png"
+      },
+      {
+        "category": "billing",
+        "count": 10,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/solutions/billing-light.png"
+      },
+      {
+        "category": "onboarding",
+        "count": 9,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/application/onboarding-light.png"
+      },
+      {
+        "category": "timeline",
+        "count": 9,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/application/timeline-light.png"
+      },
+      {
+        "category": "base",
+        "count": 9,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/data-grid/base-light.png"
+      },
+      {
+        "category": "ai-ops",
+        "count": 9,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/solutions/ai-ops-light.png"
+      },
+      {
+        "category": "analytics",
+        "count": 9,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/solutions/analytics-light.png"
+      },
+      {
+        "category": "crm",
+        "count": 9,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/solutions/crm-light.png"
+      },
+      {
+        "category": "dashboard",
+        "count": 8,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/application/dashboard-light.png"
+      },
+      {
+        "category": "shop-hero",
+        "count": 8,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/ecommerce/shop-hero-light.png"
+      },
+      {
+        "category": "pricing",
+        "count": 8,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/marketing/pricing-light.png"
+      },
+      {
+        "category": "users",
+        "count": 8,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/solutions/users-light.png"
+      },
+      {
+        "category": "wizard",
+        "count": 7,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/application/wizard-light.png"
+      },
+      {
+        "category": "grouping",
+        "count": 7,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/data-grid/grouping-light.png"
+      },
+      {
+        "category": "checkout",
+        "count": 7,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/ecommerce/checkout-light.png"
+      },
+      {
+        "category": "filter-sidebar",
+        "count": 7,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/ecommerce/filter-sidebar-light.png"
+      },
+      {
+        "category": "shopping-cart",
+        "count": 7,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/ecommerce/shopping-cart-light.png"
+      },
+      {
+        "category": "event-calendar",
+        "count": 6,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/application/event-calendar-light.png"
+      },
+      {
+        "category": "composed-chart",
+        "count": 6,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/chart/composed-chart-light.png"
+      },
+      {
+        "category": "line-chart",
+        "count": 6,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/chart/line-chart-light.png"
+      },
+      {
+        "category": "editing",
+        "count": 6,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/data-grid/editing-light.png"
+      },
+      {
+        "category": "category-card",
+        "count": 6,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/ecommerce/category-card-light.png"
+      },
+      {
+        "category": "comparison",
+        "count": 6,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/ecommerce/comparison-light.png"
+      },
+      {
+        "category": "coupon",
+        "count": 6,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/ecommerce/coupon-light.png"
+      },
+      {
+        "category": "product-detail",
+        "count": 6,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/ecommerce/product-detail-light.png"
+      },
+      {
+        "category": "product-grid",
+        "count": 6,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/ecommerce/product-grid-light.png"
+      },
+      {
+        "category": "receipt",
+        "count": 6,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/ecommerce/receipt-light.png"
+      },
+      {
+        "category": "review",
+        "count": 6,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/ecommerce/review-light.png"
+      },
+      {
+        "category": "wishlist",
+        "count": 6,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/ecommerce/wishlist-light.png"
+      },
+      {
+        "category": "blog",
+        "count": 6,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/marketing/blog-light.png"
+      },
+      {
+        "category": "contact",
+        "count": 6,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/marketing/contact-light.png"
+      },
+      {
+        "category": "faq",
+        "count": 6,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/marketing/faq-light.png"
+      },
+      {
+        "category": "dev-ops",
+        "count": 6,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/solutions/dev-ops-light.png"
+      },
+      {
+        "category": "agent-activity",
+        "count": 5,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/ai-agents/agent-activity-light.png"
+      },
+      {
+        "category": "rich-text-editor",
+        "count": 5,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/application/rich-text-editor-light.png"
+      },
+      {
+        "category": "columns",
+        "count": 5,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/data-grid/columns-light.png"
+      },
+      {
+        "category": "how-it-works",
+        "count": 5,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/marketing/how-it-works-light.png"
+      },
+      {
+        "category": "ai-usage",
+        "count": 4,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/ai-agents/ai-usage-light.png"
+      },
+      {
+        "category": "flow",
+        "count": 4,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/application/flow-light.png"
+      },
+      {
+        "category": "gantt",
+        "count": 4,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/application/gantt-light.png"
+      },
+      {
+        "category": "area-chart",
+        "count": 4,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/chart/area-chart-light.png"
+      },
+      {
+        "category": "status-tracker",
+        "count": 4,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/chart/status-tracker-light.png"
+      },
+      {
+        "category": "drag-drop",
+        "count": 4,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/data-grid/drag-drop-light.png"
+      },
+      {
+        "category": "filtering",
+        "count": 4,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/data-grid/filtering-light.png"
+      },
+      {
+        "category": "bookings",
+        "count": 4,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/solutions/bookings-light.png"
+      },
+      {
+        "category": "pie-chart",
+        "count": 3,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/chart/pie-chart-light.png"
+      },
+      {
+        "category": "radial-chart",
+        "count": 3,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/chart/radial-chart-light.png"
+      },
+      {
+        "category": "sankey-chart",
+        "count": 3,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/chart/sankey-chart-light.png"
+      },
+      {
+        "category": "expansion",
+        "count": 3,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/data-grid/expansion-light.png"
+      },
+      {
+        "category": "compare",
+        "count": 3,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/marketing/compare-light.png"
+      },
+      {
+        "category": "whiteboard",
+        "count": 2,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/application/whiteboard-light.png"
+      },
+      {
+        "category": "slope-chart",
+        "count": 2,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/chart/slope-chart-light.png"
+      },
+      {
+        "category": "virtualization",
+        "count": 2,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/data-grid/virtualization-light.png"
+      },
+      {
+        "category": "digital-twin",
+        "count": 2,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/solutions/digital-twin-light.png"
+      },
+      {
+        "category": "travel",
+        "count": 2,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/solutions/travel-light.png"
+      },
+      {
+        "category": "files",
+        "count": 1,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/solutions/files-light.png"
+      },
+      {
+        "category": "map",
+        "count": 1,
+        "type": "block",
+        "thumbnail": "https://reui.io/screenshots/blocks/solutions/map-light.png"
+      }
+    ],
+    "next": "Each count is how many blocks the category holds. Narrow with search(type:\"block\", category:\"<slug>\"). Blocks need a pro license on this connection, so a type:\"block\" search returns locked here. The free path: the same words with search(type:\"example\"), or compose_page, which composes from free examples on this plan."
+  },
+  "isError": false,
+  "text": "{\"type\":\"block\",\"count\":79,\"categories\":[{\"category\":\"card\",\"count\":43,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/application/card-light.png\"},{\"category\":\"app-shell\",\"count\":36,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/application/app-shell-light.png\"},{\"category\":\"advanced\",\"count\":30,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/data-grid/advanced-light.png\"},{\"category\":\"sheet\",\"count\":24,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/application/sheet-light.png\"},{\"category\":\"auth\",\"count\":20,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/application/auth-light.png\"},{\"category\":\"stats\",\"count\":17,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/application/stats-light.png\"},{\"category\":\"cta\",\"count\":17,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/marketing/cta-light.png\"},{\"category\":\"settings\",\"count\":16,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/application/settings-light.png\"},{\"category\":\"hero\",\"count\":16,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/marketing/hero-light.png\"},{\"category\":\"dialog\",\"count\":15,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/application/dialog-light.png\"},{\"category\":\"empty-state\",\"count\":14,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/application/empty-state-light.png\"},{\"category\":\"ai-chat\",\"count\":13,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/ai-agents/ai-chat-light.png\"},{\"category\":\"navbar\",\"count\":13,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/application/navbar-light.png\"},{\"category\":\"form\",\"count\":12,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/application/form-light.png\"},{\"category\":\"bar-chart\",\"count\":12,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/chart/bar-chart-light.png\"},{\"category\":\"list\",\"count\":11,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/application/list-light.png\"},{\"category\":\"sparkline\",\"count\":11,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/chart/sparkline-light.png\"},{\"category\":\"inventory\",\"count\":11,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/solutions/inventory-light.png\"},{\"category\":\"kanban-board\",\"count\":10,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/application/kanban-board-light.png\"},{\"category\":\"profile\",\"count\":10,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/application/profile-light.png\"},{\"category\":\"schedule\",\"count\":10,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/application/schedule-light.png\"},{\"category\":\"product-card\",\"count\":10,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/ecommerce/product-card-light.png\"},{\"category\":\"agents\",\"count\":10,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/solutions/agents-light.png\"},{\"category\":\"billing\",\"count\":10,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/solutions/billing-light.png\"},{\"category\":\"onboarding\",\"count\":9,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/application/onboarding-light.png\"},{\"category\":\"timeline\",\"count\":9,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/application/timeline-light.png\"},{\"category\":\"base\",\"count\":9,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/data-grid/base-light.png\"},{\"category\":\"ai-ops\",\"count\":9,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/solutions/ai-ops-light.png\"},{\"category\":\"analytics\",\"count\":9,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/solutions/analytics-light.png\"},{\"category\":\"crm\",\"count\":9,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/solutions/crm-light.png\"},{\"category\":\"dashboard\",\"count\":8,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/application/dashboard-light.png\"},{\"category\":\"shop-hero\",\"count\":8,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/ecommerce/shop-hero-light.png\"},{\"category\":\"pricing\",\"count\":8,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/marketing/pricing-light.png\"},{\"category\":\"users\",\"count\":8,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/solutions/users-light.png\"},{\"category\":\"wizard\",\"count\":7,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/application/wizard-light.png\"},{\"category\":\"grouping\",\"count\":7,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/data-grid/grouping-light.png\"},{\"category\":\"checkout\",\"count\":7,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/ecommerce/checkout-light.png\"},{\"category\":\"filter-sidebar\",\"count\":7,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/ecommerce/filter-sidebar-light.png\"},{\"category\":\"shopping-cart\",\"count\":7,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/ecommerce/shopping-cart-light.png\"},{\"category\":\"event-calendar\",\"count\":6,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/application/event-calendar-light.png\"},{\"category\":\"composed-chart\",\"count\":6,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/chart/composed-chart-light.png\"},{\"category\":\"line-chart\",\"count\":6,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/chart/line-chart-light.png\"},{\"category\":\"editing\",\"count\":6,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/data-grid/editing-light.png\"},{\"category\":\"category-card\",\"count\":6,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/ecommerce/category-card-light.png\"},{\"category\":\"comparison\",\"count\":6,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/ecommerce/comparison-light.png\"},{\"category\":\"coupon\",\"count\":6,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/ecommerce/coupon-light.png\"},{\"category\":\"product-detail\",\"count\":6,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/ecommerce/product-detail-light.png\"},{\"category\":\"product-grid\",\"count\":6,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/ecommerce/product-grid-light.png\"},{\"category\":\"receipt\",\"count\":6,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/ecommerce/receipt-light.png\"},{\"category\":\"review\",\"count\":6,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/ecommerce/review-light.png\"},{\"category\":\"wishlist\",\"count\":6,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/ecommerce/wishlist-light.png\"},{\"category\":\"blog\",\"count\":6,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/marketing/blog-light.png\"},{\"category\":\"contact\",\"count\":6,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/marketing/contact-light.png\"},{\"category\":\"faq\",\"count\":6,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/marketing/faq-light.png\"},{\"category\":\"dev-ops\",\"count\":6,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/solutions/dev-ops-light.png\"},{\"category\":\"agent-activity\",\"count\":5,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/ai-agents/agent-activity-light.png\"},{\"category\":\"rich-text-editor\",\"count\":5,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/application/rich-text-editor-light.png\"},{\"category\":\"columns\",\"count\":5,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/data-grid/columns-light.png\"},{\"category\":\"how-it-works\",\"count\":5,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/marketing/how-it-works-light.png\"},{\"category\":\"ai-usage\",\"count\":4,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/ai-agents/ai-usage-light.png\"},{\"category\":\"flow\",\"count\":4,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/application/flow-light.png\"},{\"category\":\"gantt\",\"count\":4,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/application/gantt-light.png\"},{\"category\":\"area-chart\",\"count\":4,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/chart/area-chart-light.png\"},{\"category\":\"status-tracker\",\"count\":4,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/chart/status-tracker-light.png\"},{\"category\":\"drag-drop\",\"count\":4,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/data-grid/drag-drop-light.png\"},{\"category\":\"filtering\",\"count\":4,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/data-grid/filtering-light.png\"},{\"category\":\"bookings\",\"count\":4,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/solutions/bookings-light.png\"},{\"category\":\"pie-chart\",\"count\":3,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/chart/pie-chart-light.png\"},{\"category\":\"radial-chart\",\"count\":3,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/chart/radial-chart-light.png\"},{\"category\":\"sankey-chart\",\"count\":3,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/chart/sankey-chart-light.png\"},{\"category\":\"expansion\",\"count\":3,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/data-grid/expansion-light.png\"},{\"category\":\"compare\",\"count\":3,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/marketing/compare-light.png\"},{\"category\":\"whiteboard\",\"count\":2,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/application/whiteboard-light.png\"},{\"category\":\"slope-chart\",\"count\":2,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/chart/slope-chart-light.png\"},{\"category\":\"virtualization\",\"count\":2,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/data-grid/virtualization-light.png\"},{\"category\":\"digital-twin\",\"count\":2,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/solutions/digital-twin-light.png\"},{\"category\":\"travel\",\"count\":2,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/solutions/travel-light.png\"},{\"category\":\"files\",\"count\":1,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/solutions/files-light.png\"},{\"category\":\"map\",\"count\":1,\"type\":\"block\",\"thumbnail\":\"https://reui.io/screenshots/blocks/solutions/map-light.png\"}],\"next\":\"Each count is how many blocks the category holds. Narrow with search(type:\\\"block\\\", category:\\\"<slug>\\\"). Blocks need a pro license on this connection, so a type:\\\"block\\\" search returns locked here. The free path: the same words with search(type:\\\"example\\\"), or compose_page, which composes from free examples on this plan.\"}"
+}

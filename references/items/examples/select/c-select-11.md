@@ -1,0 +1,52 @@
+# Shadcn In Dialog
+
+> Select component inside a Dialog
+
+- Type: example, free and open source (MIT)
+- Component: [Select](https://reui.io/components/select.md)
+- Page: https://reui.io/components/select/c-select-11
+- Docs (Base UI): https://ui.shadcn.com/docs/components/base/select.md
+- Docs (Radix UI): https://ui.shadcn.com/docs/components/radix/select.md
+- MCP: `get_example("c-select-11")`
+- Registry item: https://reui.io/r/styles/base-nova/c-select-11.json
+- Uses: Button, Dialog, Field, Select
+
+## Best for
+
+A full width fruit picker inside a modal with a title and description, opened from a button
+
+## Agent notes
+
+- No footer or save action exists, so read the pick from `Select` yourself before the `Dialog` closes
+
+## When not to use
+
+- A modal form with several fields and footer actions to save them: use [Dialog](https://reui.io/components/dialog.md) (`get_component("dialog")`)
+
+## Install
+
+```bash
+npx shadcn@latest add @reui/c-select-11
+```
+
+## About Shadcn Select
+
+### When to use
+
+- Form fields that pick one value from a short fixed list, such as a fruit, timezone, country or size
+- Pickers whose options carry a status dot, badge, avatar, flag, icon or one line description
+- Toolbar filters and property pickers, such as status, priority, access level or assignee
+
+### When not to use
+
+- A long list the user wants to search by typing part of a name: use [Combobox](https://reui.io/components/combobox.md) (`get_component("combobox")`)
+- A plain form field that should open the phone or browser's own picker: use [Native Select](https://reui.io/components/native-select.md) (`get_component("native-select")`)
+- Options nested in levels, such as a category and then its subcategories: use [Cascader](https://reui.io/components/cascader.md) (`get_component("cascader")`)
+
+### Agent notes
+
+- Pass `alignItemWithTrigger` false on the base twin or `position` popper on radix to open the list below the trigger, not over it
+- With no children, base `SelectValue` prints a string value raw unless `Select` gets `items`; radix `SelectValue` mirrors the chosen `SelectItem`
+- Base `SelectItem` can take a whole object as `value`, matched to `defaultValue` by reference; radix values must be non-empty strings
+
+Every ReUI item has a twin like this one; the index is https://reui.io/llms.txt. Agents with the ReUI MCP (https://reui.io/docs/mcp) get the same guidance from the getters named above.

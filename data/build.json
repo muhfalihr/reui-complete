@@ -1,0 +1,22 @@
+{
+ "built": "2026-12-12",
+ "officialSkillVersion": "68f0e6fa91",
+ "counts": {
+  "components": 28,
+  "examples": 1265,
+  "exampleCategories": 87,
+  "blocks": 687,
+  "blockCategories": 79,
+  "icons": 667,
+  "iconCategories": 32,
+  "templates": 24,
+  "registryItems": 1348,
+  "apiDocs": 28,
+  "mcpTools": 19
+ },
+ "missing": {
+  "exampleGuides": 0,
+  "exampleSource": 0,
+  "blockGuides": 0
+ }
+}

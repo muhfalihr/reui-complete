@@ -1,0 +1,52 @@
+{
+  "prompts": [
+    {
+      "name": "build",
+      "title": "Build UI with ReUI",
+      "description": "Build a page, section, or feature using ReUI's premium components and blocks - reuse, don't hand-roll. Free to plan/search; installing premium blocks/icons needs a ReUI license.",
+      "arguments": [
+        {
+          "name": "what",
+          "description": "What to build, e.g. 'a SaaS billing dashboard' or 'a pricing page'. If omitted, ask the user.",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "add",
+      "title": "Find & install a ReUI item",
+      "description": "Find and install one specific ReUI component, example, block, or icon and wire it in. Free to find; premium items need a ReUI license at install.",
+      "arguments": [
+        {
+          "name": "item",
+          "description": "What to add, e.g. 'a kanban board', 'a data grid with filters', or an exact name like 'data-grid-base-2'. If omitted, ask the user.",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "fix",
+      "title": "Fix ReUI usage",
+      "description": "Diagnose and fix problems in code that uses ReUI - wrong/undocumented props, broken imports, base/radix mismatches, missing states, or accessibility/scroll bugs.",
+      "arguments": [
+        {
+          "name": "target",
+          "description": "What's broken or which file/component to fix. If omitted, ask or use the current selection.",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "improve",
+      "title": "Improve & polish ReUI UI",
+      "description": "Refine and extend existing ReUI-based UI to a production-exceptional bar - hierarchy, spacing, density, states, responsiveness, motion - by reusing ReUI, not redesigning it.",
+      "arguments": [
+        {
+          "name": "target",
+          "description": "What to improve (a page/section/component). If omitted, ask or use the current selection.",
+          "required": false
+        }
+      ]
+    }
+  ]
+}

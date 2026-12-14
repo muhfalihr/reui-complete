@@ -1,0 +1,307 @@
+{
+  "json": {
+    "count": 27,
+    "components": [
+      {
+        "name": "alert",
+        "title": "Alert",
+        "summary": "Displays a callout for user attention, such as a success message, warning, or error.",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/alert",
+        "examples": 29,
+        "docsUrl": "https://reui.io/docs/components/base/alert?ref=mcp",
+        "previewUrl": "https://reui.io/components/alert?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-alert-1-light.webp"
+      },
+      {
+        "name": "autocomplete",
+        "title": "Autocomplete",
+        "summary": "An input that suggests options as you type.",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/autocomplete",
+        "examples": 12,
+        "docsUrl": "https://reui.io/docs/components/base/autocomplete?ref=mcp",
+        "previewUrl": "https://reui.io/components/autocomplete?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-autocomplete-1-light.webp"
+      },
+      {
+        "name": "badge",
+        "title": "Badge",
+        "summary": "Badges are used to highlight items, notify users, or display statuses.",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/badge",
+        "examples": 198,
+        "docsUrl": "https://reui.io/docs/components/base/badge?ref=mcp",
+        "previewUrl": "https://reui.io/components/badge?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-badge-1-light.webp"
+      },
+      {
+        "name": "cascader",
+        "title": "Cascader",
+        "summary": "A nested multi-level combobox with drill-down navigation, breadcrumbs, search and custom rows.",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/cascader",
+        "examples": 21,
+        "docsUrl": "https://reui.io/docs/components/base/cascader?ref=mcp",
+        "previewUrl": "https://reui.io/components/cascader?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-cascader-1-light.webp"
+      },
+      {
+        "name": "code-block",
+        "title": "Code Block",
+        "summary": "A shadcn code block with Shiki syntax highlighting, streaming, diffs, code folding and per-line interaction for AI chat and agent UIs.",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/code-block",
+        "examples": 37,
+        "docsUrl": "https://reui.io/docs/components/base/code-block?ref=mcp",
+        "previewUrl": "https://reui.io/components/code-block?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-code-block-1-light.webp"
+      },
+      {
+        "name": "color-picker",
+        "title": "Color Picker",
+        "summary": "A shadcn color picker with a saturation area, hue, opacity and channel sliders, a hue wheel, HEX, RGB, HSL, HSB and OKLCH fields, swatches and an eye dropper.",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/color-picker",
+        "examples": 15,
+        "docsUrl": "https://reui.io/docs/components/base/color-picker?ref=mcp",
+        "previewUrl": "https://reui.io/components/color-picker?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-color-picker-1-light.webp"
+      },
+      {
+        "name": "data-grid",
+        "title": "Data Grid",
+        "summary": "A powerful TanStack Table v9 data grid with sorting, filtering, pagination, footer rows, drag-and-drop, row and column virtualization, infinite scroll, row pinning, tree rows, spreadsheet-style cell selection with clipboard and inline editing, and localized labels through one i18n prop.",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/data-grid",
+        "examples": 37,
+        "docsUrl": "https://reui.io/docs/components/base/data-grid?ref=mcp",
+        "previewUrl": "https://reui.io/components/data-grid?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-data-grid-1-light.webp"
+      },
+      {
+        "name": "date-selector",
+        "title": "Date Selector",
+        "summary": "A universal date selector component with multiple period types, filter modes, and flexible display options.",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/date-selector",
+        "examples": 4,
+        "docsUrl": "https://reui.io/docs/components/base/date-selector?ref=mcp",
+        "previewUrl": "https://reui.io/components/date-selector?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-date-selector-1-light.webp"
+      },
+      {
+        "name": "emoji-picker",
+        "title": "Emoji Picker",
+        "summary": "A shadcn emoji picker with search, shortcodes, skin tones, frequently used and custom emoji, a category bar, a virtualized grid, 28 data languages and form fields.",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/emoji-picker",
+        "examples": 8,
+        "docsUrl": "https://reui.io/docs/components/base/emoji-picker?ref=mcp",
+        "previewUrl": "https://reui.io/components/emoji-picker?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-emoji-picker-1-light.webp"
+      },
+      {
+        "name": "event-calendar",
+        "title": "Event Calendar",
+        "summary": "A headless-first event calendar with month, week, day, N-day and agenda views, drag-and-drop scheduling, recurring events, time zones, and an external CRUD contract.",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/event-calendar",
+        "examples": 5,
+        "docsUrl": "https://reui.io/docs/components/base/event-calendar?ref=mcp",
+        "previewUrl": "https://reui.io/components/event-calendar?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-event-calendar-1-light.webp"
+      },
+      {
+        "name": "file-type",
+        "title": "File Type",
+        "summary": "A shadcn file type icon in brand and family colors, outline, solid, light and mono variants, 6 sizes and resolution from a file name, path, URL or MIME type.",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/file-type",
+        "examples": 15,
+        "docsUrl": "https://reui.io/docs/components/base/file-type?ref=mcp",
+        "previewUrl": "https://reui.io/components/file-type?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-file-type-1-light.webp"
+      },
+      {
+        "name": "filters",
+        "title": "Filters",
+        "summary": "A stepped filter builder with nested attributes, popover value editors and a boolean query tree.",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/filters",
+        "examples": 12,
+        "docsUrl": "https://reui.io/docs/components/base/filters?ref=mcp",
+        "previewUrl": "https://reui.io/components/filters?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-filters-1-light.webp"
+      },
+      {
+        "name": "frame",
+        "title": "Frame",
+        "summary": "Displays related content in a structured frame.",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/frame",
+        "examples": 71,
+        "docsUrl": "https://reui.io/docs/components/base/frame?ref=mcp",
+        "previewUrl": "https://reui.io/components/frame?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-frame-1-light.webp"
+      },
+      {
+        "name": "gantt",
+        "title": "Gantt",
+        "summary": "A headless-first gantt with split tree and timeline panes, day to year scales, zoom, drag and resize scheduling, progress, summary rollups, and an external CRUD contract.",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/gantt",
+        "examples": 8,
+        "docsUrl": "https://reui.io/docs/components/base/gantt?ref=mcp",
+        "previewUrl": "https://reui.io/components/gantt?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-gantt-1-light.webp"
+      },
+      {
+        "name": "icon-stack",
+        "title": "Icon Stack",
+        "summary": "Shadcn Icon Stack for isometric icons, layered icon illustrations, and empty-state visuals.",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/icon-stack",
+        "examples": 7,
+        "docsUrl": "https://reui.io/docs/components/base/icon-stack?ref=mcp",
+        "previewUrl": "https://reui.io/components/icon-stack?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-icon-stack-1-light.webp"
+      },
+      {
+        "name": "icon-tile",
+        "title": "Icon Tile",
+        "summary": "Shadcn Icon Tile that wraps an icon in a consistent square surface for list rows, feature cards, and empty states.",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/icon-tile",
+        "examples": 28,
+        "docsUrl": "https://reui.io/docs/components/base/icon-tile?ref=mcp",
+        "previewUrl": "https://reui.io/components/icon-tile?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-icon-tile-1-light.webp"
+      },
+      {
+        "name": "kanban",
+        "title": "Kanban",
+        "summary": "A drag-and-drop kanban component designed for seamless item organization across customizable columns.",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/kanban",
+        "examples": 6,
+        "docsUrl": "https://reui.io/docs/components/base/kanban?ref=mcp",
+        "previewUrl": "https://reui.io/components/kanban?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-kanban-1-light.webp"
+      },
+      {
+        "name": "number-field",
+        "title": "Number Field",
+        "summary": "A numeric input element with increment and decrement buttons, and a scrub area.",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/number-field",
+        "examples": 6,
+        "docsUrl": "https://reui.io/docs/components/base/number-field?ref=mcp",
+        "previewUrl": "https://reui.io/components/number-field?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-number-field-1-light.webp"
+      },
+      {
+        "name": "phone-input",
+        "title": "Phone Input",
+        "summary": "A phone number input component with country selection and validation.",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/phone-input",
+        "examples": 8,
+        "docsUrl": "https://reui.io/docs/components/base/phone-input?ref=mcp",
+        "previewUrl": "https://reui.io/components/phone-input?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-phone-input-1-light.webp"
+      },
+      {
+        "name": "rating",
+        "title": "Rating",
+        "summary": "A customizable star rating component that supports read-only display and interactive input modes.",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/rating",
+        "examples": 9,
+        "docsUrl": "https://reui.io/docs/components/base/rating?ref=mcp",
+        "previewUrl": "https://reui.io/components/rating?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-rating-1-light.webp"
+      },
+      {
+        "name": "scrollspy",
+        "title": "Scrollspy",
+        "summary": "Dynamically highlights navigation to indicate current visible section in viewport during page scroll",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/scrollspy",
+        "examples": 2,
+        "docsUrl": "https://reui.io/docs/components/base/scrollspy?ref=mcp",
+        "previewUrl": "https://reui.io/components/scrollspy?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-scrollspy-1-light.webp"
+      },
+      {
+        "name": "signature-pad",
+        "title": "Signature Pad",
+        "summary": "A shadcn signature pad with pressure and speed sized ink, touch and stylus input, undo and redo, native form fields and PNG, JPEG, SVG or JSON export.",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/signature-pad",
+        "examples": 12,
+        "docsUrl": "https://reui.io/docs/components/base/signature-pad?ref=mcp",
+        "previewUrl": "https://reui.io/components/signature-pad?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-signature-pad-1-light.webp"
+      },
+      {
+        "name": "sortable",
+        "title": "Sortable",
+        "summary": "A drag-and-drop sortable component designed for seamless item reordering with vertical, grid, and nested layouts.",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/sortable",
+        "examples": 9,
+        "docsUrl": "https://reui.io/docs/components/base/sortable?ref=mcp",
+        "previewUrl": "https://reui.io/components/sortable?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-sortable-1-light.webp"
+      },
+      {
+        "name": "stepper",
+        "title": "Stepper",
+        "summary": "A step-by-step process for users to navigate through a series of steps.",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/stepper",
+        "examples": 44,
+        "docsUrl": "https://reui.io/docs/components/base/stepper?ref=mcp",
+        "previewUrl": "https://reui.io/components/stepper?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-stepper-1-light.webp"
+      },
+      {
+        "name": "time-picker",
+        "title": "Time Picker",
+        "summary": "A shadcn time picker with hour, minute, second and AM/PM columns in a popover or inline, text entry, steps, time bounds, form fields and i18n labels.",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/time-picker",
+        "examples": 13,
+        "docsUrl": "https://reui.io/docs/components/base/time-picker?ref=mcp",
+        "previewUrl": "https://reui.io/components/time-picker?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-time-picker-1-light.webp"
+      },
+      {
+        "name": "timeline",
+        "title": "Timeline",
+        "summary": "A visual representation of events in chronological order.",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/timeline",
+        "examples": 12,
+        "docsUrl": "https://reui.io/docs/components/base/timeline?ref=mcp",
+        "previewUrl": "https://reui.io/components/timeline?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-timeline-1-light.webp"
+      },
+      {
+        "name": "tree",
+        "title": "Tree",
+        "summary": "A customizable tree component for React.",
+        "free": true,
+        "install": "npx shadcn@latest add @reui/tree",
+        "examples": 9,
+        "docsUrl": "https://reui.io/docs/components/base/tree?ref=mcp",
+        "previewUrl": "https://reui.io/components/tree?ref=mcp",
+        "thumbnail": "https://reui.io/thumbnails/components/c-tree-1-light.webp"
+      }
+    ],
+    "next": "Share each component's previewUrl (its live component page) with the user, and its `thumbnail` (a worked example built on it) as a markdown image. Then read its inline API with get_component(name) - pass an array for several in one call - and get_examples(name) for a worked c-* to copy. All 27 components are free."
+  },
+  "isError": false,
+  "text": "{\"count\":27,\"components\":[{\"name\":\"alert\",\"title\":\"Alert\",\"summary\":\"Displays a callout for user attention, such as a success message, warning, or error.\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/alert\",\"examples\":29,\"docsUrl\":\"https://reui.io/docs/components/base/alert?ref=mcp\",\"previewUrl\":\"https://reui.io/components/alert?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-alert-1-light.webp\"},{\"name\":\"autocomplete\",\"title\":\"Autocomplete\",\"summary\":\"An input that suggests options as you type.\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/autocomplete\",\"examples\":12,\"docsUrl\":\"https://reui.io/docs/components/base/autocomplete?ref=mcp\",\"previewUrl\":\"https://reui.io/components/autocomplete?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-autocomplete-1-light.webp\"},{\"name\":\"badge\",\"title\":\"Badge\",\"summary\":\"Badges are used to highlight items, notify users, or display statuses.\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/badge\",\"examples\":198,\"docsUrl\":\"https://reui.io/docs/components/base/badge?ref=mcp\",\"previewUrl\":\"https://reui.io/components/badge?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-badge-1-light.webp\"},{\"name\":\"cascader\",\"title\":\"Cascader\",\"summary\":\"A nested multi-level combobox with drill-down navigation, breadcrumbs, search and custom rows.\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/cascader\",\"examples\":21,\"docsUrl\":\"https://reui.io/docs/components/base/cascader?ref=mcp\",\"previewUrl\":\"https://reui.io/components/cascader?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-cascader-1-light.webp\"},{\"name\":\"code-block\",\"title\":\"Code Block\",\"summary\":\"A shadcn code block with Shiki syntax highlighting, streaming, diffs, code folding and per-line interaction for AI chat and agent UIs.\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/code-block\",\"examples\":37,\"docsUrl\":\"https://reui.io/docs/components/base/code-block?ref=mcp\",\"previewUrl\":\"https://reui.io/components/code-block?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-code-block-1-light.webp\"},{\"name\":\"color-picker\",\"title\":\"Color Picker\",\"summary\":\"A shadcn color picker with a saturation area, hue, opacity and channel sliders, a hue wheel, HEX, RGB, HSL, HSB and OKLCH fields, swatches and an eye dropper.\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/color-picker\",\"examples\":15,\"docsUrl\":\"https://reui.io/docs/components/base/color-picker?ref=mcp\",\"previewUrl\":\"https://reui.io/components/color-picker?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-color-picker-1-light.webp\"},{\"name\":\"data-grid\",\"title\":\"Data Grid\",\"summary\":\"A powerful TanStack Table v9 data grid with sorting, filtering, pagination, footer rows, drag-and-drop, row and column virtualization, infinite scroll, row pinning, tree rows, spreadsheet-style cell selection with clipboard and inline editing, and localized labels through one i18n prop.\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/data-grid\",\"examples\":37,\"docsUrl\":\"https://reui.io/docs/components/base/data-grid?ref=mcp\",\"previewUrl\":\"https://reui.io/components/data-grid?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-data-grid-1-light.webp\"},{\"name\":\"date-selector\",\"title\":\"Date Selector\",\"summary\":\"A universal date selector component with multiple period types, filter modes, and flexible display options.\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/date-selector\",\"examples\":4,\"docsUrl\":\"https://reui.io/docs/components/base/date-selector?ref=mcp\",\"previewUrl\":\"https://reui.io/components/date-selector?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-date-selector-1-light.webp\"},{\"name\":\"emoji-picker\",\"title\":\"Emoji Picker\",\"summary\":\"A shadcn emoji picker with search, shortcodes, skin tones, frequently used and custom emoji, a category bar, a virtualized grid, 28 data languages and form fields.\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/emoji-picker\",\"examples\":8,\"docsUrl\":\"https://reui.io/docs/components/base/emoji-picker?ref=mcp\",\"previewUrl\":\"https://reui.io/components/emoji-picker?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-emoji-picker-1-light.webp\"},{\"name\":\"event-calendar\",\"title\":\"Event Calendar\",\"summary\":\"A headless-first event calendar with month, week, day, N-day and agenda views, drag-and-drop scheduling, recurring events, time zones, and an external CRUD contract.\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/event-calendar\",\"examples\":5,\"docsUrl\":\"https://reui.io/docs/components/base/event-calendar?ref=mcp\",\"previewUrl\":\"https://reui.io/components/event-calendar?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-event-calendar-1-light.webp\"},{\"name\":\"file-type\",\"title\":\"File Type\",\"summary\":\"A shadcn file type icon in brand and family colors, outline, solid, light and mono variants, 6 sizes and resolution from a file name, path, URL or MIME type.\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/file-type\",\"examples\":15,\"docsUrl\":\"https://reui.io/docs/components/base/file-type?ref=mcp\",\"previewUrl\":\"https://reui.io/components/file-type?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-file-type-1-light.webp\"},{\"name\":\"filters\",\"title\":\"Filters\",\"summary\":\"A stepped filter builder with nested attributes, popover value editors and a boolean query tree.\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/filters\",\"examples\":12,\"docsUrl\":\"https://reui.io/docs/components/base/filters?ref=mcp\",\"previewUrl\":\"https://reui.io/components/filters?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-filters-1-light.webp\"},{\"name\":\"frame\",\"title\":\"Frame\",\"summary\":\"Displays related content in a structured frame.\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/frame\",\"examples\":71,\"docsUrl\":\"https://reui.io/docs/components/base/frame?ref=mcp\",\"previewUrl\":\"https://reui.io/components/frame?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-frame-1-light.webp\"},{\"name\":\"gantt\",\"title\":\"Gantt\",\"summary\":\"A headless-first gantt with split tree and timeline panes, day to year scales, zoom, drag and resize scheduling, progress, summary rollups, and an external CRUD contract.\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/gantt\",\"examples\":8,\"docsUrl\":\"https://reui.io/docs/components/base/gantt?ref=mcp\",\"previewUrl\":\"https://reui.io/components/gantt?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-gantt-1-light.webp\"},{\"name\":\"icon-stack\",\"title\":\"Icon Stack\",\"summary\":\"Shadcn Icon Stack for isometric icons, layered icon illustrations, and empty-state visuals.\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/icon-stack\",\"examples\":7,\"docsUrl\":\"https://reui.io/docs/components/base/icon-stack?ref=mcp\",\"previewUrl\":\"https://reui.io/components/icon-stack?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-icon-stack-1-light.webp\"},{\"name\":\"icon-tile\",\"title\":\"Icon Tile\",\"summary\":\"Shadcn Icon Tile that wraps an icon in a consistent square surface for list rows, feature cards, and empty states.\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/icon-tile\",\"examples\":28,\"docsUrl\":\"https://reui.io/docs/components/base/icon-tile?ref=mcp\",\"previewUrl\":\"https://reui.io/components/icon-tile?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-icon-tile-1-light.webp\"},{\"name\":\"kanban\",\"title\":\"Kanban\",\"summary\":\"A drag-and-drop kanban component designed for seamless item organization across customizable columns.\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/kanban\",\"examples\":6,\"docsUrl\":\"https://reui.io/docs/components/base/kanban?ref=mcp\",\"previewUrl\":\"https://reui.io/components/kanban?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-kanban-1-light.webp\"},{\"name\":\"number-field\",\"title\":\"Number Field\",\"summary\":\"A numeric input element with increment and decrement buttons, and a scrub area.\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/number-field\",\"examples\":6,\"docsUrl\":\"https://reui.io/docs/components/base/number-field?ref=mcp\",\"previewUrl\":\"https://reui.io/components/number-field?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-number-field-1-light.webp\"},{\"name\":\"phone-input\",\"title\":\"Phone Input\",\"summary\":\"A phone number input component with country selection and validation.\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/phone-input\",\"examples\":8,\"docsUrl\":\"https://reui.io/docs/components/base/phone-input?ref=mcp\",\"previewUrl\":\"https://reui.io/components/phone-input?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-phone-input-1-light.webp\"},{\"name\":\"rating\",\"title\":\"Rating\",\"summary\":\"A customizable star rating component that supports read-only display and interactive input modes.\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/rating\",\"examples\":9,\"docsUrl\":\"https://reui.io/docs/components/base/rating?ref=mcp\",\"previewUrl\":\"https://reui.io/components/rating?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-rating-1-light.webp\"},{\"name\":\"scrollspy\",\"title\":\"Scrollspy\",\"summary\":\"Dynamically highlights navigation to indicate current visible section in viewport during page scroll\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/scrollspy\",\"examples\":2,\"docsUrl\":\"https://reui.io/docs/components/base/scrollspy?ref=mcp\",\"previewUrl\":\"https://reui.io/components/scrollspy?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-scrollspy-1-light.webp\"},{\"name\":\"signature-pad\",\"title\":\"Signature Pad\",\"summary\":\"A shadcn signature pad with pressure and speed sized ink, touch and stylus input, undo and redo, native form fields and PNG, JPEG, SVG or JSON export.\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/signature-pad\",\"examples\":12,\"docsUrl\":\"https://reui.io/docs/components/base/signature-pad?ref=mcp\",\"previewUrl\":\"https://reui.io/components/signature-pad?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-signature-pad-1-light.webp\"},{\"name\":\"sortable\",\"title\":\"Sortable\",\"summary\":\"A drag-and-drop sortable component designed for seamless item reordering with vertical, grid, and nested layouts.\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/sortable\",\"examples\":9,\"docsUrl\":\"https://reui.io/docs/components/base/sortable?ref=mcp\",\"previewUrl\":\"https://reui.io/components/sortable?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-sortable-1-light.webp\"},{\"name\":\"stepper\",\"title\":\"Stepper\",\"summary\":\"A step-by-step process for users to navigate through a series of steps.\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/stepper\",\"examples\":44,\"docsUrl\":\"https://reui.io/docs/components/base/stepper?ref=mcp\",\"previewUrl\":\"https://reui.io/components/stepper?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-stepper-1-light.webp\"},{\"name\":\"time-picker\",\"title\":\"Time Picker\",\"summary\":\"A shadcn time picker with hour, minute, second and AM/PM columns in a popover or inline, text entry, steps, time bounds, form fields and i18n labels.\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/time-picker\",\"examples\":13,\"docsUrl\":\"https://reui.io/docs/components/base/time-picker?ref=mcp\",\"previewUrl\":\"https://reui.io/components/time-picker?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-time-picker-1-light.webp\"},{\"name\":\"timeline\",\"title\":\"Timeline\",\"summary\":\"A visual representation of events in chronological order.\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/timeline\",\"examples\":12,\"docsUrl\":\"https://reui.io/docs/components/base/timeline?ref=mcp\",\"previewUrl\":\"https://reui.io/components/timeline?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-timeline-1-light.webp\"},{\"name\":\"tree\",\"title\":\"Tree\",\"summary\":\"A customizable tree component for React.\",\"free\":true,\"install\":\"npx shadcn@latest add @reui/tree\",\"examples\":9,\"docsUrl\":\"https://reui.io/docs/components/base/tree?ref=mcp\",\"previewUrl\":\"https://reui.io/components/tree?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-tree-1-light.webp\"}],\"next\":\"Share each component's previewUrl (its live component page) with the user, and its `thumbnail` (a worked example built on it) as a markdown image. Then read its inline API with get_component(name) - pass an array for several in one call - and get_examples(name) for a worked c-* to copy. All 27 components are free.\"}"
+}

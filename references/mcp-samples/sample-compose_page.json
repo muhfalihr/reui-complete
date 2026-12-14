@@ -1,0 +1,199 @@
+{
+  "json": {
+    "intent": "project management dashboard",
+    "plan": "kanban",
+    "title": "Kanban / project board",
+    "mergedFrom": [
+      "kanban",
+      "dashboard"
+    ],
+    "mode": "free",
+    "note": "Composed from FREE c-* examples, which is everything this plan can install.",
+    "premiumAlternative": {
+      "requiredPlan": "pro",
+      "note": "The same page built from premium blocks. Every preview is public, so show the user before suggesting an upgrade.",
+      "url": "https://reui.io/pricing?utm_content=compose-alt&ref=mcp",
+      "sections": [
+        {
+          "section": "app-shell",
+          "name": "app-shell-3",
+          "title": "Inset sidebar app shell with per-project progress rings and a multi-type notifications popover",
+          "label": "Project Tracker Sidebar",
+          "previewUrl": "https://reui.io/preview/base/app-shell-3?ref=mcp",
+          "docsUrl": "https://reui.io/blocks/application/app-shell/app-shell-3?ref=mcp",
+          "thumbnail": "https://reui.io/thumbnails/blocks/app-shell-3-light.webp"
+        },
+        {
+          "section": "navbar",
+          "name": "navbar-3",
+          "title": "Developer platform top navbar with breadcrumb org, project and environment switchers",
+          "label": "Org & Environment Switcher",
+          "previewUrl": "https://reui.io/preview/base/navbar-3?ref=mcp",
+          "docsUrl": "https://reui.io/blocks/application/navbar/navbar-3?ref=mcp",
+          "thumbnail": "https://reui.io/thumbnails/blocks/navbar-3-light.webp"
+        },
+        {
+          "section": "kanban-board",
+          "name": "kanban-board-4",
+          "title": "Feature roadmap kanban board with vote-weighted cards across six delivery stages",
+          "label": "Feature Roadmap Votes",
+          "previewUrl": "https://reui.io/preview/base/kanban-board-4?ref=mcp",
+          "docsUrl": "https://reui.io/blocks/application/kanban-board/kanban-board-4?ref=mcp",
+          "thumbnail": "https://reui.io/thumbnails/blocks/kanban-board-4-light.webp"
+        },
+        {
+          "section": "stats",
+          "name": "stats-9",
+          "title": "Tasks overview stat card with animated completion progress bar and AI finish-time prediction",
+          "label": "Task Progress",
+          "previewUrl": "https://reui.io/preview/base/stats-9?ref=mcp",
+          "docsUrl": "https://reui.io/blocks/application/stats/stats-9?ref=mcp",
+          "thumbnail": "https://reui.io/thumbnails/blocks/stats-9-light.webp"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "section": "app-shell",
+        "fit": "partial",
+        "item": {
+          "name": "c-sidebar-1",
+          "type": "example",
+          "free": true,
+          "title": "Application shell with a workspace switcher",
+          "label": "Workspace Switcher",
+          "description": "Grouped navigation with count badges, row menus and a footer account menu.",
+          "install": "npx shadcn@latest add @reui/c-sidebar-1",
+          "previewUrl": "https://reui.io/preview/base/components/c-sidebar-1?ref=mcp",
+          "docsUrl": "https://reui.io/components/sidebar/c-sidebar-1?ref=mcp",
+          "thumbnail": "https://reui.io/thumbnails/components/c-sidebar-1-light.webp"
+        },
+        "alternates": [
+          {
+            "name": "c-sidebar-5",
+            "title": "Filtering, loading and empty states",
+            "label": "Filter & Loading",
+            "previewUrl": "https://reui.io/preview/base/components/c-sidebar-5?ref=mcp",
+            "thumbnail": "https://reui.io/thumbnails/components/c-sidebar-5-light.webp"
+          },
+          {
+            "name": "c-sidebar-4",
+            "title": "Right-hand inspector panel",
+            "label": "Inspector Panel",
+            "previewUrl": "https://reui.io/preview/base/components/c-sidebar-4?ref=mcp",
+            "thumbnail": "https://reui.io/thumbnails/components/c-sidebar-4-light.webp"
+          }
+        ]
+      },
+      {
+        "section": "navbar",
+        "fit": "generic",
+        "note": "No free example matches the navbar section of this intent. This is the closest free item; adapt it, or search that category yourself.",
+        "item": {
+          "name": "c-button-group-24",
+          "type": "example",
+          "free": true,
+          "title": "View switcher for dashboard layouts",
+          "label": "Dashboard Views",
+          "description": "View switcher for dashboard layouts",
+          "install": "npx shadcn@latest add @reui/c-button-group-24",
+          "previewUrl": "https://reui.io/preview/base/components/c-button-group-24?ref=mcp",
+          "docsUrl": "https://reui.io/components/button-group/c-button-group-24?ref=mcp",
+          "thumbnail": "https://reui.io/thumbnails/components/c-button-group-24-light.webp"
+        },
+        "alternates": [
+          {
+            "name": "c-skeleton-6",
+            "title": "Skeleton loader for a dashboard stats row",
+            "label": "Stats Row",
+            "previewUrl": "https://reui.io/preview/base/components/c-skeleton-6?ref=mcp",
+            "thumbnail": "https://reui.io/thumbnails/components/c-skeleton-6-light.webp"
+          },
+          {
+            "name": "c-breadcrumb-15",
+            "title": "Breadcrumb with project, user and document info",
+            "label": "Project & Document",
+            "previewUrl": "https://reui.io/preview/base/components/c-breadcrumb-15?ref=mcp",
+            "thumbnail": "https://reui.io/thumbnails/components/c-breadcrumb-15-light.webp"
+          }
+        ]
+      },
+      {
+        "section": "kanban-board",
+        "fit": "partial",
+        "item": {
+          "name": "c-kanban-1",
+          "type": "example",
+          "free": true,
+          "title": "Kanban board with placeholder overlay",
+          "label": "Placeholder Overlay",
+          "description": "Kanban board with placeholder overlay",
+          "install": "npx shadcn@latest add @reui/c-kanban-1",
+          "previewUrl": "https://reui.io/preview/base/components/c-kanban-1?ref=mcp",
+          "docsUrl": "https://reui.io/components/kanban/c-kanban-1?ref=mcp",
+          "thumbnail": "https://reui.io/thumbnails/components/c-kanban-1-light.webp",
+          "componentsUsed": [
+            "badge",
+            "kanban"
+          ]
+        },
+        "alternates": [
+          {
+            "name": "c-kanban-2",
+            "title": "Kanban board with dynamic overlay",
+            "label": "Dynamic Overlay",
+            "previewUrl": "https://reui.io/preview/base/components/c-kanban-2?ref=mcp",
+            "thumbnail": "https://reui.io/thumbnails/components/c-kanban-2-light.webp"
+          },
+          {
+            "name": "c-kanban-3",
+            "title": "Kanban board with frame columns",
+            "label": "Frame Columns",
+            "previewUrl": "https://reui.io/preview/base/components/c-kanban-3?ref=mcp",
+            "thumbnail": "https://reui.io/thumbnails/components/c-kanban-3-light.webp"
+          }
+        ]
+      },
+      {
+        "section": "stats",
+        "fit": "partial",
+        "item": {
+          "name": "c-skeleton-6",
+          "type": "example",
+          "free": true,
+          "title": "Skeleton loader for a dashboard stats row",
+          "label": "Stats Row",
+          "description": "Skeleton loader for a dashboard stats row",
+          "install": "npx shadcn@latest add @reui/c-skeleton-6",
+          "previewUrl": "https://reui.io/preview/base/components/c-skeleton-6?ref=mcp",
+          "docsUrl": "https://reui.io/components/skeleton/c-skeleton-6?ref=mcp",
+          "thumbnail": "https://reui.io/thumbnails/components/c-skeleton-6-light.webp"
+        },
+        "alternates": [
+          {
+            "name": "c-chart-20",
+            "title": "Donut chart with center stats",
+            "label": "Donut Center Stats",
+            "previewUrl": "https://reui.io/preview/base/components/c-chart-20?ref=mcp",
+            "thumbnail": "https://reui.io/thumbnails/components/c-chart-20-light.webp"
+          },
+          {
+            "name": "c-data-grid-25",
+            "title": "Data grid with summary stats footer",
+            "label": "Summary Stats Footer",
+            "previewUrl": "https://reui.io/preview/base/components/c-data-grid-25?ref=mcp",
+            "thumbnail": "https://reui.io/thumbnails/components/c-data-grid-25-light.webp"
+          }
+        ]
+      }
+    ],
+    "installSequence": [
+      "npx shadcn@latest add @reui/c-sidebar-1",
+      "npx shadcn@latest add @reui/c-kanban-1",
+      "npx shadcn@latest add @reui/c-skeleton-6"
+    ],
+    "next": "Install each section's example, read its componentsUsed APIs (get_component), and compose them into the page. Sections marked fit 'generic' are NOT in installSequence: no free example matches them, so pick one of their alternates deliberately or build that section from components instead."
+  },
+  "isError": false,
+  "text": "{\"intent\":\"project management dashboard\",\"plan\":\"kanban\",\"title\":\"Kanban / project board\",\"mergedFrom\":[\"kanban\",\"dashboard\"],\"mode\":\"free\",\"note\":\"Composed from FREE c-* examples, which is everything this plan can install.\",\"premiumAlternative\":{\"requiredPlan\":\"pro\",\"note\":\"The same page built from premium blocks. Every preview is public, so show the user before suggesting an upgrade.\",\"url\":\"https://reui.io/pricing?utm_content=compose-alt&ref=mcp\",\"sections\":[{\"section\":\"app-shell\",\"name\":\"app-shell-3\",\"title\":\"Inset sidebar app shell with per-project progress rings and a multi-type notifications popover\",\"label\":\"Project Tracker Sidebar\",\"previewUrl\":\"https://reui.io/preview/base/app-shell-3?ref=mcp\",\"docsUrl\":\"https://reui.io/blocks/application/app-shell/app-shell-3?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/blocks/app-shell-3-light.webp\"},{\"section\":\"navbar\",\"name\":\"navbar-3\",\"title\":\"Developer platform top navbar with breadcrumb org, project and environment switchers\",\"label\":\"Org & Environment Switcher\",\"previewUrl\":\"https://reui.io/preview/base/navbar-3?ref=mcp\",\"docsUrl\":\"https://reui.io/blocks/application/navbar/navbar-3?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/blocks/navbar-3-light.webp\"},{\"section\":\"kanban-board\",\"name\":\"kanban-board-4\",\"title\":\"Feature roadmap kanban board with vote-weighted cards across six delivery stages\",\"label\":\"Feature Roadmap Votes\",\"previewUrl\":\"https://reui.io/preview/base/kanban-board-4?ref=mcp\",\"docsUrl\":\"https://reui.io/blocks/application/kanban-board/kanban-board-4?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/blocks/kanban-board-4-light.webp\"},{\"section\":\"stats\",\"name\":\"stats-9\",\"title\":\"Tasks overview stat card with animated completion progress bar and AI finish-time prediction\",\"label\":\"Task Progress\",\"previewUrl\":\"https://reui.io/preview/base/stats-9?ref=mcp\",\"docsUrl\":\"https://reui.io/blocks/application/stats/stats-9?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/blocks/stats-9-light.webp\"}]},\"sections\":[{\"section\":\"app-shell\",\"fit\":\"partial\",\"item\":{\"name\":\"c-sidebar-1\",\"type\":\"example\",\"free\":true,\"title\":\"Application shell with a workspace switcher\",\"label\":\"Workspace Switcher\",\"description\":\"Grouped navigation with count badges, row menus and a footer account menu.\",\"install\":\"npx shadcn@latest add @reui/c-sidebar-1\",\"previewUrl\":\"https://reui.io/preview/base/components/c-sidebar-1?ref=mcp\",\"docsUrl\":\"https://reui.io/components/sidebar/c-sidebar-1?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-sidebar-1-light.webp\"},\"alternates\":[{\"name\":\"c-sidebar-5\",\"title\":\"Filtering, loading and empty states\",\"label\":\"Filter & Loading\",\"previewUrl\":\"https://reui.io/preview/base/components/c-sidebar-5?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-sidebar-5-light.webp\"},{\"name\":\"c-sidebar-4\",\"title\":\"Right-hand inspector panel\",\"label\":\"Inspector Panel\",\"previewUrl\":\"https://reui.io/preview/base/components/c-sidebar-4?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-sidebar-4-light.webp\"}]},{\"section\":\"navbar\",\"fit\":\"generic\",\"note\":\"No free example matches the navbar section of this intent. This is the closest free item; adapt it, or search that category yourself.\",\"item\":{\"name\":\"c-button-group-24\",\"type\":\"example\",\"free\":true,\"title\":\"View switcher for dashboard layouts\",\"label\":\"Dashboard Views\",\"description\":\"View switcher for dashboard layouts\",\"install\":\"npx shadcn@latest add @reui/c-button-group-24\",\"previewUrl\":\"https://reui.io/preview/base/components/c-button-group-24?ref=mcp\",\"docsUrl\":\"https://reui.io/components/button-group/c-button-group-24?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-button-group-24-light.webp\"},\"alternates\":[{\"name\":\"c-skeleton-6\",\"title\":\"Skeleton loader for a dashboard stats row\",\"label\":\"Stats Row\",\"previewUrl\":\"https://reui.io/preview/base/components/c-skeleton-6?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-skeleton-6-light.webp\"},{\"name\":\"c-breadcrumb-15\",\"title\":\"Breadcrumb with project, user and document info\",\"label\":\"Project & Document\",\"previewUrl\":\"https://reui.io/preview/base/components/c-breadcrumb-15?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-breadcrumb-15-light.webp\"}]},{\"section\":\"kanban-board\",\"fit\":\"partial\",\"item\":{\"name\":\"c-kanban-1\",\"type\":\"example\",\"free\":true,\"title\":\"Kanban board with placeholder overlay\",\"label\":\"Placeholder Overlay\",\"description\":\"Kanban board with placeholder overlay\",\"install\":\"npx shadcn@latest add @reui/c-kanban-1\",\"previewUrl\":\"https://reui.io/preview/base/components/c-kanban-1?ref=mcp\",\"docsUrl\":\"https://reui.io/components/kanban/c-kanban-1?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-kanban-1-light.webp\",\"componentsUsed\":[\"badge\",\"kanban\"]},\"alternates\":[{\"name\":\"c-kanban-2\",\"title\":\"Kanban board with dynamic overlay\",\"label\":\"Dynamic Overlay\",\"previewUrl\":\"https://reui.io/preview/base/components/c-kanban-2?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-kanban-2-light.webp\"},{\"name\":\"c-kanban-3\",\"title\":\"Kanban board with frame columns\",\"label\":\"Frame Columns\",\"previewUrl\":\"https://reui.io/preview/base/components/c-kanban-3?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-kanban-3-light.webp\"}]},{\"section\":\"stats\",\"fit\":\"partial\",\"item\":{\"name\":\"c-skeleton-6\",\"type\":\"example\",\"free\":true,\"title\":\"Skeleton loader for a dashboard stats row\",\"label\":\"Stats Row\",\"description\":\"Skeleton loader for a dashboard stats row\",\"install\":\"npx shadcn@latest add @reui/c-skeleton-6\",\"previewUrl\":\"https://reui.io/preview/base/components/c-skeleton-6?ref=mcp\",\"docsUrl\":\"https://reui.io/components/skeleton/c-skeleton-6?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-skeleton-6-light.webp\"},\"alternates\":[{\"name\":\"c-chart-20\",\"title\":\"Donut chart with center stats\",\"label\":\"Donut Center Stats\",\"previewUrl\":\"https://reui.io/preview/base/components/c-chart-20?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-chart-20-light.webp\"},{\"name\":\"c-data-grid-25\",\"title\":\"Data grid with summary stats footer\",\"label\":\"Summary Stats Footer\",\"previewUrl\":\"https://reui.io/preview/base/components/c-data-grid-25?ref=mcp\",\"thumbnail\":\"https://reui.io/thumbnails/components/c-data-grid-25-light.webp\"}]}],\"installSequence\":[\"npx shadcn@latest add @reui/c-sidebar-1\",\"npx shadcn@latest add @reui/c-kanban-1\",\"npx shadcn@latest add @reui/c-skeleton-6\"],\"next\":\"Install each section's example, read its componentsUsed APIs (get_component), and compose them into the page. Sections marked fit 'generic' are NOT in installSequence: no free example matches them, so pick one of their alternates deliberately or build that section from components instead.\"}"
+}

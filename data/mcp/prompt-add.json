@@ -1,0 +1,11 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": {
+        "type": "text",
+        "text": "Add a ReUI item: (ask the user what to add).\n1. Find it: `search(\"<item>\")` with a `type` hint, or `get_install_command(name)` if you already know the exact name. Confirm the pick with `get_component`/`get_example`.\n2. Show the user the pick's `previewUrl` (a live preview) so they can confirm it is what they want before installing - free components and examples especially.\n3. Detect the project's base UI library from `components.json` -> `style`: the part before the first `-` is the base (`base-nova` -> Base UI, `radix-nova` -> Radix UI). Write and adapt APIs for THAT base (Base UI `render` vs Radix `asChild`, Select `items`, etc.). The installed files and `c-*` examples are already base-correct - read them and reuse their wiring instead of guessing props.\n4. Install: run the result's `install` command, `npx shadcn@latest add @reui/<name> --yes` (premium needs `REUI_LICENSE_KEY`). ReUI items install as `@reui/<name>`, with `<name>` exactly as a ReUI tool returned it. The shadcn/ui components ReUI builds on (`button`, `dialog`, `select`, ...) are not ReUI items: install them by bare name (`npx shadcn@latest add button --yes`); a bare name in an item's `registryDependencies` is a shadcn/ui item. `badge` and `alert` exist in both registries (`@reui/badge` is ReUI's, bare `badge` is shadcn's). Templates are downloads from their page on reui.io, not `shadcn add` items.\n5. Wire it in with real typed data and the project's icons/tokens. Reuse-first: keep the shipped structure and styling, change only data/copy/props, map typed data instead of duplicating JSX, swap demo icons to the project's icon library, and align to semantic tokens (semantic tokens for meaning; raw palette only for categorical identity, paired for dark). Never write a prop, variant, or `@reui/...` name you didn't read in an inline `api`, an installed example, or a `search` result - run `validate_usage` to check first.\n6. Before calling it done, run `get_audit_checklist` and pass every gate: security (no `dangerouslySetInnerHTML`, `rel=noopener` on external links), accessibility (labelled icon-only controls, keyboard + visible focus, `role=status` for async messages), and scroll mechanics (`min-h-0` parent chain). Then typecheck + lint."
+      }
+    }
+  ]
+}

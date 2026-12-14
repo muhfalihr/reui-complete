@@ -1,0 +1,11 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": {
+        "type": "text",
+        "text": "Fix ReUI usage.\n1. Detect the project's base UI library from `components.json` -> `style`: the part before the first `-` is the base (`base-nova` -> Base UI, `radix-nova` -> Radix UI). Write and adapt APIs for THAT base (Base UI `render` vs Radix `asChild`, Select `items`, etc.). The installed files and `c-*` examples are already base-correct - read them and reuse their wiring instead of guessing props. A very common bug is using the wrong base's API (e.g. `asChild` in a Base UI project).\n2. Read the real API with `get_component(name)` and run `validate_usage` on the components + props in the code - it returns documented / notDocumented verdicts and did-you-mean suggestions. Replace anything notDocumented; don't push on invented props.\n3. Check icon imports match the project's icon library, semantic tokens are used (no raw palette for states), and scroll containers use a real `min-h-0` parent chain.\n4. Cover the states the UI is missing (empty / loading / error) and any responsive breakage.\n5. Before calling it done, run `get_audit_checklist` and pass every gate: security (no `dangerouslySetInnerHTML`, `rel=noopener` on external links), accessibility (labelled icon-only controls, keyboard + visible focus, `role=status` for async messages), and scroll mechanics (`min-h-0` parent chain). Then typecheck + lint."
+      }
+    }
+  ]
+}

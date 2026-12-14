@@ -1,0 +1,533 @@
+{
+  "json": {
+    "type": "example",
+    "count": 87,
+    "categories": [
+      {
+        "category": "button",
+        "count": 61,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/button-light.png"
+      },
+      {
+        "category": "button-group",
+        "count": 57,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/button-group-light.png"
+      },
+      {
+        "category": "stepper",
+        "count": 44,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/stepper-light.png"
+      },
+      {
+        "category": "input-group",
+        "count": 40,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/input-group-light.png"
+      },
+      {
+        "category": "avatar",
+        "count": 35,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/avatar-light.png"
+      },
+      {
+        "category": "data-grid",
+        "count": 34,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/data-grid-light.png"
+      },
+      {
+        "category": "select",
+        "count": 33,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/select-light.png"
+      },
+      {
+        "category": "input",
+        "count": 31,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/input-light.png"
+      },
+      {
+        "category": "calendar",
+        "count": 30,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/calendar-light.png"
+      },
+      {
+        "category": "combobox",
+        "count": 28,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/combobox-light.png"
+      },
+      {
+        "category": "code-block",
+        "count": 27,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/code-block-light.png"
+      },
+      {
+        "category": "badge",
+        "count": 25,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/badge-light.png"
+      },
+      {
+        "category": "chart",
+        "count": 25,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/chart-light.png"
+      },
+      {
+        "category": "checkbox",
+        "count": 22,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/checkbox-light.png"
+      },
+      {
+        "category": "trace",
+        "count": 22,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/trace-light.png"
+      },
+      {
+        "category": "cascader",
+        "count": 21,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/cascader-light.png"
+      },
+      {
+        "category": "sonner",
+        "count": 21,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/sonner-light.png"
+      },
+      {
+        "category": "alert",
+        "count": 20,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/alert-light.png"
+      },
+      {
+        "category": "empty",
+        "count": 20,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/empty-light.png"
+      },
+      {
+        "category": "frame",
+        "count": 19,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/frame-light.png"
+      },
+      {
+        "category": "card",
+        "count": 18,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/card-light.png"
+      },
+      {
+        "category": "dropdown-menu",
+        "count": 18,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/dropdown-menu-light.png"
+      },
+      {
+        "category": "icon-tile",
+        "count": 17,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/icon-tile-light.png"
+      },
+      {
+        "category": "radio-group",
+        "count": 17,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/radio-group-light.png"
+      },
+      {
+        "category": "table",
+        "count": 17,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/table-light.png"
+      },
+      {
+        "category": "toggle-group",
+        "count": 16,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/toggle-group-light.png"
+      },
+      {
+        "category": "tooltip",
+        "count": 16,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/tooltip-light.png"
+      },
+      {
+        "category": "breadcrumb",
+        "count": 15,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/breadcrumb-light.png"
+      },
+      {
+        "category": "color-picker",
+        "count": 15,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/color-picker-light.png"
+      },
+      {
+        "category": "file-type",
+        "count": 15,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/file-type-light.png"
+      },
+      {
+        "category": "pagination",
+        "count": 15,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/pagination-light.png"
+      },
+      {
+        "category": "alert-dialog",
+        "count": 14,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/alert-dialog-light.png"
+      },
+      {
+        "category": "switch",
+        "count": 14,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/switch-light.png"
+      },
+      {
+        "category": "toggle",
+        "count": 14,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/toggle-light.png"
+      },
+      {
+        "category": "label",
+        "count": 13,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/label-light.png"
+      },
+      {
+        "category": "time-picker",
+        "count": 13,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/time-picker-light.png"
+      },
+      {
+        "category": "autocomplete",
+        "count": 12,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/autocomplete-light.png"
+      },
+      {
+        "category": "filters",
+        "count": 12,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/filters-light.png"
+      },
+      {
+        "category": "item",
+        "count": 12,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/item-light.png"
+      },
+      {
+        "category": "signature-pad",
+        "count": 12,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/signature-pad-light.png"
+      },
+      {
+        "category": "slider",
+        "count": 12,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/slider-light.png"
+      },
+      {
+        "category": "spinner",
+        "count": 12,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/spinner-light.png"
+      },
+      {
+        "category": "timeline",
+        "count": 12,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/timeline-light.png"
+      },
+      {
+        "category": "accordion",
+        "count": 11,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/accordion-light.png"
+      },
+      {
+        "category": "carousel",
+        "count": 11,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/carousel-light.png"
+      },
+      {
+        "category": "field",
+        "count": 11,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/field-light.png"
+      },
+      {
+        "category": "popover",
+        "count": 11,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/popover-light.png"
+      },
+      {
+        "category": "collapsible",
+        "count": 10,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/collapsible-light.png"
+      },
+      {
+        "category": "context-menu",
+        "count": 10,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/context-menu-light.png"
+      },
+      {
+        "category": "dialog",
+        "count": 10,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/dialog-light.png"
+      },
+      {
+        "category": "file-upload",
+        "count": 10,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/file-upload-light.png"
+      },
+      {
+        "category": "resizable",
+        "count": 10,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/resizable-light.png"
+      },
+      {
+        "category": "skeleton",
+        "count": 10,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/skeleton-light.png"
+      },
+      {
+        "category": "rating",
+        "count": 9,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/rating-light.png"
+      },
+      {
+        "category": "tabs",
+        "count": 9,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/tabs-light.png"
+      },
+      {
+        "category": "aspect-ratio",
+        "count": 8,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/aspect-ratio-light.png"
+      },
+      {
+        "category": "command",
+        "count": 8,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/command-light.png"
+      },
+      {
+        "category": "emoji-picker",
+        "count": 8,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/emoji-picker-light.png"
+      },
+      {
+        "category": "gantt",
+        "count": 8,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/gantt-light.png"
+      },
+      {
+        "category": "hover-card",
+        "count": 8,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/hover-card-light.png"
+      },
+      {
+        "category": "phone-input",
+        "count": 8,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/phone-input-light.png"
+      },
+      {
+        "category": "progress",
+        "count": 8,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/progress-light.png"
+      },
+      {
+        "category": "sortable",
+        "count": 8,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/sortable-light.png"
+      },
+      {
+        "category": "bubble",
+        "count": 7,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/bubble-light.png"
+      },
+      {
+        "category": "message",
+        "count": 7,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/message-light.png"
+      },
+      {
+        "category": "questionnaire",
+        "count": 7,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/questionnaire-light.png"
+      },
+      {
+        "category": "tree",
+        "count": 7,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/tree-light.png"
+      },
+      {
+        "category": "attachment",
+        "count": 6,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/attachment-light.png"
+      },
+      {
+        "category": "icon-stack",
+        "count": 6,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/icon-stack-light.png"
+      },
+      {
+        "category": "input-otp",
+        "count": 6,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/input-otp-light.png"
+      },
+      {
+        "category": "kanban",
+        "count": 6,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/kanban-light.png"
+      },
+      {
+        "category": "kbd",
+        "count": 6,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/kbd-light.png"
+      },
+      {
+        "category": "marker",
+        "count": 6,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/marker-light.png"
+      },
+      {
+        "category": "message-scroller",
+        "count": 6,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/message-scroller-light.png"
+      },
+      {
+        "category": "native-select",
+        "count": 6,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/native-select-light.png"
+      },
+      {
+        "category": "number-field",
+        "count": 6,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/number-field-light.png"
+      },
+      {
+        "category": "separator",
+        "count": 6,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/separator-light.png"
+      },
+      {
+        "category": "textarea",
+        "count": 6,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/textarea-light.png"
+      },
+      {
+        "category": "drawer",
+        "count": 5,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/drawer-light.png"
+      },
+      {
+        "category": "event-calendar",
+        "count": 5,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/event-calendar-light.png"
+      },
+      {
+        "category": "menubar",
+        "count": 5,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/menubar-light.png"
+      },
+      {
+        "category": "scroll-area",
+        "count": 5,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/scroll-area-light.png"
+      },
+      {
+        "category": "sidebar",
+        "count": 5,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/sidebar-light.png"
+      },
+      {
+        "category": "date-selector",
+        "count": 4,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/date-selector-light.png"
+      },
+      {
+        "category": "navigation-menu",
+        "count": 4,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/navigation-menu-light.png"
+      },
+      {
+        "category": "sheet",
+        "count": 4,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/sheet-light.png"
+      },
+      {
+        "category": "scrollspy",
+        "count": 2,
+        "type": "example",
+        "thumbnail": "https://reui.io/screenshots/components/scrollspy-light.png"
+      }
+    ],
+    "next": "Each count is how many examples the category holds. Narrow with search(type:\"example\", category:\"<slug>\"). Or list one category's examples with get_examples(\"<slug>\"); for a ReUI component that list also includes the examples that use it."
+  },
+  "isError": false,
+  "text": "{\"type\":\"example\",\"count\":87,\"categories\":[{\"category\":\"button\",\"count\":61,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/button-light.png\"},{\"category\":\"button-group\",\"count\":57,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/button-group-light.png\"},{\"category\":\"stepper\",\"count\":44,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/stepper-light.png\"},{\"category\":\"input-group\",\"count\":40,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/input-group-light.png\"},{\"category\":\"avatar\",\"count\":35,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/avatar-light.png\"},{\"category\":\"data-grid\",\"count\":34,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/data-grid-light.png\"},{\"category\":\"select\",\"count\":33,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/select-light.png\"},{\"category\":\"input\",\"count\":31,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/input-light.png\"},{\"category\":\"calendar\",\"count\":30,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/calendar-light.png\"},{\"category\":\"combobox\",\"count\":28,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/combobox-light.png\"},{\"category\":\"code-block\",\"count\":27,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/code-block-light.png\"},{\"category\":\"badge\",\"count\":25,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/badge-light.png\"},{\"category\":\"chart\",\"count\":25,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/chart-light.png\"},{\"category\":\"checkbox\",\"count\":22,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/checkbox-light.png\"},{\"category\":\"trace\",\"count\":22,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/trace-light.png\"},{\"category\":\"cascader\",\"count\":21,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/cascader-light.png\"},{\"category\":\"sonner\",\"count\":21,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/sonner-light.png\"},{\"category\":\"alert\",\"count\":20,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/alert-light.png\"},{\"category\":\"empty\",\"count\":20,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/empty-light.png\"},{\"category\":\"frame\",\"count\":19,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/frame-light.png\"},{\"category\":\"card\",\"count\":18,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/card-light.png\"},{\"category\":\"dropdown-menu\",\"count\":18,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/dropdown-menu-light.png\"},{\"category\":\"icon-tile\",\"count\":17,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/icon-tile-light.png\"},{\"category\":\"radio-group\",\"count\":17,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/radio-group-light.png\"},{\"category\":\"table\",\"count\":17,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/table-light.png\"},{\"category\":\"toggle-group\",\"count\":16,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/toggle-group-light.png\"},{\"category\":\"tooltip\",\"count\":16,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/tooltip-light.png\"},{\"category\":\"breadcrumb\",\"count\":15,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/breadcrumb-light.png\"},{\"category\":\"color-picker\",\"count\":15,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/color-picker-light.png\"},{\"category\":\"file-type\",\"count\":15,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/file-type-light.png\"},{\"category\":\"pagination\",\"count\":15,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/pagination-light.png\"},{\"category\":\"alert-dialog\",\"count\":14,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/alert-dialog-light.png\"},{\"category\":\"switch\",\"count\":14,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/switch-light.png\"},{\"category\":\"toggle\",\"count\":14,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/toggle-light.png\"},{\"category\":\"label\",\"count\":13,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/label-light.png\"},{\"category\":\"time-picker\",\"count\":13,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/time-picker-light.png\"},{\"category\":\"autocomplete\",\"count\":12,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/autocomplete-light.png\"},{\"category\":\"filters\",\"count\":12,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/filters-light.png\"},{\"category\":\"item\",\"count\":12,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/item-light.png\"},{\"category\":\"signature-pad\",\"count\":12,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/signature-pad-light.png\"},{\"category\":\"slider\",\"count\":12,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/slider-light.png\"},{\"category\":\"spinner\",\"count\":12,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/spinner-light.png\"},{\"category\":\"timeline\",\"count\":12,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/timeline-light.png\"},{\"category\":\"accordion\",\"count\":11,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/accordion-light.png\"},{\"category\":\"carousel\",\"count\":11,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/carousel-light.png\"},{\"category\":\"field\",\"count\":11,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/field-light.png\"},{\"category\":\"popover\",\"count\":11,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/popover-light.png\"},{\"category\":\"collapsible\",\"count\":10,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/collapsible-light.png\"},{\"category\":\"context-menu\",\"count\":10,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/context-menu-light.png\"},{\"category\":\"dialog\",\"count\":10,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/dialog-light.png\"},{\"category\":\"file-upload\",\"count\":10,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/file-upload-light.png\"},{\"category\":\"resizable\",\"count\":10,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/resizable-light.png\"},{\"category\":\"skeleton\",\"count\":10,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/skeleton-light.png\"},{\"category\":\"rating\",\"count\":9,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/rating-light.png\"},{\"category\":\"tabs\",\"count\":9,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/tabs-light.png\"},{\"category\":\"aspect-ratio\",\"count\":8,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/aspect-ratio-light.png\"},{\"category\":\"command\",\"count\":8,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/command-light.png\"},{\"category\":\"emoji-picker\",\"count\":8,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/emoji-picker-light.png\"},{\"category\":\"gantt\",\"count\":8,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/gantt-light.png\"},{\"category\":\"hover-card\",\"count\":8,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/hover-card-light.png\"},{\"category\":\"phone-input\",\"count\":8,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/phone-input-light.png\"},{\"category\":\"progress\",\"count\":8,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/progress-light.png\"},{\"category\":\"sortable\",\"count\":8,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/sortable-light.png\"},{\"category\":\"bubble\",\"count\":7,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/bubble-light.png\"},{\"category\":\"message\",\"count\":7,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/message-light.png\"},{\"category\":\"questionnaire\",\"count\":7,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/questionnaire-light.png\"},{\"category\":\"tree\",\"count\":7,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/tree-light.png\"},{\"category\":\"attachment\",\"count\":6,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/attachment-light.png\"},{\"category\":\"icon-stack\",\"count\":6,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/icon-stack-light.png\"},{\"category\":\"input-otp\",\"count\":6,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/input-otp-light.png\"},{\"category\":\"kanban\",\"count\":6,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/kanban-light.png\"},{\"category\":\"kbd\",\"count\":6,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/kbd-light.png\"},{\"category\":\"marker\",\"count\":6,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/marker-light.png\"},{\"category\":\"message-scroller\",\"count\":6,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/message-scroller-light.png\"},{\"category\":\"native-select\",\"count\":6,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/native-select-light.png\"},{\"category\":\"number-field\",\"count\":6,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/number-field-light.png\"},{\"category\":\"separator\",\"count\":6,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/separator-light.png\"},{\"category\":\"textarea\",\"count\":6,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/textarea-light.png\"},{\"category\":\"drawer\",\"count\":5,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/drawer-light.png\"},{\"category\":\"event-calendar\",\"count\":5,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/event-calendar-light.png\"},{\"category\":\"menubar\",\"count\":5,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/menubar-light.png\"},{\"category\":\"scroll-area\",\"count\":5,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/scroll-area-light.png\"},{\"category\":\"sidebar\",\"count\":5,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/sidebar-light.png\"},{\"category\":\"date-selector\",\"count\":4,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/date-selector-light.png\"},{\"category\":\"navigation-menu\",\"count\":4,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/navigation-menu-light.png\"},{\"category\":\"sheet\",\"count\":4,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/sheet-light.png\"},{\"category\":\"scrollspy\",\"count\":2,\"type\":\"example\",\"thumbnail\":\"https://reui.io/screenshots/components/scrollspy-light.png\"}],\"next\":\"Each count is how many examples the category holds. Narrow with search(type:\\\"example\\\", category:\\\"<slug>\\\"). Or list one category's examples with get_examples(\\\"<slug>\\\"); for a ReUI component that list also includes the examples that use it.\"}"
+}

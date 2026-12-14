@@ -1,0 +1,1214 @@
+[
+ {
+  "slug": "atlas-admin",
+  "name": "Atlas",
+  "description": "Next.js 16 admin dashboard template: user directory, roles matrix, access requests, audit log, billing, deals and reports. 18 screens, frontend only.",
+  "category": "Dashboard",
+  "url": "https://reui.io/template/atlas-admin",
+  "free": false,
+  "version": "1.1.0",
+  "updated": "2026-12-09",
+  "keywords": [
+   "Base UI",
+   "Next.js",
+   "React",
+   "Recharts",
+   "Tailwind CSS",
+   "TanStack Table",
+   "TypeScript"
+  ],
+  "faq": [
+   {
+    "q": "Does Atlas include a backend?",
+    "a": "No, it is frontend only. Each feature keeps its rows in a typed fixture module and each view holds its own table state in useState, so swapping the data source leaves columns, sheets and pages alone. Edits live in component state, so a reload restores the seed rows. Fetch in the route's server component and pass rows down, or make the fixture modules async."
+   },
+   {
+    "q": "Is authentication actually wired up?",
+    "a": "No. Log in, sign up and forgot password are built on a split screen layout in their own route group, but any submit routes you to the dashboard and no route is guarded. The sign in form arrives prefilled with demo credentials. Add your provider, then guard the app route group layout."
+   },
+   {
+    "q": "What is on the home dashboard?",
+    "a": "A security telemetry overview: four metric tiles, threat vector and network flow panels, a load panel with an active list, and a full width team timesheet grid. The layout is the reusable part. The panels read one data file and the timesheet grid keeps its own."
+   }
+  ],
+  "related": [
+   {
+    "name": "Robot Fleet",
+    "url": "https://reui.io/template/robot-fleet"
+   },
+   {
+    "name": "Golf Robot Fleet",
+    "url": "https://reui.io/template/golf-robot-fleet"
+   },
+   {
+    "name": "Merchant",
+    "url": "https://reui.io/template/merchant-retail"
+   }
+  ]
+ },
+ {
+  "slug": "cohort-hr",
+  "name": "Cohort",
+  "description": "Laravel 13 and Inertia HR template with a real Eloquent backend: directory, leave calendar, timesheets, hiring board and approvals. Sample company seeded.",
+  "category": "SaaS",
+  "url": "https://reui.io/template/cohort-hr",
+  "free": false,
+  "version": "1.0.0",
+  "updated": "2026-12-09",
+  "keywords": [
+   "Base UI",
+   "Inertia.js",
+   "Laravel",
+   "Pest",
+   "React",
+   "Recharts",
+   "SQLite",
+   "Tailwind CSS",
+   "TanStack Table",
+   "TypeScript",
+   "Vite"
+  ],
+  "faq": [
+   {
+    "q": "Roster ships the same screens. Why pick this one?",
+    "a": "Roster is the same people operations product as a React SPA reading typed mock modules, so its edits live in the browser. Cohort is Laravel 13 and Inertia over Eloquent: the directory, calendar, timesheets, board and queue are the same, but every write goes through a controller and a form request into SQLite. Golden fixtures dumped from Roster's TypeScript sit in tests/fixtures, and 53 of them are asserted against this backend, so the JSON the React components receive is identical."
+   },
+   {
+    "q": "Is authentication actually wired?",
+    "a": "Yes. Laravel Fortify handles sign-in, registration, password reset, email verification, two-factor with confirmation and passkeys. Every screen sits behind the auth middleware, all of them except the profile settings page also require a verified email, and Security adds a password confirmation gate. Seeding creates one account, nick@reui.io, and the README prints its password."
+   },
+   {
+    "q": "What is seeded, and does the app use today's date?",
+    "a": "Seeding builds Cohort UK: 21 people, 5 job openings, 36 candidates, 34 leave requests and four weeks of timesheets. Now is pinned to 2026-07-30 in app/Support/Today.php rather than read from the clock, because the seed and the parity fixtures were authored against that instant. Replace the seed and you swap that constant for the wall clock. The Dockerfile migrates at build time and keeps seeding behind a build arg, so a deploy does not ship the demo company."
+   }
+  ],
+  "related": [
+   {
+    "name": "Mesh",
+    "url": "https://reui.io/template/mesh-whiteboard"
+   },
+   {
+    "name": "Echo",
+    "url": "https://reui.io/template/echo-chat"
+   },
+   {
+    "name": "Verve",
+    "url": "https://reui.io/template/verve-crm"
+   }
+  ]
+ },
+ {
+  "slug": "echo-chat",
+  "name": "Echo",
+  "description": "A Next.js 16 AI chat template: addressable conversations, a file panel that docks beside the transcript, projects and scheduled tasks. No API keys.",
+  "category": "SaaS",
+  "url": "https://reui.io/template/echo-chat",
+  "free": false,
+  "version": "1.0.0",
+  "updated": "2026-12-11",
+  "keywords": [
+   "Base UI",
+   "Next.js",
+   "React",
+   "React Hook Form",
+   "Shiki",
+   "Tailwind CSS",
+   "TypeScript",
+   "Vitest",
+   "Zod",
+   "pdf.js"
+  ],
+  "faq": [
+   {
+    "q": "Does it include a backend, and do my chats survive a reload?",
+    "a": "No backend. Conversations, projects and scheduled tasks each live in a React context provider under features/, so sending a message, creating a project or pausing a task holds for the session and is gone on reload. Two things do persist: what you set in Settings is written to localStorage by features/settings/lib/preferences-provider.tsx, and the sidebar width and collapsed state ride in a chat_sidebar cookie the server reads. Replies come from draftReply() in features/chat/components/chat/data.ts, which drafts an answer on a timer rather than calling a model, so going live means replacing that call and the three providers."
+   },
+   {
+    "q": "Is the sign-in screen wired, or is it decorative?",
+    "a": "Decorative. It is the ReUI sign-in block, it lives in features/auth/, and it is reached only by Sign Out in the account menu: there is no auth route group, no session and no guarded route. The form checks that the email parses and the password is not empty, then flips a boolean in features/chat/components/workspace-actions.tsx back to the workspace, and the Google and Apple buttons do the same after a toast. Real auth means a credential exchange in features/auth/components/auth.tsx plus a proxy.ts, which is what Next 16 renamed middleware to."
+   },
+   {
+    "q": "How is this different from Flux, the other Next.js AI template?",
+    "a": "Flux is the console behind agents: run queue, step traces, approvals, evals and token spend. Echo is the surface a person types into, four destinations built around one conversation. Know what is still rough before you choose it: Share chat records the chat as shared even when the clipboard write fails and only toasts Copy failed, the task sheet's End Repeat is a raw date input, scheduled rows are not clickable where project rows are, and the composer footer line measures 4.35 to 1 against the 4.5 to 1 AA threshold in light theme."
+   }
+  ],
+  "related": [
+   {
+    "name": "Mesh",
+    "url": "https://reui.io/template/mesh-whiteboard"
+   },
+   {
+    "name": "Verve",
+    "url": "https://reui.io/template/verve-crm"
+   },
+   {
+    "name": "Miro",
+    "url": "https://reui.io/template/miro-clinic"
+   }
+  ]
+ },
+ {
+  "slug": "filebox-drive",
+  "name": "Filebox",
+  "description": "Laravel 13 and Inertia cloud storage template: folders, uploads, inherited sharing, revisions and a bin that survive a reload, behind Fortify sign-in.",
+  "category": "SaaS",
+  "url": "https://reui.io/template/filebox-drive",
+  "free": false,
+  "version": "1.0.0",
+  "updated": "2026-12-09",
+  "keywords": [
+   "Base UI",
+   "Inertia.js",
+   "Laravel",
+   "Pest",
+   "React",
+   "SQLite",
+   "Tailwind CSS",
+   "TanStack Table",
+   "TypeScript",
+   "Vite",
+   "pdf.js"
+  ],
+  "faq": [
+   {
+    "q": "Do my edits survive a reload, and where do uploaded files go?",
+    "a": "Yes. A new folder, a rename, a move, a star, a trash and a share edit all go through a controller into SQLite and are still there after a restart. Uploaded bytes go to the disk DRIVE_DISK names, which defaults to storage/app/public, so run php artisan storage:link once: composer setup does not, and without it the row saves while its preview URL answers 404. Point DRIVE_DISK at s3 and the same controller writes there instead."
+   },
+   {
+    "q": "Filespace ships the same drive. Why this one?",
+    "a": "Two stacks, one product. Filespace is the Next.js build, where the drive is a module in the browser and the login form has no session behind it. Here the same screens sit on Laravel 13 and Inertia: drive_nodes, drive_shares and drive_versions are tables, Fortify issues the session, and a PHP host is what you deploy to. Decide on what your team already runs, because the screens are the same either way."
+   },
+   {
+    "q": "Every signed-in account sees the same drive. Can I scope it per user?",
+    "a": "Not as it ships. There are no policies and no gates: DriveTree::snapshot() serialises the whole tree to anyone who is signed in, and the share panel records who may reach a node without the write path reading it back. That is why ALLOW_REGISTRATION is false by default and GuardRegistration answers the register routes with a 404 rather than a 403. Scoping it means policies on the six drive controllers and a where clause in that snapshot."
+   }
+  ],
+  "related": [
+   {
+    "name": "Echo",
+    "url": "https://reui.io/template/echo-chat"
+   },
+   {
+    "name": "Mesh",
+    "url": "https://reui.io/template/mesh-whiteboard"
+   },
+   {
+    "name": "Verve",
+    "url": "https://reui.io/template/verve-crm"
+   }
+  ]
+ },
+ {
+  "slug": "filespace-drive",
+  "name": "Filespace",
+  "description": "A Next.js 16 cloud storage and file manager template: folder tree, upload, inherited sharing, and previews that parse the real file. No backend needed.",
+  "category": "SaaS",
+  "url": "https://reui.io/template/filespace-drive",
+  "free": false,
+  "version": "1.0.0",
+  "updated": "2026-12-09",
+  "keywords": [
+   "Base UI",
+   "Next.js",
+   "React",
+   "Tailwind CSS",
+   "TanStack Table",
+   "TypeScript",
+   "Vitest",
+   "pdf.js"
+  ],
+  "faq": [
+   {
+    "q": "Does it include a backend, and what happens to files I upload?",
+    "a": "No backend. Everything above lib/data reaches the drive only through the DriveRepository interface, and the shipped implementation is an in-memory store, so an upload, a rename or a move survives navigation and is gone on reload. Going live means implementing lib/data/live/drive.ts and setting NEXT_PUBLIC_DATA_MODE=live; no component changes. Creates await the repository rather than going optimistic, because the id is the server's to mint, and an unimplemented live adapter throws instead of drawing an empty drive."
+   },
+   {
+    "q": "How is this different from Filebox, and which one should I buy?",
+    "a": "One drive, one ReUI design, built twice. Filespace is the Next.js 16 build, and it stops at the data seam: the drive runs in the browser, there is no database and no server session, and the sign-in screen is a screen rather than a gate. Filebox is Laravel 13 and Inertia, and it ships the half this one leaves open, from Eloquent tables for nodes, shares and versions to Fortify sign-in with two-factor and passkeys. Buy Filespace when the storage and the API already exist and what is missing is the interface and something typed to hook it to; buy Filebox when you want the schema and the login shipped in the box."
+   },
+   {
+    "q": "Is authentication wired, or is the sign-in screen decorative?",
+    "a": "Decorative. There is no session, no middleware and no route guard: sign-in checks that both fields are filled, then sends you to the drive, and the Google and Apple buttons do the same. Sign-up validates all five of its fields in the browser and lands in the same place. Every route in the app is reachable without signing in at all."
+   }
+  ],
+  "related": [
+   {
+    "name": "Echo",
+    "url": "https://reui.io/template/echo-chat"
+   },
+   {
+    "name": "Mesh",
+    "url": "https://reui.io/template/mesh-whiteboard"
+   },
+   {
+    "name": "Verve",
+    "url": "https://reui.io/template/verve-crm"
+   }
+  ]
+ },
+ {
+  "slug": "flowly-app",
+  "name": "Flowly",
+  "description": "Next.js 16 workflow automation template: a drag and drop step canvas, an AI agent builder, a run dashboard and ten settings sections. No API keys.",
+  "category": "Dashboard",
+  "url": "https://reui.io/template/flowly-app",
+  "free": false,
+  "version": "1.0.0",
+  "updated": "2026-12-11",
+  "keywords": [
+   "Base UI",
+   "Motion",
+   "Next.js",
+   "React",
+   "React Flow",
+   "React Hook Form",
+   "Recharts",
+   "Tailwind CSS",
+   "TanStack Table",
+   "TypeScript",
+   "Vitest",
+   "Zod"
+  ],
+  "faq": [
+   {
+    "q": "Does it include a backend, and do the workflows I draw survive a reload?",
+    "a": "No backend. The workflows and agents every page shares sit in one React provider, components/workspace/workspace-provider.tsx, mounted in app/(app)/layout.tsx, so creating, pausing or deleting a record holds while you move between pages and returns to the seeds in lib/workspace/ on a full reload. The two canvases are narrower still: each holds its graph in useNodesState and useEdgesState inside its own page, so leaving an editor drops the steps you added and the undo history with them; only the theme and the sidebar's open state outlive a reload, in localStorage and a sidebar_state cookie. Going live means seeding the provider from your API and writing each handler through to it; every page reads the arrays through useWorkspace() and none of them cares where they came from."
+   },
+   {
+    "q": "Is the sign-in screen wired, or is it decorative?",
+    "a": "Decorative, and no route is guarded. /login is the ReUI sign-in block, it lives in features/auth/, it is reached only by Sign Out in the account menu, and each path simulates its result: Google and GitHub push to /dashboard on a 700ms timer, Use Single Sign-On validates the work email against a personal-domain list first, and Continue shows a sent state whose Open sign-in link does the same push. There is no session, no proxy.ts, which is what Next 16 renamed middleware to, and no cookie that gates a route. Real auth means a credential exchange in features/auth/components/sign-in-form.tsx plus a proxy.ts matching app/(app)."
+   },
+   {
+    "q": "How is this different from Flux, the catalog's other Next.js AI template?",
+    "a": "Flux is the console you watch agents from: run queue, step traces, approvals, evals and token spend. Flowly is where the work gets drawn, on two React Flow canvases that nothing else in the catalog ships, with the lists and the dashboard behind them. Know three limits before you choose it: Ask AI matches your prompt against a keyword table in ai-chat/data.tsx instead of calling a model, Run once replays a scripted walk over whatever graph is on screen, and the Workflow Editor's minimap hides itself whenever the canvas is 540px or narrower, which on a 768 to 812px window is at rest."
+   }
+  ],
+  "related": [
+   {
+    "name": "Robot Fleet",
+    "url": "https://reui.io/template/robot-fleet"
+   },
+   {
+    "name": "Golf Robot Fleet",
+    "url": "https://reui.io/template/golf-robot-fleet"
+   },
+   {
+    "name": "Merchant",
+    "url": "https://reui.io/template/merchant-retail"
+   }
+  ]
+ },
+ {
+  "slug": "flux-agentops",
+  "name": "Flux",
+  "description": "Next.js 16 AI agent console template: run queue, step traces, approvals, a tool matrix, evals and token spend. Base UI, typed fixtures, no keys.",
+  "category": "Dashboard",
+  "url": "https://reui.io/template/flux-agentops",
+  "free": false,
+  "version": "1.0.0",
+  "updated": "2026-12-10",
+  "keywords": [
+   "Base UI",
+   "Next.js",
+   "React",
+   "React Hook Form",
+   "Recharts",
+   "Tailwind CSS",
+   "TanStack Query",
+   "TanStack Table",
+   "TypeScript",
+   "Vitest",
+   "Zod"
+  ],
+  "faq": [
+   {
+    "q": "Does it include a backend, and what happens to a run I create?",
+    "a": "No backend. Each screen holds its ReUI block's typed fixture module in React state, so creating a run, approving a request or saving the tool matrix works for the session and resets on reload. A second layer under lib/data/ carries the domain types, seeds, an in-memory store and eleven async service modules, and the shell already reads it for the approvals badge, the spend card, notifications and search. Wiring a page means pointing it at those services, or at your own API, without moving the components."
+   },
+   {
+    "q": "Is authentication wired, or is the sign-in screen decorative?",
+    "a": "It signs you in, but nothing is guarded. lib/auth/session.ts accepts demo@reui.io with demo1234, or any seeded address with that password, keeps a user id in localStorage and mirrors it to a cookie. proxy.ts, which is Next 16's renamed middleware, reads that cookie and performs exactly one redirect: signed in and reaching an auth route sends you back to the console. The console itself is open by design, the six lines that gate it sit commented in proxy.ts, and the Google and Apple buttons are markup only."
+   },
+   {
+    "q": "How is this different from a generic admin dashboard template?",
+    "a": "The screens are agent operations rather than CRUD on a customer table: a step trace that expands to per-call latency, an approval queue on a four hour SLA that will not reject without a reason, a tool matrix drafted separately for Production, Staging and Development, and eval cases scored against a baseline release. Memory is its own table, where every remembered fact carries a confidence score and the run that produced it. One limit worth knowing first: /runs/[runId] renders a single fixture trace, so any id in the URL shows the same steps until you point the route at a run service."
+   }
+  ],
+  "related": [
+   {
+    "name": "Robot Fleet",
+    "url": "https://reui.io/template/robot-fleet"
+   },
+   {
+    "name": "Golf Robot Fleet",
+    "url": "https://reui.io/template/golf-robot-fleet"
+   },
+   {
+    "name": "Merchant",
+    "url": "https://reui.io/template/merchant-retail"
+   }
+  ]
+ },
+ {
+  "slug": "golf-robot-fleet",
+  "name": "Golf Robot Fleet",
+  "description": "Next.js golf club management template: tee sheet, members and handicaps, events, pro shop, robot deliveries and a course painted in code. Dark only, mock data.",
+  "category": "Dashboard",
+  "url": "https://reui.io/template/golf-robot-fleet",
+  "free": false,
+  "version": "1.0.0",
+  "updated": "2026-12-10",
+  "keywords": [
+   "Base UI",
+   "Hugeicons",
+   "Next.js",
+   "React",
+   "Tailwind CSS",
+   "TypeScript",
+   "shadcn/ui"
+  ],
+  "faq": [
+   {
+    "q": "Does it include a backend, is sign in real, and do edits survive a reload?",
+    "a": "No backend and no auth: there is no sign in page, nothing is guarded, and Sign out in the account menu asks to confirm, then only shows a notice. Pages read plain getters in `lib/data`, one module per section, over typed fixtures. A booking, a sale or a payment lives in that page's state with an Undo, and a reload starts from the fixtures again; only the Robots section keeps one fleet across its list and a robot's page."
+   },
+   {
+    "q": "Is there a light theme?",
+    "a": "No, it is dark only. `app/layout.tsx` forces dark through next-themes, and the account menu's Theme switch opens on Dark: picking Light shows a tip, \"Light version is coming next\", and switches nothing, while System can be picked but the page stays dark. Light tokens and a lighter painting of the course are in the code, not yet designed, and removing `forcedTheme` from that layout and the switch's `comingSoon` note in `operator-menu.tsx` turns them on as they stand."
+   },
+   {
+    "q": "How is Golf Robot Fleet different from Robot Fleet?",
+    "a": "Robot Fleet is a city delivery console: a 3D MapLibre map of Miami, missions, maintenance, roles and access, light and dark themes, and a sign-in page that its Sign out returns to. Golf Robot Fleet was copied from it and rebuilt around one club's day: the tee sheet, members and house accounts, events, the pro shop and members' requests, with its 54 robots as one section of the club. Its course is painted on a canvas from `lib/data/fixtures/course.ts`, so it ships no map library and no tile file, and it has no sign-in page and no light theme. Both start from the same Beacon copilot and card kit."
+   }
+  ],
+  "related": [
+   {
+    "name": "Robot Fleet",
+    "url": "https://reui.io/template/robot-fleet"
+   },
+   {
+    "name": "Merchant",
+    "url": "https://reui.io/template/merchant-retail"
+   },
+   {
+    "name": "Margin",
+    "url": "https://reui.io/template/margin-finance"
+   }
+  ]
+ },
+ {
+  "slug": "limelight-landing",
+  "name": "Limelight",
+  "description": "Next.js 16 SaaS marketing site template on Base UI: a themed console drawn in markup, a four-cue product tour, and a bot-screened contact API route.",
+  "category": "Landing",
+  "url": "https://reui.io/template/limelight-landing",
+  "free": false,
+  "version": "1.0.0",
+  "updated": "2026-12-09",
+  "keywords": [
+   "Base UI",
+   "Motion",
+   "Next.js",
+   "React",
+   "Tailwind CSS",
+   "TypeScript",
+   "Zod",
+   "shadcn/ui"
+  ],
+  "faq": [
+   {
+    "q": "Does the contact form send email, and where do the messages go?",
+    "a": "No email goes out. POST /api/contact reparses the same zod schema the browser used, screens for bots, then appends the message to an array in lib/contact/store.ts while the two functions in notifications.ts log to the console. Rate limiting is a process-local Map, three messages a minute, so it empties on every deploy and never coordinates across instances. Those three files carry a BACKEND comment marking the swap; replace them, keep the signatures, and the route, the schema and the form above them do not change."
+   },
+   {
+    "q": "How does this differ from Debut, your other Next.js SaaS marketing template?",
+    "a": "Debut is base-sera and Limelight is base-luma, and the controls show it: Debut's buttons come out square and uppercase over underlined inputs, while Limelight's are pills over rounded fields. The bigger split is the artwork: Limelight's masthead and its four tour cues render a five-screen product console as markup on the page's own tokens, so it recolors with the theme and is edited in lib/config/console.ts, where Debut's hero draws one isometric SVG chart. Debut also pins itself to dark with enableSystem false, while Limelight leaves system preference on and spends one dark band in the running order, on the showcase. Limelight posts its contact form to a real screened API route, where Debut has no API route for it and its deliver function resolves a 900ms promise inside the component."
+   },
+   {
+    "q": "Whose logos are in the trusted-by strip?",
+    "a": "Real ones, and you have to replace them. components/vendor/brand-wordmarks.tsx ships nine vendor lockups, GitHub, OpenAI, NVIDIA, Cursor, Convex, n8n, TIDAL, Codex and Model Context Protocol, drawn in currentColor so the wall runs in one ink, dim at rest and full under the cursor. The file says at the top that they are placeholders, put there to judge the strip's density rather than because these are customers. Swap in your own marks and check each vendor's trademark guidance before you deploy."
+   }
+  ],
+  "related": [
+   {
+    "name": "Overture",
+    "url": "https://reui.io/template/overture-waitlist"
+   },
+   {
+    "name": "Robot Fleet",
+    "url": "https://reui.io/template/robot-fleet"
+   },
+   {
+    "name": "Merchant",
+    "url": "https://reui.io/template/merchant-retail"
+   }
+  ]
+ },
+ {
+  "slug": "lucent-devops",
+  "name": "Lucent",
+  "description": "TanStack Start DevOps console template with 18 pages: deployments, pipelines, traces, alerts, incidents and an on-call rota. No backend, no API keys.",
+  "category": "Dashboard",
+  "url": "https://reui.io/template/lucent-devops",
+  "free": false,
+  "version": "1.0.0",
+  "updated": "2026-12-09",
+  "keywords": [
+   "Base UI",
+   "Heroicons",
+   "React",
+   "Recharts",
+   "Tailwind CSS",
+   "TanStack Router",
+   "TanStack Start",
+   "TanStack Table",
+   "TypeScript",
+   "Vite",
+   "shadcn/ui"
+  ],
+  "faq": [
+   {
+    "q": "Does it include a backend, and what happens to a deployment I queue?",
+    "a": "No backend and no database. Each feature keeps its rows in a module-level array read through useSyncExternalStore, so queueing a release, declaring an incident or flipping a feature flag updates every subscriber and then resets on a full reload. Seventy-three `// customize:` comments mark the call sites to replace, each naming the real API that belongs there. There is no fetch call, no server function and no API key anywhere in src."
+   },
+   {
+    "q": "Is the sign-in screen wired, and is anything guarded?",
+    "a": "No. `/sign-in` renders the @reui/auth-3 block outside the app shell and is reached from Sign Out in the avatar menu, but submitting the form only navigates back to `/`, because `signIn()` is a one-line `// customize:` seam with no provider behind it. Nothing in the tree is guarded either: the only beforeLoad redirects /account to /account/profile. Wire your provider in `signIn()`, then guard the `_app` layout route, which is where the shell mounts once."
+   },
+   {
+    "q": "How is this different from the other console templates?",
+    "a": "Lucent is the delivery and incident domain on TanStack Start: a release board you drag, an alert queue you triage, a trace tree that explains why one 17 ms query costs 680 ms. Flux is an AI agent console on Next.js and Atlas is a general admin. Two limits to know before you buy: the navbar's Command-K dialog opens but returns no results, and there is no services page and no log stream, so service health lives in the sidebar's pinned rows and the sheet they open."
+   }
+  ],
+  "related": [
+   {
+    "name": "Robot Fleet",
+    "url": "https://reui.io/template/robot-fleet"
+   },
+   {
+    "name": "Golf Robot Fleet",
+    "url": "https://reui.io/template/golf-robot-fleet"
+   },
+   {
+    "name": "Merchant",
+    "url": "https://reui.io/template/merchant-retail"
+   }
+  ]
+ },
+ {
+  "slug": "manifest-commerce",
+  "name": "Manifest",
+  "description": "Laravel 13 and Inertia commerce admin template: orders, catalog, inventory, promotions and analytics on real Eloquent tables, with SQLite and a Pest suite.",
+  "category": "E-commerce",
+  "url": "https://reui.io/template/manifest-commerce",
+  "free": false,
+  "version": "1.1.1",
+  "updated": "2026-12-09",
+  "keywords": [
+   "Base UI",
+   "Inertia.js",
+   "Laravel",
+   "Pest",
+   "React",
+   "SQLite",
+   "Tailwind CSS",
+   "TanStack Table",
+   "TypeScript",
+   "Vite"
+  ],
+  "faq": [
+   {
+    "q": "How is this different from Surge?",
+    "a": "They ship the same screens and the same ReUI design on different stacks. Surge is TanStack Start over a typed mock layer, so its records live in memory for the session. Manifest is Laravel and Inertia over Eloquent, so its records live in a database file you own. Pick the one your team already deploys."
+   },
+   {
+    "q": "Do my edits survive a reload?",
+    "a": "Yes. Every write goes through a controller into SQLite, so an order you place or a stock adjustment you make is still there after a restart. Resetting the demo store is one Artisan command, documented in the README. Running db:seed on its own fails, because the seeders use fixed primary keys and need a fresh database."
+   },
+   {
+    "q": "Is there a roles and permissions layer?",
+    "a": "No. There are no policies and no gates, so any signed-in user reaches every screen. That is why public registration is closed by default and returns 404 rather than 403. Validation is handled by seventeen form requests, but authorization is yours to add."
+   }
+  ],
+  "related": [
+   {
+    "name": "Surge",
+    "url": "https://reui.io/template/surge-commerce"
+   },
+   {
+    "name": "Robot Fleet",
+    "url": "https://reui.io/template/robot-fleet"
+   },
+   {
+    "name": "Golf Robot Fleet",
+    "url": "https://reui.io/template/golf-robot-fleet"
+   }
+  ]
+ },
+ {
+  "slug": "margin-finance",
+  "name": "Margin",
+  "description": "Next.js finance dashboard template: P&L, budgets, scenarios, cash flow, receivables, a ledger and approval rules, on seeded demo data. No backend or API keys.",
+  "category": "Dashboard",
+  "url": "https://reui.io/template/margin-finance",
+  "free": false,
+  "version": "1.0.0",
+  "updated": "2026-12-09",
+  "keywords": [
+   "Base UI",
+   "Next.js",
+   "React",
+   "React Hook Form",
+   "Recharts",
+   "Shiki",
+   "Tailwind CSS",
+   "TanStack Table",
+   "TypeScript",
+   "Vitest",
+   "Zod",
+   "dnd-kit",
+   "shadcn/ui"
+  ],
+  "faq": [
+   {
+    "q": "Does it include a backend, and do my edits survive a reload?",
+    "a": "No backend, no database and no API calls. Each page seeds React state from its feature's data module, such as `features/receivables/components/data.tsx`, so adds, edits and deletes last until you leave that page or reload. The theme and the sidebar's collapsed state survive a reload, and the notification feed's reads last until one. The only outside requests are portraits from images.unsplash.com and flags from flagcdn.com."
+   },
+   {
+    "q": "Is the sign-in real, and are the pages protected?",
+    "a": "No. `/sign-in` is a magic link form that accepts only the demo address, mira@reui.io, in `features/auth/lib/auth-service.ts`; it sends no email and creates no session. There is no middleware or proxy, so every page opens for a signed-out visitor, and Sign Out only reloads `/sign-in`. Continue with Google, Continue with GitHub and Request invite are not wired."
+   },
+   {
+    "q": "Do the figures agree across pages, and do my edits carry over?",
+    "a": "They agree as seeded, and tests hold each tie: the P&L's monthly revenue and Cash Flow's balances are the KPI row's, and Receivables and Transactions are built from the Dashboard's invoices. Edits stay on their page: a new invoice on the Dashboard never reaches Receivables, and a Controls rule does not change what Transactions shows as blocked. Every page reads one fixed day, Nov 4, 2026."
+   }
+  ],
+  "related": [
+   {
+    "name": "Robot Fleet",
+    "url": "https://reui.io/template/robot-fleet"
+   },
+   {
+    "name": "Merchant",
+    "url": "https://reui.io/template/merchant-retail"
+   },
+   {
+    "name": "Golf Robot Fleet",
+    "url": "https://reui.io/template/golf-robot-fleet"
+   }
+  ]
+ },
+ {
+  "slug": "merchant-retail",
+  "name": "Merchant",
+  "description": "Retail planning template on TanStack Start: stock by SKU, sales and margin, forecast, open-to-buy, supplier orders, store P&L, promos. Sample data, no API keys.",
+  "category": "Dashboard",
+  "url": "https://reui.io/template/merchant-retail",
+  "free": false,
+  "version": "1.0.0",
+  "updated": "2026-12-11",
+  "keywords": [
+   "Base UI",
+   "React",
+   "Recharts",
+   "Tailwind CSS",
+   "TanStack Router",
+   "TanStack Start",
+   "TanStack Table",
+   "TypeScript",
+   "Vite",
+   "Vitest",
+   "dnd-kit",
+   "shadcn/ui"
+  ],
+  "faq": [
+   {
+    "q": "Does it include a backend, and do my edits survive a reload?",
+    "a": "No backend, database or API calls: every page starts from sample data in its feature's `data` file under `src/features/`. Home's stock list, Forecast's lines, Pinned Plans and the Settings pages keep edits while you move around the app; Sales & Margin, Lines, Mix, Open-to-Buy, Orders, both Stores pages and Promo start over when you leave them. A reload resets everything but the theme, the sidebar's state and the landing page. `grep -rn \"BACKEND:\" src` finds the swap points on Home, Lines, Open-to-Buy, Orders, the shell and Settings; Sales & Margin, Forecast, Mix, both Stores pages and Promo carry no marker yet."
+   },
+   {
+    "q": "Is sign-in real, or can anyone open the pages?",
+    "a": "Anyone can open them: there is no session and no route guard. `/auth` asks for a work email and no password, and Continue, Google, GitHub and Single Sign-On all go straight to the landing page through `enterApp` in `src/features/auth/components/auth.tsx`. Sign Out waits on a stub `signOut` and reloads `/auth`. Add your guard in `beforeLoad` on `src/routes/_app/route.tsx`."
+   },
+   {
+    "q": "How is Merchant different from Surge, the other TanStack Start template with purchase orders?",
+    "a": "Surge is an online store's back office: orders, catalog, customers and reviews behind a typed repository seam with demo and live adapters. Merchant plans a chain of physical stores: a fiscal year statement, department forecasts, assortment, open-to-buy budgets, supplier orders, 28 stores' results and promotions planned with suppliers. It has no adapter layer, so going live means replacing each feature's data file and the store that holds its writes."
+   }
+  ],
+  "related": [
+   {
+    "name": "Robot Fleet",
+    "url": "https://reui.io/template/robot-fleet"
+   },
+   {
+    "name": "Golf Robot Fleet",
+    "url": "https://reui.io/template/golf-robot-fleet"
+   },
+   {
+    "name": "Margin",
+    "url": "https://reui.io/template/margin-finance"
+   }
+  ]
+ },
+ {
+  "slug": "mesh-whiteboard",
+  "name": "Mesh",
+  "description": "React whiteboard template on TanStack Start: an Excalidraw canvas with AI actions, Tiptap docs, a kanban board and templates. No backend, no keys.",
+  "category": "SaaS",
+  "url": "https://reui.io/template/mesh-whiteboard",
+  "free": false,
+  "version": "1.0.0",
+  "updated": "2026-12-11",
+  "keywords": [
+   "Base UI",
+   "Excalidraw",
+   "Motion",
+   "React",
+   "Recharts",
+   "Tailwind CSS",
+   "TanStack Router",
+   "TanStack Start",
+   "Tiptap",
+   "TypeScript",
+   "Vite",
+   "Vitest",
+   "dnd-kit",
+   "shadcn/ui"
+  ],
+  "faq": [
+   {
+    "q": "Does it include a backend, and do my boards and docs survive a reload?",
+    "a": "No backend, and no. Canvas keeps the scene, library and versions in an in-memory store, Documents keeps every doc in useDocumentStore, and Projects holds its cards in React state, so edits survive moving between pages and a reload opens the seeds again. Those stores are the seams: load and save through them and the components stay as they are. The sign-in screen does not authenticate and no route is guarded."
+   },
+   {
+    "q": "Are the AI features connected to a model?",
+    "a": "No. The board's eight actions run a local demo assistant that drafts from the board's own text, and its toasts name it as one. Ask AI answers from a fixed reply library that cites the workspace's own boards, docs and tasks. To go live, implement the KnowledgeAssistant interface over a TanStack Start server function that holds your key, and register it once with configureAssistant."
+   },
+   {
+    "q": "Does the running app call any outside host?",
+    "a": "Not for data, but for some assets. Avatars load from images.unsplash.com and reui.io, the sign-in backdrop is a hotlinked Unsplash photo, and Excalidraw fetches its hand-drawn fonts from esm.sh when Canvas opens. The README shows how to self-host the fonts and where to swap the images, which matters behind a strict content security policy."
+   }
+  ],
+  "related": [
+   {
+    "name": "Echo",
+    "url": "https://reui.io/template/echo-chat"
+   },
+   {
+    "name": "Verve",
+    "url": "https://reui.io/template/verve-crm"
+   },
+   {
+    "name": "Miro",
+    "url": "https://reui.io/template/miro-clinic"
+   }
+  ]
+ },
+ {
+  "slug": "miro-clinic",
+  "name": "Miro",
+  "description": "React dental practice management template: chair board, week planner, patient directory, and invoices derived from the diary. Vite 8 SPA, no backend.",
+  "category": "SaaS",
+  "url": "https://reui.io/template/miro-clinic",
+  "free": false,
+  "version": "1.0.0",
+  "updated": "2026-12-09",
+  "keywords": [
+   "Base UI",
+   "React",
+   "React Hook Form",
+   "React Router",
+   "Recharts",
+   "Tailwind CSS",
+   "TanStack Table",
+   "TypeScript",
+   "Vite",
+   "Vitest",
+   "Zod",
+   "dnd-kit"
+  ],
+  "faq": [
+   {
+    "q": "Does it include a backend, and do my edits survive a reload?",
+    "a": "No to both. Five of the six stores seed from a typed fixture module and hold it in a React context provider, so a new booking, a new patient or an edited price lasts until the tab reloads. The sixth, Payments, stores nothing and derives the ledger from the diary, and each provider is the swap point for your own calls. There is no demo and live repository pair in this template, so ignore the data layer section the base README still carries."
+   },
+   {
+    "q": "Are the figures on screen derived, or hard coded?",
+    "a": "Derived, with two named exceptions. Utilisation, open time, the status matrix, the patient tiles and every invoice are computed from the same seeded diary, so marking a booking completed moves all of them at once. The dashboard's Procedure Mix and Patient Volume charts are the exception: they keep the sample series from the block they came from, and src/features/dashboard/lib/chart-data.ts says so at the top."
+   },
+   {
+    "q": "Is the sign in screen actually authenticating?",
+    "a": "No. src/lib/auth/session.ts writes a flag to localStorage, nothing reads it as a gate, and the root path lands on the dashboard whether you signed in or not. The form does validate with zod and refuses an empty submit, but no password is checked. src/app/routes.tsx names the exact spot a real guard goes back in."
+   }
+  ],
+  "related": [
+   {
+    "name": "Mesh",
+    "url": "https://reui.io/template/mesh-whiteboard"
+   },
+   {
+    "name": "Echo",
+    "url": "https://reui.io/template/echo-chat"
+   },
+   {
+    "name": "Verve",
+    "url": "https://reui.io/template/verve-crm"
+   }
+  ]
+ },
+ {
+  "slug": "overture-waitlist",
+  "name": "Overture",
+  "description": "Next.js 16 waitlist template: a dark one-page landing, an animated screenshot marquee, and a signup API that validates, screens bots and rate limits.",
+  "category": "Landing",
+  "url": "https://reui.io/template/overture-waitlist",
+  "free": false,
+  "version": "1.0.0",
+  "updated": "2026-12-09",
+  "keywords": [
+   "Motion",
+   "Next.js",
+   "Radix UI",
+   "React",
+   "Tailwind CSS",
+   "TypeScript",
+   "Zod"
+  ],
+  "faq": [
+   {
+    "q": "Where do the signups actually go?",
+    "a": "Into an in-memory Map that lives as long as the Node process, so a serverless instance starts empty and a restart loses the list. That is deliberate: the template ships with no database and no credentials. lib/waitlist/store.ts keeps three signatures, insertSignup, getJoinedCount and getStats, so replacing it with real persistence touches nothing above it. The confirmation email seam in notifications.ts logs rather than sends, so point it at Resend or Postmark before you launch."
+   },
+   {
+    "q": "Is the joined count a real number?",
+    "a": "It is a seed plus real signups. counterConfig.seedJoinedCount starts at 2431 and the store adds every address that has joined this process. Set the seed to 0 to start from nothing, or flip showCounter to false to drop the badge entirely."
+   },
+   {
+    "q": "Is there a light theme?",
+    "a": "No. The design is dark only, so the html element always carries the dark class and globals.css holds a single token set under :root. Adding a light mode means authoring that second set and unpinning the dark variant from the class. The page is a black canvas under layered gradients and a screenshot marquee, so light is a redesign rather than a token swap."
+   }
+  ],
+  "related": [
+   {
+    "name": "Limelight",
+    "url": "https://reui.io/template/limelight-landing"
+   },
+   {
+    "name": "Robot Fleet",
+    "url": "https://reui.io/template/robot-fleet"
+   },
+   {
+    "name": "Golf Robot Fleet",
+    "url": "https://reui.io/template/golf-robot-fleet"
+   }
+  ]
+ },
+ {
+  "slug": "pulse-helpdesk",
+  "name": "Pulse",
+  "description": "TanStack Start help desk template: a six column SLA ticket board, escalation queue, contacts, knowledge base and agent scorecard. No backend, no keys.",
+  "category": "SaaS",
+  "url": "https://reui.io/template/pulse-helpdesk",
+  "free": false,
+  "version": "1.0.0",
+  "updated": "2026-12-09",
+  "keywords": [
+   "Base UI",
+   "Motion",
+   "React",
+   "Recharts",
+   "Tailwind CSS",
+   "TanStack Router",
+   "TanStack Start",
+   "TanStack Table",
+   "TypeScript",
+   "Vite",
+   "dnd-kit",
+   "shadcn/ui"
+  ],
+  "faq": [
+   {
+    "q": "Does it include a backend, and do my edits survive a reload?",
+    "a": "No backend, and no. Each feature seeds a useState from a typed data.tsx module sitting beside its components, so a ticket you drag or a contact you delete is back on the next refresh. There is no src/lib/data folder, no demo and live pair and no route loaders: going live means replacing those fixture modules and leaving the components alone, and 73 customize: comments across 33 files mark where. The sign-in screen does not authenticate either, and no route is guarded."
+   },
+   {
+    "q": "Can an agent write a reply from the ticket panel?",
+    "a": "No. Opening a card gives a facts panel: subject, queue, channel, SLA, reply count, requester, account, plan and assignee, with Delete and Reply in the footer. Delete removes the card, and Reply raises a toast, because there is no conversation thread and no message history anywhere in the template. The customize: comment on that button names where your composer hooks in."
+   },
+   {
+    "q": "Does it need a server, or can I host it as static files?",
+    "a": "It needs a Node process as it ships. SSR is on, and vercel.json plus api/index.mjs re-export the fetch handler that vite build writes to dist/server, so any host that runs Node and serves a static directory works the same way. To host it as static files, switch the app to SPA mode, delete api/index.mjs and the functions block, then point the catch-all rewrite at /index.html."
+   }
+  ],
+  "related": [
+   {
+    "name": "Mesh",
+    "url": "https://reui.io/template/mesh-whiteboard"
+   },
+   {
+    "name": "Echo",
+    "url": "https://reui.io/template/echo-chat"
+   },
+   {
+    "name": "Verve",
+    "url": "https://reui.io/template/verve-crm"
+   }
+  ]
+ },
+ {
+  "slug": "robot-fleet",
+  "name": "Robot Fleet",
+  "description": "Next.js robot fleet management template: robots you can pause or recall, missions, a 3D MapLibre map and maintenance. Fixture data, no API keys or tile server.",
+  "category": "Dashboard",
+  "url": "https://reui.io/template/robot-fleet",
+  "free": false,
+  "version": "1.0.0",
+  "updated": "2026-12-11",
+  "keywords": [
+   "Base UI",
+   "Hugeicons",
+   "MapLibre GL",
+   "Next.js",
+   "PMTiles",
+   "React",
+   "Tailwind CSS",
+   "TypeScript",
+   "shadcn/ui"
+  ],
+  "faq": [
+   {
+    "q": "Is there a backend, and how long do my changes last?",
+    "a": "There is no backend: every page calls the synchronous functions in `lib/data/index.ts`, which return the fixtures in `lib/data/fixtures/`, and nothing is written anywhere. A robot you pause, resume or send back to its hub, from its page or from Beacon, stays that way across the console until a reload or Sign out, because `LiveRobotsProvider` in `app/(app)/layout.tsx` holds it, though the Robots list, Missions and the map keep showing the fixtures. Other edits, such as a queued run or an acknowledged alert, live in their page and go when you leave it. Only the theme and the tours you have seen are kept, in localStorage."
+   },
+   {
+    "q": "Does the sign-in page authenticate, and does Beacon run a model?",
+    "a": "Neither. The rail's Sign out opens `/sign-in` with the demo operator's email and password filled in, and Sign in, Google and Apple all call `enter()` in `features/auth/components/sign-in.tsx`, which only opens `/dashboard`. Nothing is guarded, with no middleware or `proxy.ts`, and the Roles and access matrix in Settings is page state that no route checks. Beacon matches words in the question to a scripted reply in `features/beacon/lib/demo-replies.ts`, which is where your assistant connects, and a command card's Approve acts on the robot through `useRobotCommand`, as the page's buttons do."
+   },
+   {
+    "q": "How is Robot Fleet different from Golf Robot Fleet?",
+    "a": "Robot Fleet serves a fleet manager running city deliveries: missions with a five-step run stepper, a 3D MapLibre map over a bundled 12 MB OpenStreetMap archive of Miami, maintenance work orders with a parts shelf, and a Beacon that takes an order for a named robot and acts once you approve. Golf Robot Fleet shares the Beacon copilot and the card kit but runs a golf club: a tee sheet, members, events, a pro shop, robot-delivered member requests and a course painted on a canvas. There Beacon always opens as a drawer and only proposes, there is no sign-in page, and the theme is dark only, where Robot Fleet ships light, dark and system."
+   }
+  ],
+  "related": [
+   {
+    "name": "Merchant",
+    "url": "https://reui.io/template/merchant-retail"
+   },
+   {
+    "name": "Golf Robot Fleet",
+    "url": "https://reui.io/template/golf-robot-fleet"
+   },
+   {
+    "name": "Margin",
+    "url": "https://reui.io/template/margin-finance"
+   }
+  ]
+ },
+ {
+  "slug": "roster-hr",
+  "name": "Roster",
+  "description": "React HR template on Vite: employee directory, time off calendar, timesheets, hiring board and approvals. No backend, changes stay in the browser.",
+  "category": "SaaS",
+  "url": "https://reui.io/template/roster-hr",
+  "free": false,
+  "version": "1.0.0",
+  "updated": "2026-12-09",
+  "keywords": [
+   "Base UI",
+   "React",
+   "React Router",
+   "Recharts",
+   "Tailwind CSS",
+   "TanStack Table",
+   "TypeScript",
+   "Vite"
+  ],
+  "faq": [
+   {
+    "q": "Is there a backend, and do my changes survive a reload?",
+    "a": "There is no server. The sample company of 21 people lives in src/lib/data/seed, and everything you do on top of it goes into seven localStorage stores: roster.people.v1, roster.decisions.v1, roster.pipeline.v1, roster.org-config.v1, roster.notes.v1, roster.week-decisions.v1 and roster.leave-events.v1. Those changes survive a reload in that browser and nowhere else, so clearing site data puts you back to the seed."
+   },
+   {
+    "q": "How is this different from Cohort, the Laravel version?",
+    "a": "Same product, opposite half of the stack. This one is a Vite SPA that builds to static files and keeps state in the browser, so it deploys to any static host with no database and no runtime environment variables. Cohort runs the same screens on Laravel against a real database. Take this one if you are bringing your own API or only want the front end."
+   },
+   {
+    "q": "Does the sign-in screen actually authenticate?",
+    "a": "No. Both /sign-in and /sign-up open pre-filled from DEMO_CREDENTIALS, submitting calls preventDefault and navigates to the dashboard, and the password field is never read. The signed-in user is CURRENT_USER in src/lib/auth/session.ts, resolved once at module load, and no route is guarded. Add your provider and route protection before real users see it."
+   }
+  ],
+  "related": [
+   {
+    "name": "Mesh",
+    "url": "https://reui.io/template/mesh-whiteboard"
+   },
+   {
+    "name": "Echo",
+    "url": "https://reui.io/template/echo-chat"
+   },
+   {
+    "name": "Verve",
+    "url": "https://reui.io/template/verve-crm"
+   }
+  ]
+ },
+ {
+  "slug": "signal-analytics",
+  "name": "Signal",
+  "description": "TanStack Start product analytics template: funnels, retention, feature adoption, a North Star map and KPI scorecard. In-memory demo data, no API keys.",
+  "category": "Dashboard",
+  "url": "https://reui.io/template/signal-analytics",
+  "free": false,
+  "version": "1.0.0",
+  "updated": "2026-12-10",
+  "keywords": [
+   "Base UI",
+   "React",
+   "React Flow",
+   "React Hook Form",
+   "Recharts",
+   "Tailwind CSS",
+   "TanStack Router",
+   "TanStack Start",
+   "TanStack Table",
+   "TypeScript",
+   "Vite",
+   "Vitest",
+   "Zod",
+   "shadcn/ui"
+  ],
+  "faq": [
+   {
+    "q": "Does it include a backend, and what happens to data I create?",
+    "a": "No backend, no database and no API calls: each page starts from its feature's content file and holds changes in memory. Goals, the Settings team and notifications keep edits as you move around the app, every other page starts over when you leave it, and a full reload resets everything but the theme. `grep -rn \"BACKEND:\" src` lists the 30 places to load from or send to your API. Command-K searches the ten pages rather than records, and demo dates are pinned around Sep 29, 2026."
+   },
+   {
+    "q": "Does signing in actually do anything, or can anyone open the pages?",
+    "a": "Anyone can open them. `/sign-in` is a magic link form that checks one demo email in `auth-service.ts` and refuses any other address, but no email is sent and nothing remembers the result: there is no session and no guard. The place for a guard is `beforeLoad` on the `_app` route. The Google, Apple and GitHub buttons only raise a toast saying they are not wired."
+   },
+   {
+    "q": "How is Signal different from Horizon, the other analytics template?",
+    "a": "Horizon is marketing analytics on a Vite SPA: campaigns, channels, audiences and a budget editor. Signal is product analytics on TanStack Start with server rendering: funnels, retention, feature adoption and one metric in depth, under a North Star map and a KPI scorecard. Campaigns appear once in Signal, on Home, as the grid its data sources feed."
+   }
+  ],
+  "related": [
+   {
+    "name": "Robot Fleet",
+    "url": "https://reui.io/template/robot-fleet"
+   },
+   {
+    "name": "Golf Robot Fleet",
+    "url": "https://reui.io/template/golf-robot-fleet"
+   },
+   {
+    "name": "Merchant",
+    "url": "https://reui.io/template/merchant-retail"
+   }
+  ]
+ },
+ {
+  "slug": "strata-observability",
+  "name": "Strata",
+  "description": "Next.js observability dashboard template: SLO error budgets, monitors, logs, releases, a deploy board and on-call. Mock data layer, no API keys.",
+  "category": "Dashboard",
+  "url": "https://reui.io/template/strata-observability",
+  "free": false,
+  "version": "1.0.0",
+  "updated": "2026-12-10",
+  "keywords": [
+   "Base UI",
+   "Motion",
+   "Next.js",
+   "React",
+   "React Hook Form",
+   "Recharts",
+   "Shiki",
+   "Tailwind CSS",
+   "TanStack Query",
+   "TanStack Table",
+   "TypeScript",
+   "Vitest",
+   "Zod",
+   "shadcn/ui"
+  ],
+  "faq": [
+   {
+    "q": "Does it include a backend, and do my edits survive a reload?",
+    "a": "No backend and no database. Services, Monitors, Calendar, Sources, Releases and the Deploy board read and write through a mock service in each feature's lib folder, over one TanStack Query cache, so an edit survives navigation and resets on a full reload. The Overview's jobs, Logs and Settings keep their state inside the page. Every swap point carries a `BACKEND:` comment, 67 of them."
+   },
+   {
+    "q": "Is sign in real, and is the console guarded?",
+    "a": "Sign in and sign up run against a mock service: new accounts are kept in the browser's localStorage, and a successful sign in writes a `strata_session` cookie. Nothing is guarded, so a signed-out visitor lands on the Overview, and `proxy.ts` only sends a signed-in visitor away from the auth pages. The comment in `proxy.ts` says how to widen its matcher to put the console behind sign in."
+   },
+   {
+    "q": "How is Strata different from Lucent, the other DevOps console?",
+    "a": "Strata is the observability side, on Next.js: SLO error budgets, synthetic monitors, a log explorer and data sources, with releases, a deploy board and an on-call calendar around them. Lucent is a delivery and incident console on TanStack Start, with traces and an alert queue but no services page and no log stream. One thing to know first: every page reads a fixed now, 14:00 UTC on Oct 22, 2026, from `lib/data/scenario.ts`, so dates stay put until you replace it."
+   }
+  ],
+  "related": [
+   {
+    "name": "Robot Fleet",
+    "url": "https://reui.io/template/robot-fleet"
+   },
+   {
+    "name": "Golf Robot Fleet",
+    "url": "https://reui.io/template/golf-robot-fleet"
+   },
+   {
+    "name": "Merchant",
+    "url": "https://reui.io/template/merchant-retail"
+   }
+  ]
+ },
+ {
+  "slug": "surge-commerce",
+  "name": "Surge",
+  "description": "TanStack Start commerce admin template. Orders, inventory and purchase orders with real stock movements, on a typed data layer you point at your own API.",
+  "category": "E-commerce",
+  "url": "https://reui.io/template/surge-commerce",
+  "free": false,
+  "version": "1.1.0",
+  "updated": "2026-12-11",
+  "keywords": [
+   "Base UI",
+   "React",
+   "Recharts",
+   "Tailwind CSS",
+   "TanStack Query",
+   "TanStack Router",
+   "TanStack Start",
+   "TanStack Table",
+   "TypeScript",
+   "Vite",
+   "shadcn/ui"
+  ],
+  "faq": [
+   {
+    "q": "Does Surge include a backend or a database?",
+    "a": "No. Demo data seeds an in-memory store on first read, and every page reads it through a typed Repository interface via TanStack Query. To go live, implement the adapters in src/lib/data/repositories/live and set VITE_DATA_MODE=live. The demo adapter next door is a working reference for the exact return shapes."
+   },
+   {
+    "q": "How is this different from Manifest?",
+    "a": "Same screens, same ReUI design, different stack. Surge is TanStack Start over a typed repository seam, so it needs no server and its records live in memory for the session. Manifest is Laravel and Inertia over Eloquent, so its records live in a database file. Choose by what your team already runs in production."
+   },
+   {
+    "q": "What happens to records I create in the demo?",
+    "a": "They hold for the browser session. Edits and deletes patch the cache first, a create waits for the store to mint its id, and a full reload restores the pristine sample data. Settings, General, Demo data can load, reset or clear the store, and clearing is the fastest way to see every empty state."
+   }
+  ],
+  "related": [
+   {
+    "name": "Manifest",
+    "url": "https://reui.io/template/manifest-commerce"
+   },
+   {
+    "name": "Robot Fleet",
+    "url": "https://reui.io/template/robot-fleet"
+   },
+   {
+    "name": "Merchant",
+    "url": "https://reui.io/template/merchant-retail"
+   }
+  ]
+ },
+ {
+  "slug": "tempo-tasks",
+  "name": "Tempo",
+  "description": "TanStack Start task management template: kanban board, gantt timeline, event calendar and a sub-issue task grid. Nine pages, 1,370 tests, frontend only.",
+  "category": "Dashboard",
+  "url": "https://reui.io/template/tempo-tasks",
+  "free": false,
+  "version": "1.1.0",
+  "updated": "2026-12-09",
+  "keywords": [
+   "Base UI",
+   "React",
+   "React Hook Form",
+   "Recharts",
+   "Tailwind CSS",
+   "TanStack Start",
+   "TanStack Table",
+   "TypeScript",
+   "Vite",
+   "Vitest",
+   "Zod",
+   "dnd-kit"
+  ],
+  "faq": [
+   {
+    "q": "Is there a backend, and what happens to a card I drag?",
+    "a": "No backend, and the card is back where it started after a reload. Two async service modules, src/lib/data/planner/services.ts and src/features/dashboard/lib/services.ts, feed the board and home route loaders; every other page imports a seed from its own data module and copies it into useState. The transition functions under each feature's lib/ are pure and take rows in, so replacing a seed with your fetch leaves the components alone."
+   },
+   {
+    "q": "Is the sign-in screen wired, and is anything guarded?",
+    "a": "Nothing is guarded. The dashboard is the landing page, and src/routes/_app.tsx carries the beforeLoad guard to restore in a comment. /sign-in is a real page reachable from the user menu, any address matching WORK_EMAIL_PATTERN signs you in, and the session is one localStorage key in src/lib/auth/session.ts."
+   },
+   {
+    "q": "Does it need a server to deploy?",
+    "a": "No. It builds in SPA mode to a static bundle in dist/client, and the build step copies _shell.html to index.html so the entry point exists. vercel.json sets the build command, the output directory and a rewrite that sends every path back to index.html; any other static host needs the same rule, or a refresh on /tasks/board returns a 404."
+   }
+  ],
+  "related": [
+   {
+    "name": "Robot Fleet",
+    "url": "https://reui.io/template/robot-fleet"
+   },
+   {
+    "name": "Golf Robot Fleet",
+    "url": "https://reui.io/template/golf-robot-fleet"
+   },
+   {
+    "name": "Merchant",
+    "url": "https://reui.io/template/merchant-retail"
+   }
+  ]
+ },
+ {
+  "slug": "verve-crm",
+  "name": "Verve",
+  "description": "Next.js 16 CRM template with a drag-and-drop deal board, a forecast computed from it, quotes priced from the catalog, and 30 routes. No backend needed.",
+  "category": "SaaS",
+  "url": "https://reui.io/template/verve-crm",
+  "free": false,
+  "version": "1.1.0",
+  "updated": "2026-12-11",
+  "keywords": [
+   "Base UI",
+   "Next.js",
+   "React",
+   "Recharts",
+   "Tailwind CSS",
+   "TanStack Table",
+   "TypeScript",
+   "shadcn/ui"
+  ],
+  "faq": [
+   {
+    "q": "Does it come with a backend?",
+    "a": "No. Each feature keeps its sample data in a typed module under features/, imported directly by the components that render it. Swap a module for your own fetch and the component props stay the same, though a page that fetches on the server has to become async."
+   },
+   {
+    "q": "If I drag a deal on the board, does the forecast follow?",
+    "a": "Not while you drag. The forecast rows are computed from the deal board's data module, so the rollup, the movement chart and the table all follow that one file, while the board's drag state is local to its page. Edit that file and every forecast number moves with it. Home's KPI cards read a separate 36-deal set, so its totals and the forecast's do not reconcile in the demo data."
+   },
+   {
+    "q": "Is authentication wired?",
+    "a": "No. /login is a magic-link form with client-side validation plus Google, Apple and GitHub buttons, and submitting it routes into the app. The sign-in call sits behind a customize: marker, there is no middleware and no route is guarded, so add your provider and route protection before real users see it."
+   }
+  ],
+  "related": [
+   {
+    "name": "Echo",
+    "url": "https://reui.io/template/echo-chat"
+   },
+   {
+    "name": "Mesh",
+    "url": "https://reui.io/template/mesh-whiteboard"
+   },
+   {
+    "name": "Miro",
+    "url": "https://reui.io/template/miro-clinic"
+   }
+  ]
+ }
+]

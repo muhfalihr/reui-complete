@@ -1,0 +1,46 @@
+{
+  "json": {
+    "groups": [
+      {
+        "group": "application",
+        "count": 305
+      },
+      {
+        "group": "ecommerce",
+        "count": 87
+      },
+      {
+        "group": "solutions",
+        "count": 82
+      },
+      {
+        "group": "data-grid",
+        "count": 70
+      },
+      {
+        "group": "marketing",
+        "count": 67
+      },
+      {
+        "group": "chart",
+        "count": 54
+      },
+      {
+        "group": "ai-agents",
+        "count": 22
+      }
+    ],
+    "stats": {
+      "total": 2646,
+      "counts": {
+        "block": 687,
+        "example": 1265,
+        "icon": 667,
+        "component": 27
+      }
+    },
+    "next": "list_block_categories lists every block category with its count; then search(type:'block', category:'<slug>'). Pass surface:'frame'|'card' to keep one design-system surface across the page. Blocks need a pro license on this connection, so a type:\"block\" search returns locked here. The free path: the same words with search(type:\"example\"), or compose_page, which composes from free examples on this plan."
+  },
+  "isError": false,
+  "text": "{\"groups\":[{\"group\":\"application\",\"count\":305},{\"group\":\"ecommerce\",\"count\":87},{\"group\":\"solutions\",\"count\":82},{\"group\":\"data-grid\",\"count\":70},{\"group\":\"marketing\",\"count\":67},{\"group\":\"chart\",\"count\":54},{\"group\":\"ai-agents\",\"count\":22}],\"stats\":{\"total\":2646,\"counts\":{\"block\":687,\"example\":1265,\"icon\":667,\"component\":27}},\"next\":\"list_block_categories lists every block category with its count; then search(type:'block', category:'<slug>'). Pass surface:'frame'|'card' to keep one design-system surface across the page. Blocks need a pro license on this connection, so a type:\\\"block\\\" search returns locked here. The free path: the same words with search(type:\\\"example\\\"), or compose_page, which composes from free examples on this plan.\"}"
+}

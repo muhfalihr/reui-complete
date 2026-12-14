@@ -1,0 +1,2865 @@
+{
+ "total": 667,
+ "categories": [
+  {
+   "category": "arrows",
+   "count": 58,
+   "icons": [
+    {
+     "label": "Arrow Back",
+     "name": "arrow-back"
+    },
+    {
+     "label": "Arrow Down",
+     "name": "arrow-down"
+    },
+    {
+     "label": "Arrow Down Left",
+     "name": "arrow-down-left"
+    },
+    {
+     "label": "Arrow Down Right",
+     "name": "arrow-down-right"
+    },
+    {
+     "label": "Arrow Down Triangle",
+     "name": "arrow-down-triangle"
+    },
+    {
+     "label": "Arrow Left",
+     "name": "arrow-left"
+    },
+    {
+     "label": "Arrow Left Line",
+     "name": "arrow-left-line"
+    },
+    {
+     "label": "Arrow Left Triangle",
+     "name": "arrow-left-triangle"
+    },
+    {
+     "label": "Arrow Mix",
+     "name": "arrow-mix"
+    },
+    {
+     "label": "Arrow Right",
+     "name": "arrow-right"
+    },
+    {
+     "label": "Arrow Right Left",
+     "name": "arrow-right-left"
+    },
+    {
+     "label": "Arrow Right Line",
+     "name": "arrow-right-line"
+    },
+    {
+     "label": "Arrow Right Triangle",
+     "name": "arrow-right-triangle"
+    },
+    {
+     "label": "Arrow Rotate Left",
+     "name": "arrow-rotate-left"
+    },
+    {
+     "label": "Arrow Rotate Right",
+     "name": "arrow-rotate-right"
+    },
+    {
+     "label": "Arrow Two Diagonals",
+     "name": "arrow-two-diagonals"
+    },
+    {
+     "label": "Arrow Up",
+     "name": "arrow-up"
+    },
+    {
+     "label": "Arrow Up Down",
+     "name": "arrow-up-down"
+    },
+    {
+     "label": "Arrow Up Left",
+     "name": "arrow-up-left"
+    },
+    {
+     "label": "Arrow Up Right",
+     "name": "arrow-up-right"
+    },
+    {
+     "label": "Arrow Up Triangle",
+     "name": "arrow-up-triangle"
+    },
+    {
+     "label": "Arrow Zigzag",
+     "name": "arrow-zigzag"
+    },
+    {
+     "label": "Arrows Circle",
+     "name": "arrows-circle"
+    },
+    {
+     "label": "Arrows Diagonal",
+     "name": "arrows-diagonal"
+    },
+    {
+     "label": "Arrows Loop",
+     "name": "arrows-loop"
+    },
+    {
+     "label": "Chevron Right Outline",
+     "name": "chevron-right-outline"
+    },
+    {
+     "label": "Chevrons Down Thin",
+     "name": "chevrons-down-thin"
+    },
+    {
+     "label": "Chevrons Inward",
+     "name": "chevrons-inward"
+    },
+    {
+     "label": "Chevrons Left",
+     "name": "chevrons-left"
+    },
+    {
+     "label": "Chevrons Left Right",
+     "name": "chevrons-left-right"
+    },
+    {
+     "label": "Chevrons Left Right Ellipsis",
+     "name": "chevrons-left-right-ellipsis"
+    },
+    {
+     "label": "Chevrons Right",
+     "name": "chevrons-right"
+    },
+    {
+     "label": "Chevrons Up",
+     "name": "chevrons-up"
+    },
+    {
+     "label": "Chevrons Up Down",
+     "name": "chevrons-up-down"
+    },
+    {
+     "label": "Circle Arrow Down",
+     "name": "circle-arrow-down"
+    },
+    {
+     "label": "Circle Arrow Left",
+     "name": "circle-arrow-left"
+    },
+    {
+     "label": "Circle Arrow Right",
+     "name": "circle-arrow-right"
+    },
+    {
+     "label": "Circle Arrow Up",
+     "name": "circle-arrow-up"
+    },
+    {
+     "label": "Double Down",
+     "name": "double-down"
+    },
+    {
+     "label": "Double Left",
+     "name": "double-left"
+    },
+    {
+     "label": "Double Right",
+     "name": "double-right"
+    },
+    {
+     "label": "Double Up",
+     "name": "double-up"
+    },
+    {
+     "label": "Down",
+     "name": "down"
+    },
+    {
+     "label": "Down Square",
+     "name": "down-square"
+    },
+    {
+     "label": "Left",
+     "name": "left"
+    },
+    {
+     "label": "Left Square",
+     "name": "left-square"
+    },
+    {
+     "label": "Refresh Arrow Anticlockwise",
+     "name": "refresh-arrow-anticlockwise"
+    },
+    {
+     "label": "Refresh Arrow Clockwise",
+     "name": "refresh-arrow-clockwise"
+    },
+    {
+     "label": "Right",
+     "name": "right"
+    },
+    {
+     "label": "Right Left",
+     "name": "right-left"
+    },
+    {
+     "label": "Right Square",
+     "name": "right-square"
+    },
+    {
+     "label": "Square Arrow Down",
+     "name": "square-arrow-down"
+    },
+    {
+     "label": "Square Arrow Left",
+     "name": "square-arrow-left"
+    },
+    {
+     "label": "Square Arrow Right",
+     "name": "square-arrow-right"
+    },
+    {
+     "label": "Square Arrow Up",
+     "name": "square-arrow-up"
+    },
+    {
+     "label": "Up",
+     "name": "up"
+    },
+    {
+     "label": "Up Down",
+     "name": "up-down"
+    },
+    {
+     "label": "Up Square",
+     "name": "up-square"
+    }
+   ]
+  },
+  {
+   "category": "actions",
+   "count": 54,
+   "icons": [
+    {
+     "label": "Arrow Down Wide Narrow",
+     "name": "arrow-down-wide-narrow"
+    },
+    {
+     "label": "Arrow Up Wide Narrow",
+     "name": "arrow-up-wide-narrow"
+    },
+    {
+     "label": "Backspace",
+     "name": "backspace"
+    },
+    {
+     "label": "Bookmark",
+     "name": "bookmark"
+    },
+    {
+     "label": "Bookmark Check",
+     "name": "bookmark-check"
+    },
+    {
+     "label": "Bookmark Out",
+     "name": "bookmark-out"
+    },
+    {
+     "label": "Bookmarks",
+     "name": "bookmarks"
+    },
+    {
+     "label": "Check",
+     "name": "check"
+    },
+    {
+     "label": "Check Circle",
+     "name": "check-circle"
+    },
+    {
+     "label": "Check Squared",
+     "name": "check-squared"
+    },
+    {
+     "label": "Click",
+     "name": "click"
+    },
+    {
+     "label": "Copy",
+     "name": "copy"
+    },
+    {
+     "label": "Copy Add",
+     "name": "copy-add"
+    },
+    {
+     "label": "Copy Success",
+     "name": "copy-success"
+    },
+    {
+     "label": "Cross",
+     "name": "cross"
+    },
+    {
+     "label": "Cross Circle",
+     "name": "cross-circle"
+    },
+    {
+     "label": "Cross Outline",
+     "name": "cross-outline"
+    },
+    {
+     "label": "Cross Square",
+     "name": "cross-square"
+    },
+    {
+     "label": "Cursor",
+     "name": "cursor"
+    },
+    {
+     "label": "Diamond Sort",
+     "name": "diamond-sort"
+    },
+    {
+     "label": "Double Check",
+     "name": "double-check"
+    },
+    {
+     "label": "Double Check Circle",
+     "name": "double-check-circle"
+    },
+    {
+     "label": "Drag",
+     "name": "drag"
+    },
+    {
+     "label": "Entrance Left",
+     "name": "entrance-left"
+    },
+    {
+     "label": "Entrance Right",
+     "name": "entrance-right"
+    },
+    {
+     "label": "Entrance Up",
+     "name": "entrance-up"
+    },
+    {
+     "label": "Exit Down",
+     "name": "exit-down"
+    },
+    {
+     "label": "Exit Left",
+     "name": "exit-left"
+    },
+    {
+     "label": "Exit Right",
+     "name": "exit-right"
+    },
+    {
+     "label": "Exit Right Corner",
+     "name": "exit-right-corner"
+    },
+    {
+     "label": "Exit Up",
+     "name": "exit-up"
+    },
+    {
+     "label": "Filter",
+     "name": "filter"
+    },
+    {
+     "label": "Filter Edit",
+     "name": "filter-edit"
+    },
+    {
+     "label": "Filter Search",
+     "name": "filter-search"
+    },
+    {
+     "label": "Filter Square",
+     "name": "filter-square"
+    },
+    {
+     "label": "Filter Tick",
+     "name": "filter-tick"
+    },
+    {
+     "label": "List Chevrons Up Down",
+     "name": "list-chevrons-up-down"
+    },
+    {
+     "label": "Magnifier",
+     "name": "magnifier"
+    },
+    {
+     "label": "Minus",
+     "name": "minus"
+    },
+    {
+     "label": "Minus Circle",
+     "name": "minus-circle"
+    },
+    {
+     "label": "Minus Squared",
+     "name": "minus-squared"
+    },
+    {
+     "label": "Mouse Circle",
+     "name": "mouse-circle"
+    },
+    {
+     "label": "Mouse Square",
+     "name": "mouse-square"
+    },
+    {
+     "label": "Paper Clip",
+     "name": "paper-clip"
+    },
+    {
+     "label": "Pin",
+     "name": "pin"
+    },
+    {
+     "label": "Plus",
+     "name": "plus"
+    },
+    {
+     "label": "Plus Circle",
+     "name": "plus-circle"
+    },
+    {
+     "label": "Plus Outline",
+     "name": "plus-outline"
+    },
+    {
+     "label": "Plus Squared",
+     "name": "plus-squared"
+    },
+    {
+     "label": "Share",
+     "name": "share"
+    },
+    {
+     "label": "Sort",
+     "name": "sort"
+    },
+    {
+     "label": "Square Arrow Down Line",
+     "name": "square-arrow-down-line"
+    },
+    {
+     "label": "Trash",
+     "name": "trash"
+    },
+    {
+     "label": "Trash Square",
+     "name": "trash-square"
+    }
+   ]
+  },
+  {
+   "category": "brands",
+   "count": 49,
+   "icons": [
+    {
+     "label": "Android",
+     "name": "android"
+    },
+    {
+     "label": "Angular",
+     "name": "angular"
+    },
+    {
+     "label": "Apple",
+     "name": "apple"
+    },
+    {
+     "label": "Behance",
+     "name": "behance"
+    },
+    {
+     "label": "Blogger",
+     "name": "blogger"
+    },
+    {
+     "label": "Bootstrap",
+     "name": "bootstrap"
+    },
+    {
+     "label": "Chrome",
+     "name": "chrome"
+    },
+    {
+     "label": "Core",
+     "name": "core"
+    },
+    {
+     "label": "CSS",
+     "name": "css"
+    },
+    {
+     "label": "Django",
+     "name": "django"
+    },
+    {
+     "label": "Dribbble",
+     "name": "dribbble"
+    },
+    {
+     "label": "Dropbox",
+     "name": "dropbox"
+    },
+    {
+     "label": "Facebook",
+     "name": "facebook"
+    },
+    {
+     "label": "Figma",
+     "name": "figma"
+    },
+    {
+     "label": "GitHub",
+     "name": "github"
+    },
+    {
+     "label": "Google",
+     "name": "google"
+    },
+    {
+     "label": "Google Drive",
+     "name": "google-drive"
+    },
+    {
+     "label": "Google Play",
+     "name": "google-play"
+    },
+    {
+     "label": "HTML",
+     "name": "html"
+    },
+    {
+     "label": "Illustrator",
+     "name": "illustrator"
+    },
+    {
+     "label": "Instagram",
+     "name": "instagram"
+    },
+    {
+     "label": "JS",
+     "name": "js"
+    },
+    {
+     "label": "JS Hexagon",
+     "name": "js-hexagon"
+    },
+    {
+     "label": "Laravel",
+     "name": "laravel"
+    },
+    {
+     "label": "Letter N Square",
+     "name": "letter-n-square"
+    },
+    {
+     "label": "Microsoft",
+     "name": "microsoft"
+    },
+    {
+     "label": "Odnoklassniki",
+     "name": "odnoklassniki"
+    },
+    {
+     "label": "OpenAI",
+     "name": "openai"
+    },
+    {
+     "label": "PayPal",
+     "name": "paypal"
+    },
+    {
+     "label": "Photoshop",
+     "name": "photoshop"
+    },
+    {
+     "label": "Python",
+     "name": "python"
+    },
+    {
+     "label": "Rails",
+     "name": "rails"
+    },
+    {
+     "label": "React",
+     "name": "react"
+    },
+    {
+     "label": "Slack",
+     "name": "slack"
+    },
+    {
+     "label": "Snapchat",
+     "name": "snapchat"
+    },
+    {
+     "label": "Spotify",
+     "name": "spotify"
+    },
+    {
+     "label": "Spring Framework",
+     "name": "spring-framework"
+    },
+    {
+     "label": "TikTok",
+     "name": "tiktok"
+    },
+    {
+     "label": "Trello",
+     "name": "trello"
+    },
+    {
+     "label": "TS",
+     "name": "ts"
+    },
+    {
+     "label": "Twitch",
+     "name": "twitch"
+    },
+    {
+     "label": "Twitter",
+     "name": "twitter"
+    },
+    {
+     "label": "Vue",
+     "name": "vue"
+    },
+    {
+     "label": "Vuesax",
+     "name": "vuesax"
+    },
+    {
+     "label": "WhatsApp",
+     "name": "whatsapp"
+    },
+    {
+     "label": "XD",
+     "name": "xd"
+    },
+    {
+     "label": "Xiaomi",
+     "name": "xiaomi"
+    },
+    {
+     "label": "Yii",
+     "name": "yii"
+    },
+    {
+     "label": "YouTube",
+     "name": "youtube"
+    }
+   ]
+  },
+  {
+   "category": "layout",
+   "count": 47,
+   "icons": [
+    {
+     "label": "Browser Swipe",
+     "name": "browser-swipe"
+    },
+    {
+     "label": "Burger Menu",
+     "name": "burger-menu"
+    },
+    {
+     "label": "Category",
+     "name": "category"
+    },
+    {
+     "label": "Circles Four",
+     "name": "circles-four"
+    },
+    {
+     "label": "Circles Nine",
+     "name": "circles-nine"
+    },
+    {
+     "label": "Dots Circle",
+     "name": "dots-circle"
+    },
+    {
+     "label": "Dots Circle Vertical",
+     "name": "dots-circle-vertical"
+    },
+    {
+     "label": "Dots Grid",
+     "name": "dots-grid"
+    },
+    {
+     "label": "Dots Grid Square",
+     "name": "dots-grid-square"
+    },
+    {
+     "label": "Dots Horizontal",
+     "name": "dots-horizontal"
+    },
+    {
+     "label": "Dots Nine",
+     "name": "dots-nine"
+    },
+    {
+     "label": "Dots Square",
+     "name": "dots-square"
+    },
+    {
+     "label": "Dots Square Vertical",
+     "name": "dots-square-vertical"
+    },
+    {
+     "label": "Dots Vertical",
+     "name": "dots-vertical"
+    },
+    {
+     "label": "Grid Four",
+     "name": "grid-four"
+    },
+    {
+     "label": "Grid Nine",
+     "name": "grid-nine"
+    },
+    {
+     "label": "Kanban",
+     "name": "kanban"
+    },
+    {
+     "label": "Layout Add",
+     "name": "layout-add"
+    },
+    {
+     "label": "Layout Columns",
+     "name": "layout-columns"
+    },
+    {
+     "label": "Layout Content Rail",
+     "name": "layout-content-rail"
+    },
+    {
+     "label": "Layout Dashboard",
+     "name": "layout-dashboard"
+    },
+    {
+     "label": "Layout Equal",
+     "name": "layout-equal"
+    },
+    {
+     "label": "Layout Header",
+     "name": "layout-header"
+    },
+    {
+     "label": "Layout Header Columns",
+     "name": "layout-header-columns"
+    },
+    {
+     "label": "Layout Header Split",
+     "name": "layout-header-split"
+    },
+    {
+     "label": "Layout Masonry",
+     "name": "layout-masonry"
+    },
+    {
+     "label": "Layout Rail Rows",
+     "name": "layout-rail-rows"
+    },
+    {
+     "label": "Layout Rail Tiles",
+     "name": "layout-rail-tiles"
+    },
+    {
+     "label": "Layout Sidebar Left",
+     "name": "layout-sidebar-left"
+    },
+    {
+     "label": "Layout Sidebar Right",
+     "name": "layout-sidebar-right"
+    },
+    {
+     "label": "Lines Stack",
+     "name": "lines-stack"
+    },
+    {
+     "label": "Maximize",
+     "name": "maximize"
+    },
+    {
+     "label": "Menu",
+     "name": "menu"
+    },
+    {
+     "label": "Menu Align",
+     "name": "menu-align"
+    },
+    {
+     "label": "Menu Arrow",
+     "name": "menu-arrow"
+    },
+    {
+     "label": "Menu Bars",
+     "name": "menu-bars"
+    },
+    {
+     "label": "Menu Circle",
+     "name": "menu-circle"
+    },
+    {
+     "label": "Panel Left",
+     "name": "panel-left"
+    },
+    {
+     "label": "Row Horizontal",
+     "name": "row-horizontal"
+    },
+    {
+     "label": "Row Vertical",
+     "name": "row-vertical"
+    },
+    {
+     "label": "Rows Stacked",
+     "name": "rows-stacked"
+    },
+    {
+     "label": "Slider",
+     "name": "slider"
+    },
+    {
+     "label": "Slider Horizontal",
+     "name": "slider-horizontal"
+    },
+    {
+     "label": "Slider Horizontal Inset",
+     "name": "slider-horizontal-inset"
+    },
+    {
+     "label": "Slider Vertical",
+     "name": "slider-vertical"
+    },
+    {
+     "label": "Slider Vertical Outset",
+     "name": "slider-vertical-outset"
+    },
+    {
+     "label": "Square Text",
+     "name": "square-text"
+    }
+   ]
+  },
+  {
+   "category": "files",
+   "count": 45,
+   "icons": [
+    {
+     "label": "Add Files",
+     "name": "add-files"
+    },
+    {
+     "label": "Add Folder",
+     "name": "add-folder"
+    },
+    {
+     "label": "Add Notepad",
+     "name": "add-notepad"
+    },
+    {
+     "label": "Archive",
+     "name": "archive"
+    },
+    {
+     "label": "Delete Files",
+     "name": "delete-files"
+    },
+    {
+     "label": "Delete Folder",
+     "name": "delete-folder"
+    },
+    {
+     "label": "Document",
+     "name": "document"
+    },
+    {
+     "label": "File",
+     "name": "file"
+    },
+    {
+     "label": "File Added",
+     "name": "file-added"
+    },
+    {
+     "label": "File Deleted",
+     "name": "file-deleted"
+    },
+    {
+     "label": "File Down",
+     "name": "file-down"
+    },
+    {
+     "label": "File Left",
+     "name": "file-left"
+    },
+    {
+     "label": "File Right",
+     "name": "file-right"
+    },
+    {
+     "label": "File Search",
+     "name": "file-search"
+    },
+    {
+     "label": "File Sheet",
+     "name": "file-sheet"
+    },
+    {
+     "label": "File Up",
+     "name": "file-up"
+    },
+    {
+     "label": "Filter Tablet",
+     "name": "filter-tablet"
+    },
+    {
+     "label": "Folder",
+     "name": "folder"
+    },
+    {
+     "label": "Folder Added",
+     "name": "folder-added"
+    },
+    {
+     "label": "Folder Down",
+     "name": "folder-down"
+    },
+    {
+     "label": "Folder Left",
+     "name": "folder-left"
+    },
+    {
+     "label": "Folder Right",
+     "name": "folder-right"
+    },
+    {
+     "label": "Folder Up",
+     "name": "folder-up"
+    },
+    {
+     "label": "Inbox",
+     "name": "inbox"
+    },
+    {
+     "label": "Like Folder",
+     "name": "like-folder"
+    },
+    {
+     "label": "Minus Folder",
+     "name": "minus-folder"
+    },
+    {
+     "label": "Note",
+     "name": "note"
+    },
+    {
+     "label": "Note Text",
+     "name": "note-text"
+    },
+    {
+     "label": "Notepad",
+     "name": "notepad"
+    },
+    {
+     "label": "Notepad Bookmark",
+     "name": "notepad-bookmark"
+    },
+    {
+     "label": "Notepad Edit",
+     "name": "notepad-edit"
+    },
+    {
+     "label": "Questionnaire Tablet",
+     "name": "questionnaire-tablet"
+    },
+    {
+     "label": "Scroll",
+     "name": "scroll"
+    },
+    {
+     "label": "Some Files",
+     "name": "some-files"
+    },
+    {
+     "label": "Sticky Notes",
+     "name": "sticky-notes"
+    },
+    {
+     "label": "Tab Tablet",
+     "name": "tab-tablet"
+    },
+    {
+     "label": "Tablet",
+     "name": "tablet"
+    },
+    {
+     "label": "Tablet Delete",
+     "name": "tablet-delete"
+    },
+    {
+     "label": "Tablet Down",
+     "name": "tablet-down"
+    },
+    {
+     "label": "Tablet OK",
+     "name": "tablet-ok"
+    },
+    {
+     "label": "Tablet Text Down",
+     "name": "tablet-text-down"
+    },
+    {
+     "label": "Tablet Text Up",
+     "name": "tablet-text-up"
+    },
+    {
+     "label": "Tablet Up",
+     "name": "tablet-up"
+    },
+    {
+     "label": "Update File",
+     "name": "update-file"
+    },
+    {
+     "label": "Update Folder",
+     "name": "update-folder"
+    }
+   ]
+  },
+  {
+   "category": "shapes",
+   "count": 38,
+   "icons": [
+    {
+     "label": "Arcs Radiate",
+     "name": "arcs-radiate"
+    },
+    {
+     "label": "Circle Diamond",
+     "name": "circle-diamond"
+    },
+    {
+     "label": "Circle Pinwheel",
+     "name": "circle-pinwheel"
+    },
+    {
+     "label": "Circle Ring",
+     "name": "circle-ring"
+    },
+    {
+     "label": "Circle Swirl",
+     "name": "circle-swirl"
+    },
+    {
+     "label": "Circle Weave",
+     "name": "circle-weave"
+    },
+    {
+     "label": "Circles Eclipse",
+     "name": "circles-eclipse"
+    },
+    {
+     "label": "Circles Overlap",
+     "name": "circles-overlap"
+    },
+    {
+     "label": "Cube",
+     "name": "cube"
+    },
+    {
+     "label": "Cube Orbit",
+     "name": "cube-orbit"
+    },
+    {
+     "label": "Cube Square",
+     "name": "cube-square"
+    },
+    {
+     "label": "Cube Wireframe",
+     "name": "cube-wireframe"
+    },
+    {
+     "label": "Cubes Cluster",
+     "name": "cubes-cluster"
+    },
+    {
+     "label": "Diamond Nested",
+     "name": "diamond-nested"
+    },
+    {
+     "label": "Diamond Pinwheel",
+     "name": "diamond-pinwheel"
+    },
+    {
+     "label": "Diamonds",
+     "name": "diamonds"
+    },
+    {
+     "label": "Dots Triangle Square",
+     "name": "dots-triangle-square"
+    },
+    {
+     "label": "Hexagon Dot",
+     "name": "hexagon-dot"
+    },
+    {
+     "label": "Hexagon Link",
+     "name": "hexagon-link"
+    },
+    {
+     "label": "Hexagon Nested",
+     "name": "hexagon-nested"
+    },
+    {
+     "label": "Octagon Pinwheel",
+     "name": "octagon-pinwheel"
+    },
+    {
+     "label": "Ribbon Stack",
+     "name": "ribbon-stack"
+    },
+    {
+     "label": "Ribbon Zigzag",
+     "name": "ribbon-zigzag"
+    },
+    {
+     "label": "Rings Linked",
+     "name": "rings-linked"
+    },
+    {
+     "label": "Size",
+     "name": "size"
+    },
+    {
+     "label": "Square Folded",
+     "name": "square-folded"
+    },
+    {
+     "label": "Square In Circle",
+     "name": "square-in-circle"
+    },
+    {
+     "label": "Square Nested",
+     "name": "square-nested"
+    },
+    {
+     "label": "Squares Ring",
+     "name": "squares-ring"
+    },
+    {
+     "label": "Squares Stairs",
+     "name": "squares-stairs"
+    },
+    {
+     "label": "Squiggle",
+     "name": "squiggle"
+    },
+    {
+     "label": "Star",
+     "name": "star"
+    },
+    {
+     "label": "Star Pentagram",
+     "name": "star-pentagram"
+    },
+    {
+     "label": "Triangle Nested",
+     "name": "triangle-nested"
+    },
+    {
+     "label": "Triangle Split",
+     "name": "triangle-split"
+    },
+    {
+     "label": "Triangle Swirl",
+     "name": "triangle-swirl"
+    },
+    {
+     "label": "Waves Stack",
+     "name": "waves-stack"
+    },
+    {
+     "label": "Waves Vertical",
+     "name": "waves-vertical"
+    }
+   ]
+  },
+  {
+   "category": "hotel-hospitality",
+   "count": 29,
+   "icons": [
+    {
+     "label": "Armchair",
+     "name": "armchair"
+    },
+    {
+     "label": "Bathrobe",
+     "name": "bathrobe"
+    },
+    {
+     "label": "Bathtub",
+     "name": "bathtub"
+    },
+    {
+     "label": "Bed",
+     "name": "bed"
+    },
+    {
+     "label": "Cigarette",
+     "name": "cigarette"
+    },
+    {
+     "label": "Cigarette Slash",
+     "name": "cigarette-slash"
+    },
+    {
+     "label": "Cloche",
+     "name": "cloche"
+    },
+    {
+     "label": "Cocktail",
+     "name": "cocktail"
+    },
+    {
+     "label": "Crib",
+     "name": "crib"
+    },
+    {
+     "label": "Cutlery",
+     "name": "cutlery"
+    },
+    {
+     "label": "Dumbbell",
+     "name": "dumbbell"
+    },
+    {
+     "label": "Elevator",
+     "name": "elevator"
+    },
+    {
+     "label": "Fire Extinguisher",
+     "name": "fire-extinguisher"
+    },
+    {
+     "label": "Fireplace",
+     "name": "fireplace"
+    },
+    {
+     "label": "Grill",
+     "name": "grill"
+    },
+    {
+     "label": "Hair Dryer",
+     "name": "hair-dryer"
+    },
+    {
+     "label": "Hot Tub",
+     "name": "hot-tub"
+    },
+    {
+     "label": "Hotel",
+     "name": "hotel"
+    },
+    {
+     "label": "Iron",
+     "name": "iron"
+    },
+    {
+     "label": "Lotus",
+     "name": "lotus"
+    },
+    {
+     "label": "Luggage Storage",
+     "name": "luggage-storage"
+    },
+    {
+     "label": "Paw Print",
+     "name": "paw-print"
+    },
+    {
+     "label": "Plug Charging",
+     "name": "plug-charging"
+    },
+    {
+     "label": "Reception",
+     "name": "reception"
+    },
+    {
+     "label": "Safe",
+     "name": "safe"
+    },
+    {
+     "label": "Slippers",
+     "name": "slippers"
+    },
+    {
+     "label": "Suitcase",
+     "name": "suitcase"
+    },
+    {
+     "label": "Sunbed",
+     "name": "sunbed"
+    },
+    {
+     "label": "Swimming Pool",
+     "name": "swimming-pool"
+    }
+   ]
+  },
+  {
+   "category": "charts",
+   "count": 25,
+   "icons": [
+    {
+     "label": "Arrow Down Refraction",
+     "name": "arrow-down-refraction"
+    },
+    {
+     "label": "Arrow Up Refraction",
+     "name": "arrow-up-refraction"
+    },
+    {
+     "label": "Bar Chart",
+     "name": "bar-chart"
+    },
+    {
+     "label": "Building Chart",
+     "name": "building-chart"
+    },
+    {
+     "label": "Chart",
+     "name": "chart"
+    },
+    {
+     "label": "Chart Arrow Down",
+     "name": "chart-arrow-down"
+    },
+    {
+     "label": "Chart Arrow Up",
+     "name": "chart-arrow-up"
+    },
+    {
+     "label": "Chart Bars Ascending",
+     "name": "chart-bars-ascending"
+    },
+    {
+     "label": "Chart Bars Descending",
+     "name": "chart-bars-descending"
+    },
+    {
+     "label": "Chart Bars Square",
+     "name": "chart-bars-square"
+    },
+    {
+     "label": "Chart Curve",
+     "name": "chart-curve"
+    },
+    {
+     "label": "Chart Histogram",
+     "name": "chart-histogram"
+    },
+    {
+     "label": "Chart Line",
+     "name": "chart-line"
+    },
+    {
+     "label": "Chart Line Down",
+     "name": "chart-line-down"
+    },
+    {
+     "label": "Chart Line Star",
+     "name": "chart-line-star"
+    },
+    {
+     "label": "Chart Line Up",
+     "name": "chart-line-up"
+    },
+    {
+     "label": "Chart Pie Halves",
+     "name": "chart-pie-halves"
+    },
+    {
+     "label": "Chart Pie Quarters",
+     "name": "chart-pie-quarters"
+    },
+    {
+     "label": "Chart Pie Simple",
+     "name": "chart-pie-simple"
+    },
+    {
+     "label": "Chart Pie Slices",
+     "name": "chart-pie-slices"
+    },
+    {
+     "label": "Chart Pie Split",
+     "name": "chart-pie-split"
+    },
+    {
+     "label": "Chart Simple",
+     "name": "chart-simple"
+    },
+    {
+     "label": "Chart Wave",
+     "name": "chart-wave"
+    },
+    {
+     "label": "Graph",
+     "name": "graph"
+    },
+    {
+     "label": "Graph Up",
+     "name": "graph-up"
+    }
+   ]
+  },
+  {
+   "category": "security",
+   "count": 20,
+   "icons": [
+    {
+     "label": "Eye",
+     "name": "eye"
+    },
+    {
+     "label": "Eye Slash",
+     "name": "eye-slash"
+    },
+    {
+     "label": "Face ID",
+     "name": "face-id"
+    },
+    {
+     "label": "Fingerprint Scanning",
+     "name": "fingerprint-scanning"
+    },
+    {
+     "label": "Key",
+     "name": "key"
+    },
+    {
+     "label": "Key Square",
+     "name": "key-square"
+    },
+    {
+     "label": "Lock",
+     "name": "lock"
+    },
+    {
+     "label": "Lock Circle",
+     "name": "lock-circle"
+    },
+    {
+     "label": "Lock Dots",
+     "name": "lock-dots"
+    },
+    {
+     "label": "Password Field",
+     "name": "password-field"
+    },
+    {
+     "label": "Safe Home",
+     "name": "safe-home"
+    },
+    {
+     "label": "Scan QR Code",
+     "name": "scan-qr-code"
+    },
+    {
+     "label": "Security User",
+     "name": "security-user"
+    },
+    {
+     "label": "Shield",
+     "name": "shield"
+    },
+    {
+     "label": "Shield Cross",
+     "name": "shield-cross"
+    },
+    {
+     "label": "Shield Round",
+     "name": "shield-round"
+    },
+    {
+     "label": "Shield Search",
+     "name": "shield-search"
+    },
+    {
+     "label": "Shield Slash",
+     "name": "shield-slash"
+    },
+    {
+     "label": "Shield Tick",
+     "name": "shield-tick"
+    },
+    {
+     "label": "Text Field",
+     "name": "text-field"
+    }
+   ]
+  },
+  {
+   "category": "alerts",
+   "count": 18,
+   "icons": [
+    {
+     "label": "Exclamation Badge",
+     "name": "exclamation-badge"
+    },
+    {
+     "label": "Exclamation Circle",
+     "name": "exclamation-circle"
+    },
+    {
+     "label": "Exclamation Hexagon",
+     "name": "exclamation-hexagon"
+    },
+    {
+     "label": "Information Circle",
+     "name": "information-circle"
+    },
+    {
+     "label": "Information Hexagon",
+     "name": "information-hexagon"
+    },
+    {
+     "label": "Loading",
+     "name": "loading"
+    },
+    {
+     "label": "Megaphone",
+     "name": "megaphone"
+    },
+    {
+     "label": "Notification",
+     "name": "notification"
+    },
+    {
+     "label": "Notification Bing",
+     "name": "notification-bing"
+    },
+    {
+     "label": "Notification Circle",
+     "name": "notification-circle"
+    },
+    {
+     "label": "Notification Favorite",
+     "name": "notification-favorite"
+    },
+    {
+     "label": "Notification On",
+     "name": "notification-on"
+    },
+    {
+     "label": "Notification Square",
+     "name": "notification-square"
+    },
+    {
+     "label": "Notification Status",
+     "name": "notification-status"
+    },
+    {
+     "label": "Question",
+     "name": "question"
+    },
+    {
+     "label": "Question Circle",
+     "name": "question-circle"
+    },
+    {
+     "label": "Rescue",
+     "name": "rescue"
+    },
+    {
+     "label": "Verify",
+     "name": "verify"
+    }
+   ]
+  },
+  {
+   "category": "communication",
+   "count": 18,
+   "icons": [
+    {
+     "label": "Address Book",
+     "name": "address-book"
+    },
+    {
+     "label": "Call",
+     "name": "call"
+    },
+    {
+     "label": "Call Circle",
+     "name": "call-circle"
+    },
+    {
+     "label": "Cloud Speech",
+     "name": "cloud-speech"
+    },
+    {
+     "label": "Message 24",
+     "name": "message-24"
+    },
+    {
+     "label": "Message Add",
+     "name": "message-add"
+    },
+    {
+     "label": "Message Edit",
+     "name": "message-edit"
+    },
+    {
+     "label": "Message Heart",
+     "name": "message-heart"
+    },
+    {
+     "label": "Message Minus",
+     "name": "message-minus"
+    },
+    {
+     "label": "Message Notify",
+     "name": "message-notify"
+    },
+    {
+     "label": "Message Programming",
+     "name": "message-programming"
+    },
+    {
+     "label": "Message Question",
+     "name": "message-question"
+    },
+    {
+     "label": "Message Text",
+     "name": "message-text"
+    },
+    {
+     "label": "Messages",
+     "name": "messages"
+    },
+    {
+     "label": "Paper Plane",
+     "name": "paper-plane"
+    },
+    {
+     "label": "Phone 24 Hours",
+     "name": "phone-24-hours"
+    },
+    {
+     "label": "SMS",
+     "name": "sms"
+    },
+    {
+     "label": "Speech Bubble Text",
+     "name": "speech-bubble-text"
+    }
+   ]
+  },
+  {
+   "category": "devices",
+   "count": 18,
+   "icons": [
+    {
+     "label": "AirPod",
+     "name": "airpod"
+    },
+    {
+     "label": "Calculator",
+     "name": "calculator"
+    },
+    {
+     "label": "Desktop Mobile",
+     "name": "desktop-mobile"
+    },
+    {
+     "label": "Electricity",
+     "name": "electricity"
+    },
+    {
+     "label": "External Drive",
+     "name": "external-drive"
+    },
+    {
+     "label": "Game Console",
+     "name": "game-console"
+    },
+    {
+     "label": "Joystick",
+     "name": "joystick"
+    },
+    {
+     "label": "Keyboard",
+     "name": "keyboard"
+    },
+    {
+     "label": "Laptop",
+     "name": "laptop"
+    },
+    {
+     "label": "Mouse",
+     "name": "mouse"
+    },
+    {
+     "label": "Pad",
+     "name": "pad"
+    },
+    {
+     "label": "Phone",
+     "name": "phone"
+    },
+    {
+     "label": "Printer",
+     "name": "printer"
+    },
+    {
+     "label": "Screen",
+     "name": "screen"
+    },
+    {
+     "label": "SIM Card",
+     "name": "sim-card"
+    },
+    {
+     "label": "SIM Card Stack",
+     "name": "sim-card-stack"
+    },
+    {
+     "label": "Smartwatch",
+     "name": "smartwatch"
+    },
+    {
+     "label": "Speaker",
+     "name": "speaker"
+    }
+   ]
+  },
+  {
+   "category": "text",
+   "count": 17,
+   "icons": [
+    {
+     "label": "Align Center",
+     "name": "align-center"
+    },
+    {
+     "label": "Align Justify",
+     "name": "align-justify"
+    },
+    {
+     "label": "Align Left",
+     "name": "align-left"
+    },
+    {
+     "label": "Align Right",
+     "name": "align-right"
+    },
+    {
+     "label": "Check List",
+     "name": "check-list"
+    },
+    {
+     "label": "Circle Bullet List",
+     "name": "circle-bullet-list"
+    },
+    {
+     "label": "Circle Bullet Sublist List",
+     "name": "circle-bullet-sublist-list"
+    },
+    {
+     "label": "Hash",
+     "name": "hash"
+    },
+    {
+     "label": "Ordered List",
+     "name": "ordered-list"
+    },
+    {
+     "label": "Square Bullet List",
+     "name": "square-bullet-list"
+    },
+    {
+     "label": "Text",
+     "name": "text"
+    },
+    {
+     "label": "Text Bold",
+     "name": "text-bold"
+    },
+    {
+     "label": "Text Circle",
+     "name": "text-circle"
+    },
+    {
+     "label": "Text Italic",
+     "name": "text-italic"
+    },
+    {
+     "label": "Text Number",
+     "name": "text-number"
+    },
+    {
+     "label": "Text Strikethrough",
+     "name": "text-strikethrough"
+    },
+    {
+     "label": "Text Underline",
+     "name": "text-underline"
+    }
+   ]
+  },
+  {
+   "category": "time",
+   "count": 16,
+   "icons": [
+    {
+     "label": "Calendar",
+     "name": "calendar"
+    },
+    {
+     "label": "Calendar Add",
+     "name": "calendar-add"
+    },
+    {
+     "label": "Calendar Date",
+     "name": "calendar-date"
+    },
+    {
+     "label": "Calendar Dots",
+     "name": "calendar-dots"
+    },
+    {
+     "label": "Calendar Edit",
+     "name": "calendar-edit"
+    },
+    {
+     "label": "Calendar Remove",
+     "name": "calendar-remove"
+    },
+    {
+     "label": "Calendar Search",
+     "name": "calendar-search"
+    },
+    {
+     "label": "Calendar Tick",
+     "name": "calendar-tick"
+    },
+    {
+     "label": "Circle Arrow Anticlockwise Clock",
+     "name": "circle-arrow-anticlockwise-clock"
+    },
+    {
+     "label": "Circle Arrow Clockwise Clock",
+     "name": "circle-arrow-clockwise-clock"
+    },
+    {
+     "label": "Hourglass",
+     "name": "hourglass"
+    },
+    {
+     "label": "Sand Timer",
+     "name": "sand-timer"
+    },
+    {
+     "label": "Square Arrow Anticlockwise Clock",
+     "name": "square-arrow-anticlockwise-clock"
+    },
+    {
+     "label": "Square Arrow Clockwise Clock",
+     "name": "square-arrow-clockwise-clock"
+    },
+    {
+     "label": "Time",
+     "name": "time"
+    },
+    {
+     "label": "Timer",
+     "name": "timer"
+    }
+   ]
+  },
+  {
+   "category": "crypto",
+   "count": 15,
+   "icons": [
+    {
+     "label": "Avalanche AVAX",
+     "name": "avalanche-avax"
+    },
+    {
+     "label": "Binance",
+     "name": "binance"
+    },
+    {
+     "label": "Binance USD BUSD",
+     "name": "binance-usd-busd"
+    },
+    {
+     "label": "Bitcoin",
+     "name": "bitcoin"
+    },
+    {
+     "label": "Celsius CEL",
+     "name": "celsius-cel"
+    },
+    {
+     "label": "Dai",
+     "name": "dai"
+    },
+    {
+     "label": "Educare EKT",
+     "name": "educare-ekt"
+    },
+    {
+     "label": "Enjin Coin ENJ",
+     "name": "enjin-coin-enj"
+    },
+    {
+     "label": "Litecoin",
+     "name": "litecoin"
+    },
+    {
+     "label": "Maker MKR",
+     "name": "maker-mkr"
+    },
+    {
+     "label": "Nexo",
+     "name": "nexo"
+    },
+    {
+     "label": "Ocean",
+     "name": "ocean"
+    },
+    {
+     "label": "Theta",
+     "name": "theta"
+    },
+    {
+     "label": "Vibe",
+     "name": "vibe"
+    },
+    {
+     "label": "Wanchain WAN",
+     "name": "wanchain-wan"
+    }
+   ]
+  },
+  {
+   "category": "emoji",
+   "count": 15,
+   "icons": [
+    {
+     "label": "Dislike",
+     "name": "dislike"
+    },
+    {
+     "label": "Emoji Frown",
+     "name": "emoji-frown"
+    },
+    {
+     "label": "Emoji Happy",
+     "name": "emoji-happy"
+    },
+    {
+     "label": "Emoji Laugh",
+     "name": "emoji-laugh"
+    },
+    {
+     "label": "Emoji Neutral",
+     "name": "emoji-neutral"
+    },
+    {
+     "label": "Emoji Pleased",
+     "name": "emoji-pleased"
+    },
+    {
+     "label": "Emoji Sad",
+     "name": "emoji-sad"
+    },
+    {
+     "label": "Emoji Smile",
+     "name": "emoji-smile"
+    },
+    {
+     "label": "Ghost",
+     "name": "ghost"
+    },
+    {
+     "label": "Heart",
+     "name": "heart"
+    },
+    {
+     "label": "Heart Circle",
+     "name": "heart-circle"
+    },
+    {
+     "label": "Like",
+     "name": "like"
+    },
+    {
+     "label": "Like Shapes",
+     "name": "like-shapes"
+    },
+    {
+     "label": "Lovely",
+     "name": "lovely"
+    },
+    {
+     "label": "Message Like",
+     "name": "message-like"
+    }
+   ]
+  },
+  {
+   "category": "network",
+   "count": 15,
+   "icons": [
+    {
+     "label": "Bluetooth",
+     "name": "bluetooth"
+    },
+    {
+     "label": "Cloud",
+     "name": "cloud"
+    },
+    {
+     "label": "Cloud Change",
+     "name": "cloud-change"
+    },
+    {
+     "label": "Cloud Download",
+     "name": "cloud-download"
+    },
+    {
+     "label": "Cloud Up",
+     "name": "cloud-up"
+    },
+    {
+     "label": "Cloud Upload",
+     "name": "cloud-upload"
+    },
+    {
+     "label": "Disconnect",
+     "name": "disconnect"
+    },
+    {
+     "label": "Link",
+     "name": "link"
+    },
+    {
+     "label": "Parcel Network",
+     "name": "parcel-network"
+    },
+    {
+     "label": "Router",
+     "name": "router"
+    },
+    {
+     "label": "Satellite",
+     "name": "satellite"
+    },
+    {
+     "label": "Wifi",
+     "name": "wifi"
+    },
+    {
+     "label": "Wifi Home",
+     "name": "wifi-home"
+    },
+    {
+     "label": "Wifi Square",
+     "name": "wifi-square"
+    },
+    {
+     "label": "WLAN",
+     "name": "wlan"
+    }
+   ]
+  },
+  {
+   "category": "commerce",
+   "count": 14,
+   "icons": [
+    {
+     "label": "Barcode",
+     "name": "barcode"
+    },
+    {
+     "label": "Basket",
+     "name": "basket"
+    },
+    {
+     "label": "Basket OK",
+     "name": "basket-ok"
+    },
+    {
+     "label": "Discount",
+     "name": "discount"
+    },
+    {
+     "label": "Gift",
+     "name": "gift"
+    },
+    {
+     "label": "Handbag",
+     "name": "handbag"
+    },
+    {
+     "label": "Handcart",
+     "name": "handcart"
+    },
+    {
+     "label": "Money Bag",
+     "name": "money-bag"
+    },
+    {
+     "label": "Percentage",
+     "name": "percentage"
+    },
+    {
+     "label": "Price Tag",
+     "name": "price-tag"
+    },
+    {
+     "label": "Purchase",
+     "name": "purchase"
+    },
+    {
+     "label": "Receipt",
+     "name": "receipt"
+    },
+    {
+     "label": "Receipt Square",
+     "name": "receipt-square"
+    },
+    {
+     "label": "Shop",
+     "name": "shop"
+    }
+   ]
+  },
+  {
+   "category": "design",
+   "count": 14,
+   "icons": [
+    {
+     "label": "Bezier Curve",
+     "name": "bezier-curve"
+    },
+    {
+     "label": "Brush",
+     "name": "brush"
+    },
+    {
+     "label": "Bucket",
+     "name": "bucket"
+    },
+    {
+     "label": "Bucket Square",
+     "name": "bucket-square"
+    },
+    {
+     "label": "Color Swatch",
+     "name": "color-swatch"
+    },
+    {
+     "label": "Colors Square",
+     "name": "colors-square"
+    },
+    {
+     "label": "Contrast",
+     "name": "contrast"
+    },
+    {
+     "label": "Eraser",
+     "name": "eraser"
+    },
+    {
+     "label": "Frame",
+     "name": "frame"
+    },
+    {
+     "label": "Layers",
+     "name": "layers"
+    },
+    {
+     "label": "Paint Bucket",
+     "name": "paint-bucket"
+    },
+    {
+     "label": "Pen Nib",
+     "name": "pen-nib"
+    },
+    {
+     "label": "Pencil",
+     "name": "pencil"
+    },
+    {
+     "label": "Text Edit",
+     "name": "text-edit"
+    }
+   ]
+  },
+  {
+   "category": "maps",
+   "count": 14,
+   "icons": [
+    {
+     "label": "Compass",
+     "name": "compass"
+    },
+    {
+     "label": "Flag",
+     "name": "flag"
+    },
+    {
+     "label": "Focus",
+     "name": "focus"
+    },
+    {
+     "label": "Geolocation",
+     "name": "geolocation"
+    },
+    {
+     "label": "Geolocation Home",
+     "name": "geolocation-home"
+    },
+    {
+     "label": "Globe",
+     "name": "globe"
+    },
+    {
+     "label": "Home",
+     "name": "home"
+    },
+    {
+     "label": "House Door",
+     "name": "house-door"
+    },
+    {
+     "label": "House Slot",
+     "name": "house-slot"
+    },
+    {
+     "label": "House Window",
+     "name": "house-window"
+    },
+    {
+     "label": "Map",
+     "name": "map"
+    },
+    {
+     "label": "Pointers",
+     "name": "pointers"
+    },
+    {
+     "label": "Route",
+     "name": "route"
+    },
+    {
+     "label": "Telephone Geolocation",
+     "name": "telephone-geolocation"
+    }
+   ]
+  },
+  {
+   "category": "media",
+   "count": 14,
+   "icons": [
+    {
+     "label": "Aperture",
+     "name": "aperture"
+    },
+    {
+     "label": "CD",
+     "name": "cd"
+    },
+    {
+     "label": "Circle Play",
+     "name": "circle-play"
+    },
+    {
+     "label": "Clapperboard",
+     "name": "clapperboard"
+    },
+    {
+     "label": "Disk",
+     "name": "disk"
+    },
+    {
+     "label": "Double Left Arrow",
+     "name": "double-left-arrow"
+    },
+    {
+     "label": "Double Right Arrow",
+     "name": "double-right-arrow"
+    },
+    {
+     "label": "Equalizer",
+     "name": "equalizer"
+    },
+    {
+     "label": "Picture",
+     "name": "picture"
+    },
+    {
+     "label": "Play Circle",
+     "name": "play-circle"
+    },
+    {
+     "label": "Subtitle",
+     "name": "subtitle"
+    },
+    {
+     "label": "Symbols Grid",
+     "name": "symbols-grid"
+    },
+    {
+     "label": "To Left",
+     "name": "to-left"
+    },
+    {
+     "label": "To Right",
+     "name": "to-right"
+    }
+   ]
+  },
+  {
+   "category": "shipping",
+   "count": 14,
+   "icons": [
+    {
+     "label": "Cube Check",
+     "name": "cube-check"
+    },
+    {
+     "label": "Delivery Door",
+     "name": "delivery-door"
+    },
+    {
+     "label": "Delivery Geolocation",
+     "name": "delivery-geolocation"
+    },
+    {
+     "label": "Delivery Time",
+     "name": "delivery-time"
+    },
+    {
+     "label": "Hand Truck",
+     "name": "hand-truck"
+    },
+    {
+     "label": "Logistic",
+     "name": "logistic"
+    },
+    {
+     "label": "Parcel",
+     "name": "parcel"
+    },
+    {
+     "label": "Parcel Arrow",
+     "name": "parcel-arrow"
+    },
+    {
+     "label": "Parcel Grid",
+     "name": "parcel-grid"
+    },
+    {
+     "label": "Parcel In Hand",
+     "name": "parcel-in-hand"
+    },
+    {
+     "label": "Parcel Sealed",
+     "name": "parcel-sealed"
+    },
+    {
+     "label": "Parcel Sealed Sideway",
+     "name": "parcel-sealed-sideway"
+    },
+    {
+     "label": "Parcel Sticker Sideway",
+     "name": "parcel-sticker-sideway"
+    },
+    {
+     "label": "Parcel Tracking",
+     "name": "parcel-tracking"
+    }
+   ]
+  },
+  {
+   "category": "finance",
+   "count": 13,
+   "icons": [
+    {
+     "label": "Bank",
+     "name": "bank"
+    },
+    {
+     "label": "Bank Reserve",
+     "name": "bank-reserve"
+    },
+    {
+     "label": "Bill",
+     "name": "bill"
+    },
+    {
+     "label": "Circle Arrows Dollar",
+     "name": "circle-arrows-dollar"
+    },
+    {
+     "label": "Credit Card",
+     "name": "credit-card"
+    },
+    {
+     "label": "Credit Cards",
+     "name": "credit-cards"
+    },
+    {
+     "label": "Dollar",
+     "name": "dollar"
+    },
+    {
+     "label": "Euro",
+     "name": "euro"
+    },
+    {
+     "label": "Income Account",
+     "name": "income-account"
+    },
+    {
+     "label": "Investment Structure",
+     "name": "investment-structure"
+    },
+    {
+     "label": "Issue Money",
+     "name": "issue-money"
+    },
+    {
+     "label": "Safe Deposit",
+     "name": "safe-deposit"
+    },
+    {
+     "label": "Wallet",
+     "name": "wallet"
+    }
+   ]
+  },
+  {
+   "category": "controls",
+   "count": 12,
+   "icons": [
+    {
+     "label": "Auto Brightness",
+     "name": "auto-brightness"
+    },
+    {
+     "label": "Gear",
+     "name": "gear"
+    },
+    {
+     "label": "Gear Network",
+     "name": "gear-network"
+    },
+    {
+     "label": "Setting",
+     "name": "setting"
+    },
+    {
+     "label": "Sliders",
+     "name": "sliders"
+    },
+    {
+     "label": "Sliders Square",
+     "name": "sliders-square"
+    },
+    {
+     "label": "Switch",
+     "name": "switch"
+    },
+    {
+     "label": "Toggle Off",
+     "name": "toggle-off"
+    },
+    {
+     "label": "Toggle Off Circle",
+     "name": "toggle-off-circle"
+    },
+    {
+     "label": "Toggle On",
+     "name": "toggle-on"
+    },
+    {
+     "label": "Toggle On Circle",
+     "name": "toggle-on-circle"
+    },
+    {
+     "label": "Wrench",
+     "name": "wrench"
+    }
+   ]
+  },
+  {
+   "category": "education",
+   "count": 11,
+   "icons": [
+    {
+     "label": "Award",
+     "name": "award"
+    },
+    {
+     "label": "Book",
+     "name": "book"
+    },
+    {
+     "label": "Book Open",
+     "name": "book-open"
+    },
+    {
+     "label": "Book Square",
+     "name": "book-square"
+    },
+    {
+     "label": "Crown",
+     "name": "crown"
+    },
+    {
+     "label": "Crown Pointed",
+     "name": "crown-pointed"
+    },
+    {
+     "label": "Cup",
+     "name": "cup"
+    },
+    {
+     "label": "Football",
+     "name": "football"
+    },
+    {
+     "label": "Graduation Cap",
+     "name": "graduation-cap"
+    },
+    {
+     "label": "Medal Star",
+     "name": "medal-star"
+    },
+    {
+     "label": "Ranking",
+     "name": "ranking"
+    }
+   ]
+  },
+  {
+   "category": "health",
+   "count": 11,
+   "icons": [
+    {
+     "label": "Bandage",
+     "name": "bandage"
+    },
+    {
+     "label": "Capsule",
+     "name": "capsule"
+    },
+    {
+     "label": "First Aid Kit",
+     "name": "first-aid-kit"
+    },
+    {
+     "label": "Flask",
+     "name": "flask"
+    },
+    {
+     "label": "Mask",
+     "name": "mask"
+    },
+    {
+     "label": "Pill",
+     "name": "pill"
+    },
+    {
+     "label": "Pulse",
+     "name": "pulse"
+    },
+    {
+     "label": "Syringe",
+     "name": "syringe"
+    },
+    {
+     "label": "Test Tubes",
+     "name": "test-tubes"
+    },
+    {
+     "label": "Thermometer",
+     "name": "thermometer"
+    },
+    {
+     "label": "Virus",
+     "name": "virus"
+    }
+   ]
+  },
+  {
+   "category": "transport",
+   "count": 10,
+   "icons": [
+    {
+     "label": "Airplane",
+     "name": "airplane"
+    },
+    {
+     "label": "Airplane Square",
+     "name": "airplane-square"
+    },
+    {
+     "label": "Bus",
+     "name": "bus"
+    },
+    {
+     "label": "Car",
+     "name": "car"
+    },
+    {
+     "label": "Courier",
+     "name": "courier"
+    },
+    {
+     "label": "Courier Express",
+     "name": "courier-express"
+    },
+    {
+     "label": "Delivery",
+     "name": "delivery"
+    },
+    {
+     "label": "Drone",
+     "name": "drone"
+    },
+    {
+     "label": "Rocket",
+     "name": "rocket"
+    },
+    {
+     "label": "Ship",
+     "name": "ship"
+    }
+   ]
+  },
+  {
+   "category": "development",
+   "count": 9,
+   "icons": [
+    {
+     "label": "Artificial Intelligence",
+     "name": "artificial-intelligence"
+    },
+    {
+     "label": "Code",
+     "name": "code"
+    },
+    {
+     "label": "Command",
+     "name": "command"
+    },
+    {
+     "label": "Hierarchy",
+     "name": "hierarchy"
+    },
+    {
+     "label": "Microchip",
+     "name": "microchip"
+    },
+    {
+     "label": "SIM Card Code",
+     "name": "sim-card-code"
+    },
+    {
+     "label": "Square Code",
+     "name": "square-code"
+    },
+    {
+     "label": "Square Terminal",
+     "name": "square-terminal"
+    },
+    {
+     "label": "Wireframe",
+     "name": "wireframe"
+    }
+   ]
+  },
+  {
+   "category": "users",
+   "count": 9,
+   "icons": [
+    {
+     "label": "Add User",
+     "name": "add-user"
+    },
+    {
+     "label": "Badge",
+     "name": "badge"
+    },
+    {
+     "label": "People",
+     "name": "people"
+    },
+    {
+     "label": "Profile Circle",
+     "name": "profile-circle"
+    },
+    {
+     "label": "User",
+     "name": "user"
+    },
+    {
+     "label": "User Edit",
+     "name": "user-edit"
+    },
+    {
+     "label": "User Square",
+     "name": "user-square"
+    },
+    {
+     "label": "User Tick",
+     "name": "user-tick"
+    },
+    {
+     "label": "Users",
+     "name": "users"
+    }
+   ]
+  },
+  {
+   "category": "weather",
+   "count": 9,
+   "icons": [
+    {
+     "label": "Bolt",
+     "name": "bolt"
+    },
+    {
+     "label": "Drop",
+     "name": "drop"
+    },
+    {
+     "label": "Drop Half Full",
+     "name": "drop-half-full"
+    },
+    {
+     "label": "Drops",
+     "name": "drops"
+    },
+    {
+     "label": "Flash Circle",
+     "name": "flash-circle"
+    },
+    {
+     "label": "Moon",
+     "name": "moon"
+    },
+    {
+     "label": "Night Day",
+     "name": "night-day"
+    },
+    {
+     "label": "Sun",
+     "name": "sun"
+    },
+    {
+     "label": "Sun Cloud",
+     "name": "sun-cloud"
+    }
+   ]
+  },
+  {
+   "category": "business",
+   "count": 8,
+   "icons": [
+    {
+     "label": "Briefcase",
+     "name": "briefcase"
+    },
+    {
+     "label": "Briefcase Check",
+     "name": "briefcase-check"
+    },
+    {
+     "label": "Briefcase Clock",
+     "name": "briefcase-clock"
+    },
+    {
+     "label": "Briefcase Cross",
+     "name": "briefcase-cross"
+    },
+    {
+     "label": "Office Bag",
+     "name": "office-bag"
+    },
+    {
+     "label": "Target",
+     "name": "target"
+    },
+    {
+     "label": "Target Arrow",
+     "name": "target-arrow"
+    },
+    {
+     "label": "Video Stack",
+     "name": "video-stack"
+    }
+   ]
+  },
+  {
+   "category": "nature",
+   "count": 8,
+   "icons": [
+    {
+     "label": "Clover",
+     "name": "clover"
+    },
+    {
+     "label": "Coffee",
+     "name": "coffee"
+    },
+    {
+     "label": "Flower",
+     "name": "flower"
+    },
+    {
+     "label": "Glass",
+     "name": "glass"
+    },
+    {
+     "label": "Leaf",
+     "name": "leaf"
+    },
+    {
+     "label": "Milk",
+     "name": "milk"
+    },
+    {
+     "label": "Mountain Sun",
+     "name": "mountain-sun"
+    },
+    {
+     "label": "Tree",
+     "name": "tree"
+    }
+   ]
+  }
+ ]
+}

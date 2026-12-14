@@ -1,0 +1,248 @@
+{
+  "json": {
+    "type": "icon",
+    "count": 32,
+    "categories": [
+      {
+        "category": "arrows",
+        "count": 58,
+        "type": "icon",
+        "label": "Arrows",
+        "docsUrl": "https://reui.io/icons/arrows?ref=mcp"
+      },
+      {
+        "category": "actions",
+        "count": 54,
+        "type": "icon",
+        "label": "Actions",
+        "animated": 8,
+        "docsUrl": "https://reui.io/icons/actions?ref=mcp"
+      },
+      {
+        "category": "brands",
+        "count": 49,
+        "type": "icon",
+        "label": "Brands",
+        "animated": 2,
+        "docsUrl": "https://reui.io/icons/brands?ref=mcp"
+      },
+      {
+        "category": "layout",
+        "count": 47,
+        "type": "icon",
+        "label": "Layout",
+        "animated": 4,
+        "docsUrl": "https://reui.io/icons/layout?ref=mcp"
+      },
+      {
+        "category": "files",
+        "count": 45,
+        "type": "icon",
+        "label": "Files",
+        "docsUrl": "https://reui.io/icons/files?ref=mcp"
+      },
+      {
+        "category": "shapes",
+        "count": 38,
+        "type": "icon",
+        "label": "Shapes",
+        "animated": 30,
+        "docsUrl": "https://reui.io/icons/shapes?ref=mcp"
+      },
+      {
+        "category": "hotel-hospitality",
+        "count": 29,
+        "type": "icon",
+        "label": "Hotel & Hospitality",
+        "docsUrl": "https://reui.io/icons/hotel-hospitality?ref=mcp"
+      },
+      {
+        "category": "charts",
+        "count": 25,
+        "type": "icon",
+        "label": "Charts",
+        "docsUrl": "https://reui.io/icons/charts?ref=mcp"
+      },
+      {
+        "category": "security",
+        "count": 20,
+        "type": "icon",
+        "label": "Security",
+        "animated": 1,
+        "docsUrl": "https://reui.io/icons/security?ref=mcp"
+      },
+      {
+        "category": "communication",
+        "count": 18,
+        "type": "icon",
+        "label": "Communication",
+        "animated": 1,
+        "docsUrl": "https://reui.io/icons/communication?ref=mcp"
+      },
+      {
+        "category": "devices",
+        "count": 18,
+        "type": "icon",
+        "label": "Devices",
+        "docsUrl": "https://reui.io/icons/devices?ref=mcp"
+      },
+      {
+        "category": "alerts",
+        "count": 18,
+        "type": "icon",
+        "label": "Alerts",
+        "docsUrl": "https://reui.io/icons/alerts?ref=mcp"
+      },
+      {
+        "category": "text",
+        "count": 17,
+        "type": "icon",
+        "label": "Text",
+        "docsUrl": "https://reui.io/icons/text?ref=mcp"
+      },
+      {
+        "category": "time",
+        "count": 16,
+        "type": "icon",
+        "label": "Time",
+        "animated": 1,
+        "docsUrl": "https://reui.io/icons/time?ref=mcp"
+      },
+      {
+        "category": "crypto",
+        "count": 15,
+        "type": "icon",
+        "label": "Crypto",
+        "docsUrl": "https://reui.io/icons/crypto?ref=mcp"
+      },
+      {
+        "category": "network",
+        "count": 15,
+        "type": "icon",
+        "label": "Network",
+        "docsUrl": "https://reui.io/icons/network?ref=mcp"
+      },
+      {
+        "category": "emoji",
+        "count": 15,
+        "type": "icon",
+        "label": "Emoji",
+        "docsUrl": "https://reui.io/icons/emoji?ref=mcp"
+      },
+      {
+        "category": "media",
+        "count": 14,
+        "type": "icon",
+        "label": "Media",
+        "animated": 3,
+        "docsUrl": "https://reui.io/icons/media?ref=mcp"
+      },
+      {
+        "category": "commerce",
+        "count": 14,
+        "type": "icon",
+        "label": "Commerce",
+        "animated": 1,
+        "docsUrl": "https://reui.io/icons/commerce?ref=mcp"
+      },
+      {
+        "category": "design",
+        "count": 14,
+        "type": "icon",
+        "label": "Design",
+        "animated": 1,
+        "docsUrl": "https://reui.io/icons/design?ref=mcp"
+      },
+      {
+        "category": "maps",
+        "count": 14,
+        "type": "icon",
+        "label": "Maps",
+        "docsUrl": "https://reui.io/icons/maps?ref=mcp"
+      },
+      {
+        "category": "shipping",
+        "count": 14,
+        "type": "icon",
+        "label": "Shipping",
+        "docsUrl": "https://reui.io/icons/shipping?ref=mcp"
+      },
+      {
+        "category": "finance",
+        "count": 13,
+        "type": "icon",
+        "label": "Finance",
+        "docsUrl": "https://reui.io/icons/finance?ref=mcp"
+      },
+      {
+        "category": "controls",
+        "count": 12,
+        "type": "icon",
+        "label": "Controls",
+        "docsUrl": "https://reui.io/icons/controls?ref=mcp"
+      },
+      {
+        "category": "education",
+        "count": 11,
+        "type": "icon",
+        "label": "Education",
+        "animated": 2,
+        "docsUrl": "https://reui.io/icons/education?ref=mcp"
+      },
+      {
+        "category": "health",
+        "count": 11,
+        "type": "icon",
+        "label": "Health",
+        "docsUrl": "https://reui.io/icons/health?ref=mcp"
+      },
+      {
+        "category": "transport",
+        "count": 10,
+        "type": "icon",
+        "label": "Transport",
+        "docsUrl": "https://reui.io/icons/transport?ref=mcp"
+      },
+      {
+        "category": "users",
+        "count": 9,
+        "type": "icon",
+        "label": "Users",
+        "docsUrl": "https://reui.io/icons/users?ref=mcp"
+      },
+      {
+        "category": "development",
+        "count": 9,
+        "type": "icon",
+        "label": "Development",
+        "docsUrl": "https://reui.io/icons/development?ref=mcp"
+      },
+      {
+        "category": "weather",
+        "count": 9,
+        "type": "icon",
+        "label": "Weather",
+        "animated": 1,
+        "docsUrl": "https://reui.io/icons/weather?ref=mcp"
+      },
+      {
+        "category": "business",
+        "count": 8,
+        "type": "icon",
+        "label": "Business",
+        "docsUrl": "https://reui.io/icons/business?ref=mcp"
+      },
+      {
+        "category": "nature",
+        "count": 8,
+        "type": "icon",
+        "label": "Nature",
+        "animated": 2,
+        "docsUrl": "https://reui.io/icons/nature?ref=mcp"
+      }
+    ],
+    "next": "Each count is how many icons the category holds. Narrow with search(type:\"icon\", category:\"<slug>\"). `animated` counts the icons with a real hover animation; docsUrl is the category's page, and every icon also has its own page. Icons need an ultimate license on this connection, so a type:\"icon\" search returns locked here."
+  },
+  "isError": false,
+  "text": "{\"type\":\"icon\",\"count\":32,\"categories\":[{\"category\":\"arrows\",\"count\":58,\"type\":\"icon\",\"label\":\"Arrows\",\"docsUrl\":\"https://reui.io/icons/arrows?ref=mcp\"},{\"category\":\"actions\",\"count\":54,\"type\":\"icon\",\"label\":\"Actions\",\"animated\":8,\"docsUrl\":\"https://reui.io/icons/actions?ref=mcp\"},{\"category\":\"brands\",\"count\":49,\"type\":\"icon\",\"label\":\"Brands\",\"animated\":2,\"docsUrl\":\"https://reui.io/icons/brands?ref=mcp\"},{\"category\":\"layout\",\"count\":47,\"type\":\"icon\",\"label\":\"Layout\",\"animated\":4,\"docsUrl\":\"https://reui.io/icons/layout?ref=mcp\"},{\"category\":\"files\",\"count\":45,\"type\":\"icon\",\"label\":\"Files\",\"docsUrl\":\"https://reui.io/icons/files?ref=mcp\"},{\"category\":\"shapes\",\"count\":38,\"type\":\"icon\",\"label\":\"Shapes\",\"animated\":30,\"docsUrl\":\"https://reui.io/icons/shapes?ref=mcp\"},{\"category\":\"hotel-hospitality\",\"count\":29,\"type\":\"icon\",\"label\":\"Hotel & Hospitality\",\"docsUrl\":\"https://reui.io/icons/hotel-hospitality?ref=mcp\"},{\"category\":\"charts\",\"count\":25,\"type\":\"icon\",\"label\":\"Charts\",\"docsUrl\":\"https://reui.io/icons/charts?ref=mcp\"},{\"category\":\"security\",\"count\":20,\"type\":\"icon\",\"label\":\"Security\",\"animated\":1,\"docsUrl\":\"https://reui.io/icons/security?ref=mcp\"},{\"category\":\"communication\",\"count\":18,\"type\":\"icon\",\"label\":\"Communication\",\"animated\":1,\"docsUrl\":\"https://reui.io/icons/communication?ref=mcp\"},{\"category\":\"devices\",\"count\":18,\"type\":\"icon\",\"label\":\"Devices\",\"docsUrl\":\"https://reui.io/icons/devices?ref=mcp\"},{\"category\":\"alerts\",\"count\":18,\"type\":\"icon\",\"label\":\"Alerts\",\"docsUrl\":\"https://reui.io/icons/alerts?ref=mcp\"},{\"category\":\"text\",\"count\":17,\"type\":\"icon\",\"label\":\"Text\",\"docsUrl\":\"https://reui.io/icons/text?ref=mcp\"},{\"category\":\"time\",\"count\":16,\"type\":\"icon\",\"label\":\"Time\",\"animated\":1,\"docsUrl\":\"https://reui.io/icons/time?ref=mcp\"},{\"category\":\"crypto\",\"count\":15,\"type\":\"icon\",\"label\":\"Crypto\",\"docsUrl\":\"https://reui.io/icons/crypto?ref=mcp\"},{\"category\":\"network\",\"count\":15,\"type\":\"icon\",\"label\":\"Network\",\"docsUrl\":\"https://reui.io/icons/network?ref=mcp\"},{\"category\":\"emoji\",\"count\":15,\"type\":\"icon\",\"label\":\"Emoji\",\"docsUrl\":\"https://reui.io/icons/emoji?ref=mcp\"},{\"category\":\"media\",\"count\":14,\"type\":\"icon\",\"label\":\"Media\",\"animated\":3,\"docsUrl\":\"https://reui.io/icons/media?ref=mcp\"},{\"category\":\"commerce\",\"count\":14,\"type\":\"icon\",\"label\":\"Commerce\",\"animated\":1,\"docsUrl\":\"https://reui.io/icons/commerce?ref=mcp\"},{\"category\":\"design\",\"count\":14,\"type\":\"icon\",\"label\":\"Design\",\"animated\":1,\"docsUrl\":\"https://reui.io/icons/design?ref=mcp\"},{\"category\":\"maps\",\"count\":14,\"type\":\"icon\",\"label\":\"Maps\",\"docsUrl\":\"https://reui.io/icons/maps?ref=mcp\"},{\"category\":\"shipping\",\"count\":14,\"type\":\"icon\",\"label\":\"Shipping\",\"docsUrl\":\"https://reui.io/icons/shipping?ref=mcp\"},{\"category\":\"finance\",\"count\":13,\"type\":\"icon\",\"label\":\"Finance\",\"docsUrl\":\"https://reui.io/icons/finance?ref=mcp\"},{\"category\":\"controls\",\"count\":12,\"type\":\"icon\",\"label\":\"Controls\",\"docsUrl\":\"https://reui.io/icons/controls?ref=mcp\"},{\"category\":\"education\",\"count\":11,\"type\":\"icon\",\"label\":\"Education\",\"animated\":2,\"docsUrl\":\"https://reui.io/icons/education?ref=mcp\"},{\"category\":\"health\",\"count\":11,\"type\":\"icon\",\"label\":\"Health\",\"docsUrl\":\"https://reui.io/icons/health?ref=mcp\"},{\"category\":\"transport\",\"count\":10,\"type\":\"icon\",\"label\":\"Transport\",\"docsUrl\":\"https://reui.io/icons/transport?ref=mcp\"},{\"category\":\"users\",\"count\":9,\"type\":\"icon\",\"label\":\"Users\",\"docsUrl\":\"https://reui.io/icons/users?ref=mcp\"},{\"category\":\"development\",\"count\":9,\"type\":\"icon\",\"label\":\"Development\",\"docsUrl\":\"https://reui.io/icons/development?ref=mcp\"},{\"category\":\"weather\",\"count\":9,\"type\":\"icon\",\"label\":\"Weather\",\"animated\":1,\"docsUrl\":\"https://reui.io/icons/weather?ref=mcp\"},{\"category\":\"business\",\"count\":8,\"type\":\"icon\",\"label\":\"Business\",\"docsUrl\":\"https://reui.io/icons/business?ref=mcp\"},{\"category\":\"nature\",\"count\":8,\"type\":\"icon\",\"label\":\"Nature\",\"animated\":2,\"docsUrl\":\"https://reui.io/icons/nature?ref=mcp\"}],\"next\":\"Each count is how many icons the category holds. Narrow with search(type:\\\"icon\\\", category:\\\"<slug>\\\"). `animated` counts the icons with a real hover animation; docsUrl is the category's page, and every icon also has its own page. Icons need an ultimate license on this connection, so a type:\\\"icon\\\" search returns locked here.\"}"
+}
