@@ -8,7 +8,7 @@ description: "Complete, offline ReUI knowledge base: the design rules, the full 
 ReUI is an existing design system on shadcn/ui. Keep its look. Generic frontend advice (vary fonts or themes, gradients, page-load or staggered reveals, "2-3 intentional motions", Framer Motion) does not apply here.
 It ships free components, free `c-*` examples, Pro blocks and Ultimate Motion Icons through the shadcn CLI; the ReUI MCP finds them and serves their APIs.
 
-This skill is the official ReUI agent skill (its design rules, kept word for word in `rules/`) plus a local copy of everything ReUI publishes for free. The loop below therefore works with no MCP connection and no web access, and falls back to the MCP only for what is live.
+This skill is unofficial. It bundles the official ReUI agent skill (its design rules, kept word for word in `rules/`) and a local copy of everything ReUI publishes for free. The loop below therefore works with no MCP connection and no web access, and falls back to the MCP only for what is live.
 
 | You need | Run or open | Covers |
 | -------- | ----------- | ------ |
